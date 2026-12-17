@@ -1,0 +1,26 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/ghost
+  rotate: false
+  xy: 2, 2
+  size: 1000, 1001
+  orig: 1000, 1001
+  offset: 0, 0
+  index: -1
+
+skeleton2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/particals
+  rotate: false
+  xy: 2, 2
+  size: 178, 172
+  orig: 178, 172
+  offset: 0, 0
+  index: -1
