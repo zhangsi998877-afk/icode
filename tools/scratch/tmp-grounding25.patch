@@ -1,0 +1,19 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+ function supportGap(noDev, noMap, box, fromY, maxScan = 140) {
+   const { x, w } = box;
+-  for (let y = fromY; y < Math.min(fromY + maxScan, noMap.height); y++) {
++  const limit = Math.min(fromY + maxScan, noMap.height);
++  for (let y = fromY; y < limit; y++) {
+@@
+-    if (hits >= 3) return y - fromY + 1;
++    if (hits >= 3) return { gap: y - fromY + 1, reason: "found" };
+   }
+-  return null;
++  // ran out of canvas before finding support: the Dev sits at the very bottom
++  // of the map, so the measurement is not possible (not a defect)
++  if (limit >= noMap.height) return { gap: null, reason: "edge" };
++  return { gap: null, reason: "none" };
+ }
+*** End Patch

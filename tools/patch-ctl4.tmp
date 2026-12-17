@@ -1,0 +1,29 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding-control.mjs
+@@
+-      // synthetic lift: move the Dev's own pixels LIFT px up inside the real
+-      // frame and leave the terrain where it is -> the Dev now hovers.
+-      const syn = { width: s1.width, height: s1.height, data: Buffer.from(s1.data) };
+-      const b = dev.bbox;
++      const b = dev.bbox;
++      // synthetic pit: dig the ground out from under the Dev in the real
++      // frame (the hole is filled with the background-only frame), so the
++      // Dev hovers over a hole exactly like a broken level would. The
++      // verifier then has to report a large gap.
++      const pit = { width: s1.width, height: s1.height, data: Buffer.from(s1.data) };
++      const PIT = 120;
++      for (let y = b.y + b.h; y < Math.min(s1.height, b.y + b.h + PIT); y++) {
++        for (let x = b.x; x < Math.min(s1.width, b.x + b.w); x++) {
++          const k = (y * s1.width + x) * 4;
++          pit.data[k] = s3.data[k]; pit.data[k + 1] = s3.data[k + 1];
++          pit.data[k + 2] = s3.data[k + 2]; pit.data[k + 3] = s3.data[k + 3];
++        }
++      }
++      const pitGap = supportGap(pit, s3, b, b.y + b.h);
++      rec.pitGap = pitGap.gap; rec.pitReason = pitGap.reason;
++      rec.pitDetected = pitGap.gap === null ? pitGap.reason === "none" : pitGap.gap > 40;
++
++      // synthetic lift: move the Dev's own pixels LIFT px up inside the real
++      // frame and leave the terrain where it is -> the Dev now hovers.
++      const syn = { width: s1.width, height: s1.height, data: Buffer.from(s1.data) };
+*** End Patch

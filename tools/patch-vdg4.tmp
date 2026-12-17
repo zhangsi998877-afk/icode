@@ -1,0 +1,10 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-    rec.ok = rendered && rec.stable && rec.devPixels > 0 && !rec.floating;
++    rec.ok = rendered && rec.stable && rec.devPixels > 0 && !rec.floating && !rec.unstableFrame;
+@@
+-    if (!rec.devPixels) rec.issues.push("Dev paints 0 pixels");
++    if (!rec.devPixels) rec.issues.push("Dev paints 0 pixels");
++    if (rec.unstableFrame) rec.issues.push("frame kept changing (level transition never settled)");
+*** End Patch

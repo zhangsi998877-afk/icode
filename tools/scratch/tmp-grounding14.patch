@@ -1,0 +1,8 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     const lifted = await page.evaluate((LIFT) => {
+@@
+     }, LIFT);
++    rec.lifted = lifted;
+*** End Patch

@@ -1,0 +1,53 @@
+[
+ {
+  "id": 1,
+  "schoolCnName": "ABC Code",
+  "schoolName": "ABC Code"
+ },
+ {
+  "id": 3,
+  "schoolCnName": "Code4Change",
+  "schoolName": "Code4Change"
+ },
+ {
+  "id": 4,
+  "schoolCnName": "Colégio Bonja",
+  "schoolName": "Colégio Bonja"
+ },
+ {
+  "id": 5,
+  "schoolCnName": "Escola Alef Peretz",
+  "schoolName": "Escola Alef Peretz"
+ },
+ {
+  "id": 7,
+  "schoolCnName": "Ikamva Youth",
+  "schoolName": "Ikamva Youth"
+ },
+ {
+  "id": 8,
+  "schoolCnName": "International Coders Club",
+  "schoolName": "International Coders Club"
+ },
+ {
+  "id": 9,
+  "schoolCnName": "kano capital school",
+  "schoolName": "kano capital school"
+ },
+ {
+  "id": 10,
+  "schoolCnName": "Kings College Budo",
+  "schoolName": "Kings College Budo"
+ },
+ {
+  "areaId": 310105,
+  "id": 13,
+  "schoolCnName": "YK Pao school",
+  "schoolName": "YK Pao school"
+ },
+ {
+  "id": 14,
+  "schoolCnName": "Madrid Team",
+  "schoolName": "Madrid Team"
+ }
+]

@@ -1,0 +1,15 @@
+*** Begin Patch
+*** Update File: tools/diag-control-shadow.mjs
+@@
+-// control state
+-await load(); await settle();
++// control state
++await load(); await settle();
++const canvas2 = await page.$("canvas");
+@@
+-const cVis = decodePng(await canvas.screenshot());
++const cVis = decodePng(await canvas2.screenshot());
+@@
+-const cBg = decodePng(await canvas.screenshot());
++const cBg = decodePng(await canvas2.screenshot());
+*** End Patch

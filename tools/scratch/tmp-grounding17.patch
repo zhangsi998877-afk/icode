@@ -1,0 +1,79 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-    // ---- negative control -------------------------------------------------
+-    // Erase the walkable tile the Dev stands on (through the engine's own
+-    // setTileGIDAt). The Dev must then visibly float, and the measured support
+-    // gap must grow. If it does not, the detector cannot be trusted.
+-    const ctrl = await page.evaluate(() => {
+-      const m = window._map;
+-      const comp = (m._components || []).find((c) => c.tiledMap);
+-      let dev = null;
+-      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) dev = c.getComponent("QiQi"); walk(c); } })(m);
+-      if (!comp || !dev) return { error: "no map/dev" };
+-      for (const l of comp.tiledMap.getLayers()) {
+-        if (!/^ground_/.test(l.getLayerName())) continue;
+-        const gid = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY));
+-        if (gid) { l.setTileGIDAt(0, dev.curPosX, dev.curPosY); return { layer: l.getLayerName(), gid, x: dev.curPosX, y: dev.curPosY }; }
+-      }
+-      return { error: "no ground tile under the Dev" };
+-    });
++    // ---- negative control -------------------------------------------------
++    // Hide every walkable ground layer and every spaceship. The Dev is then
++    // provably floating in the void, so the measured support gap must grow.
++    // A detector that cannot see this cannot be trusted to prove the opposite.
++    const ctrl = await page.evaluate(() => {
++      const m = window._map;
++      const comp = (m._components || []).find((c) => c.tiledMap);
++      if (!comp) return { error: "no map" };
++      const hiddenLayers = [];
++      for (const l of comp.tiledMap.getLayers()) {
++        if (/^ground_\d/.test(l.getLayerName())) { l.node.active = false; hiddenLayers.push(l.getLayerName()); }
++      }
++      let ships = 0;
++      (function walk(n) {
++        for (const c of n.children) {
++          if (c.getComponent && c.getComponent("AirShip")) { c.active = false; ships++; }
++          walk(c);
++        }
++      })(m);
++      return { hiddenLayers, ships };
++    });
+     rec.control = ctrl;
+-    if (!ctrl.error) {
++    if (!ctrl.error && ctrl.hiddenLayers.length) {
+       await page.waitForTimeout(320);
+       const m2 = await measure();
+       rec.controlGap = m2.gap;
+       rec.controlPixels = m2.pixels;
+       rec.controlBox = m2.box;
+-      if (process.env.GROUND_DEBUG) {
+-        const rows = [];
+-        const noDevCtl = null;
+-        const cc2 = decodePng(await canvas.screenshot());
+-        for (let y = (m2.box ? m2.box.y : 0) - 4; y < (m2.box ? m2.box.y + m2.box.h + 30 : 0); y++) {
+-          let hits = 0;
+-          for (let i = (m2.box ? m2.box.x : 0); i < (m2.box ? m2.box.x + m2.box.w : 1); i++) {
+-            const k = (y * cc2.width + i) * 4;
+-            const d = Math.abs(cc2.data[k] - C.data[k]) + Math.abs(cc2.data[k + 1] - C.data[k + 1]) + Math.abs(cc2.data[k + 2] - C.data[k + 2]);
+-            if (d > 24) hits++;
+-          }
+-          rows.push(y + ":" + hits);
+-        }
+-        rec.controlRows = rows.join(" ");
+-      }
+-      await page.evaluate((c) => {
++      await page.evaluate(() => {
+         const m = window._map;
+-        const comp = (m._components || []).find((x) => x.tiledMap);
+-        for (const l of comp.tiledMap.getLayers()) if (l.getLayerName() === c.layer) l.setTileGIDAt(c.gid, c.x, c.y);
+-      }, ctrl);
++        const comp = (m._components || []).find((x) => x.tiledMap);
++        for (const l of comp.tiledMap.getLayers()) l.node.active = true;
++        (function walk(n) {
++          for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); }
++        })(m);
++      });
+       await page.waitForTimeout(200);
+     }
+*** End Patch

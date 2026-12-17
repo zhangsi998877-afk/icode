@@ -1,0 +1,290 @@
+[
+ {
+  "path": "sp/airship_lu/skeleton.json",
+  "uuidToken": "fe9Cq0RVtGYp9Fj7aekNbN",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\fe\\fef42ab4-455b-4662-9f45-8fb69e90d6cd.json",
+  "targetRel": "static/game/res/import/fe/fef42ab4-455b-4662-9f45-8fb69e90d6cd.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\c8\\c85aff01-9178-4151-b395-51e575e4be83.atlas",
+  "textureTok": "4fIGbVRXNKQIioUAiUQrq1",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\4f\\4f2066d5-4573-4a40-88a8-50089442bab5.json"
+ },
+ {
+  "path": "sp/airship_rd/skeleton.json",
+  "uuidToken": "4ax/K18vhP7q1i0hEq1PfU",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\4a\\4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4.json",
+  "targetRel": "static/game/res/import/4a/4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\d8\\d8542ad2-e64c-4ec8-884e-9cc8a6ddb6f1.atlas",
+  "textureTok": "e47F9fkLlLd4/Qpl44/IOM",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\e4\\e4ec5f5f-90b9-4b77-8fd0-a65e38fc838c.json"
+ },
+ {
+  "path": "sp/brokenpower/skeleton.json",
+  "uuidToken": "42tgqp6pxAYqZLG1zX3oBB",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\42\\42b60aa9-ea9c-4062-a64b-1b5cd7de8041.json",
+  "targetRel": "static/game/res/import/42/42b60aa9-ea9c-4062-a64b-1b5cd7de8041.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\d9\\d9c2ec37-966a-4e78-880b-697012a6db9f.atlas",
+  "textureTok": "78u2N3S0pGH4riZzU3FGwU",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\78\\78bb6377-4b4a-461f-8ae2-673537146c14.json"
+ },
+ {
+  "path": "sp/freeairship_lu/skeleton.json",
+  "uuidToken": "c4/jVk6CRC8ZdYgwt3WEV9",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\c4\\c4fe3564-e824-42f1-9758-830b7758457d.json",
+  "targetRel": "static/game/res/import/c4/c4fe3564-e824-42f1-9758-830b7758457d.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\04\\0400789b-3b81-4a48-8ab6-1fcc644f01ce.atlas",
+  "textureTok": "98900TOehDmYG26HgHkiDb",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\98\\98f74d13-39e8-4399-81b6-e878079220db.json"
+ },
+ {
+  "path": "sp/freeairship_rd/skeleton.json",
+  "uuidToken": "aco4RtzvZKDJn9eN90nJKv",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\ac\\aca3846d-cef6-4a0c-99fd-78df749c92af.json",
+  "targetRel": "static/game/res/import/ac/aca3846d-cef6-4a0c-99fd-78df749c92af.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\47\\47213889-f6ec-4aa1-af0a-938d0d9d5bf3.atlas",
+  "textureTok": "cc7951TEhF45zhVHtSgByp",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\cc\\ccefde75-4c48-45e3-9ce1-547b52801ca9.json"
+ },
+ {
+  "path": "sp/freepower/skeleton.json",
+  "uuidToken": "9a/2652HBFB5fm5H64Ii6J",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\9a\\9aff6eb9-d870-4507-97e6-e47eb8222e89.json",
+  "targetRel": "static/game/res/import/9a/9aff6eb9-d870-4507-97e6-e47eb8222e89.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\ef\\ef98a6b7-b6b9-4002-9876-1c57e8bc6519.atlas",
+  "textureTok": "9cJVbrLphK+4Z1SVq3wAxK",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\9c\\9c2556eb-2e98-4afb-8675-495ab7c00c4a.json"
+ },
+ {
+  "path": "sp/freepower161/skeleton.json",
+  "uuidToken": "86aBWPmhtAQZ2RVhUpdFh+",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\86\\8668158f-9a1b-4041-9d91-56152974587e.json",
+  "targetRel": "static/game/res/import/86/8668158f-9a1b-4041-9d91-56152974587e.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\a9\\a92dff21-c4a8-46ae-aabc-228e9ff87c4e.atlas",
+  "textureTok": "14Zi17H5lFUIGzhAZmgcpw",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\14\\14662d7b-1f99-4550-81b3-84066681ca70.json"
+ },
+ {
+  "path": "sp/freepower2/skeleton.json",
+  "uuidToken": "fcE+zNKDdFiKkryjfT8mMm",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\fc\\fc13eccd-2837-4588-a92b-ca37d3f26326.json",
+  "targetRel": "static/game/res/import/fc/fc13eccd-2837-4588-a92b-ca37d3f26326.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\c3\\c34b7853-f52f-4c29-9a9f-2f7a76838cfd.atlas",
+  "textureTok": "29PXtaGYRD47sXH0PCfUKe",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\29\\293d7b5a-1984-43e3-bb17-1f43c27d429e.json"
+ },
+ {
+  "path": "sp/freepower81/skeleton.json",
+  "uuidToken": "9abtlaeKBLmLoqZM7mQI1o",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\9a\\9a6ed95a-78a0-4b98-ba2a-64cee6408d68.json",
+  "targetRel": "static/game/res/import/9a/9a6ed95a-78a0-4b98-ba2a-64cee6408d68.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\8e\\8e7e9d91-a911-4e55-b2db-cf061cbc517a.atlas",
+  "textureTok": "5dV2brD6VC67ruu5zt5UdR",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\5d\\5d5766eb-0fa5-42eb-baee-bb9cede54751.json"
+ },
+ {
+  "path": "sp/hero_2_rd/skeleton.json",
+  "uuidToken": "82Y6A3aHRJTL2BnJccHfBp",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\82\\8263a037-6874-494c-bd81-9c971c1df069.json",
+  "targetRel": "static/game/res/import/82/8263a037-6874-494c-bd81-9c971c1df069.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\34\\34e222ca-78d6-4caf-ac71-f628c8eca206.atlas",
+  "textureTok": "9dWMf9Pu5M/r2yFsvhLN9q",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\9d\\9d58c7fd-3eee-4cfe-bdb2-16cbe12cdf6a.json"
+ },
+ {
+  "path": "sp/hero_2_ru/image/skeleton.json",
+  "uuidToken": "eblnA92JdLQ7YQ/6PMs/R2",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\eb\\eb96703d-d897-4b43-b610-ffa3ccb3f476.json",
+  "targetRel": "static/game/res/import/eb/eb96703d-d897-4b43-b610-ffa3ccb3f476.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\bd\\bd25f3aa-2324-49be-86dc-57df78d15e30.atlas",
+  "textureTok": "1fd1Xeqy1JqZ8Ji7OdObTY",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\1f\\1f7755de-ab2d-49a9-9f09-8bb39d39b4d8.json"
+ },
+ {
+  "path": "sp/hero_2_ru/skeleton.json",
+  "uuidToken": "52l8SI2KxOGY8kXD04sGLX",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\52\\5297c488-d8ac-4e19-8f24-5c3d38b062d7.json",
+  "targetRel": "static/game/res/import/52/5297c488-d8ac-4e19-8f24-5c3d38b062d7.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\b8\\b8ef03a9-b5f0-4762-82e3-e7b5ac00995a.atlas",
+  "textureTok": "77/oT0+ZNIibzAVS7a0Gi5",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\77\\77fe84f4-f993-4889-bcc0-552edad068b9.json"
+ },
+ {
+  "path": "sp/path/skeleton.json",
+  "uuidToken": "d0nXcE1o1P9bDd8jE0+tTA",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\d0\\d09d7704-d68d-4ff5-b0dd-f23134fad4c0.json",
+  "targetRel": "static/game/res/import/d0/d09d7704-d68d-4ff5-b0dd-f23134fad4c0.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\19\\19e5fe0a-6b5a-4f7e-9f20-fb7223d14240.atlas",
+  "textureTok": "c4/u4esMhLmbxW5//3ygSU",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\c4\\c4feee1e-b0c8-4b99-bc56-e7fff7ca0494.json"
+ },
+ {
+  "path": "sp/power/skeleton.json",
+  "uuidToken": "1ewqu29FxBF5vtCANply9s",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\1e\\1ec2abb6-f45c-4117-9bed-080369972f6c.json",
+  "targetRel": "static/game/res/import/1e/1ec2abb6-f45c-4117-9bed-080369972f6c.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\d7\\d724fae1-4588-4dfe-ace4-df85baa28f28.atlas",
+  "textureTok": "1eMdY2ix9A/6Np+T291+9/",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\1e\\1e31d636-8b1f-40ff-a369-f93dbdd7ef7f.json"
+ },
+ {
+  "path": "sp/power1200/skeleton.json",
+  "uuidToken": "2bdfZ18wNAPbMtfAv6zE8x",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\2b\\2b75f675-f303-403d-b32d-7c0bfacc4f31.json",
+  "targetRel": "static/game/res/import/2b/2b75f675-f303-403d-b32d-7c0bfacc4f31.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\fb\\fb0a8c5e-ccb8-44ec-8ad6-e1e3b26fac62.atlas",
+  "textureTok": "25GLPvlcVDrq3AAN/W0JpZ",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\25\\2518b3ef-95c5-43ae-adc0-00dfd6d09a59.json"
+ },
+ {
+  "path": "sp/power2/skeleton.json",
+  "uuidToken": "06/2KKoIlL2aug6Skhp6f2",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\06\\06ff628a-a089-4bd9-aba0-e92921a7a7f6.json",
+  "targetRel": "static/game/res/import/06/06ff628a-a089-4bd9-aba0-e92921a7a7f6.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\ab\\ab8338b0-f128-494d-8775-31b37e87537b.atlas",
+  "textureTok": "06jz41HTFCf4SgjK3hQe2h",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\06\\068f3e35-1d31-427f-84a0-8cade141eda1.json"
+ },
+ {
+  "path": "sp/power51/skeleton.json",
+  "uuidToken": "71AMxpY51JA4Q5/cBEAN4e",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\71\\7100cc69-639d-4903-8439-fdc04400de1e.json",
+  "targetRel": "static/game/res/import/71/7100cc69-639d-4903-8439-fdc04400de1e.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\00\\00ebdc36-eae5-446c-9811-228b0f0f22c2.atlas",
+  "textureTok": "fc/lyxspRIVKiVbayfyl6q",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\fc\\fcfe5cb1-b294-4854-a895-6dac9fca5eaa.json"
+ },
+ {
+  "path": "sp/power52/bk/skeleton.json",
+  "uuidToken": "74X4HXPWhPqqZ4VFxgWhal",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\74\\745f81d7-3d68-4faa-a678-545c605a16a5.json",
+  "targetRel": "static/game/res/import/74/745f81d7-3d68-4faa-a678-545c605a16a5.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\c7\\c78d22bf-a74d-4bbc-a0ce-e03538299c51.atlas",
+  "textureTok": "4d848x/XBOz4+N/BkgGYM5",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\4d\\4df38f31-fd70-4ecf-8f8d-fc1920198339.json"
+ },
+ {
+  "path": "sp/power52/skeleton.json",
+  "uuidToken": "85j4AWiOJGULTJYW6R8Y9z",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\85\\858f8016-88e2-4650-b4c9-616e91f18f73.json",
+  "targetRel": "static/game/res/import/85/858f8016-88e2-4650-b4c9-616e91f18f73.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\6d\\6d2fe4ec-b40a-4dc8-9c01-d4d7b708b22e.atlas",
+  "textureTok": "58dAzSMZdASoYwpLlUIT7O",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\58\\58740cd2-3197-404a-8630-a4b954213ece.json"
+ },
+ {
+  "path": "sp/power54/bk/skeleton.json",
+  "uuidToken": "77joULiQRGgpRoF7AfJ+v9",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\77\\778e850b-8904-4682-9468-17b01f27ebfd.json",
+  "targetRel": "static/game/res/import/77/778e850b-8904-4682-9468-17b01f27ebfd.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\ab\\ab3be0f1-f979-484b-8077-1380f77c5e7d.atlas",
+  "textureTok": "4dHjQ4SCVG2Z/ZiT/abx4A",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\4d\\4d1e3438-4825-46d9-9fd9-893fda6f1e00.json"
+ },
+ {
+  "path": "sp/power54/skeleton.json",
+  "uuidToken": "99xRvPF9ZJGqdPCnJR41E3",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\99\\99c51bcf-17d6-491a-a74f-0a7251e35137.json",
+  "targetRel": "static/game/res/import/99/99c51bcf-17d6-491a-a74f-0a7251e35137.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\eb\\ebb388ea-109e-4f25-a0c7-2b2098d59877.atlas",
+  "textureTok": "63BOtRgOZHqpHhkxXCfT7C",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\63\\6304eb51-80e6-47aa-91e1-9315c27d3ec2.json"
+ },
+ {
+  "path": "sp/power55/skeleton.json",
+  "uuidToken": "9dOuCQIgJBm4B7aTcNvGbW",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\9d\\9d3ae090-2202-419b-807b-69370dbc66d6.json",
+  "targetRel": "static/game/res/import/9d/9d3ae090-2202-419b-807b-69370dbc66d6.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\c2\\c2d84a11-041e-4954-982b-3903dfe809cf.atlas",
+  "textureTok": "4bLhsRJJBJFa3pYiFAHnHb",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\4b\\4b2e1b11-2490-4915-ade9-6221401e71db.json"
+ },
+ {
+  "path": "sp/power56/skeleton.json",
+  "uuidToken": "a0IvGQxRJHAr58VJt9XOhh",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\a0\\a022f190-c512-4702-be7c-549b7d5ce861.json",
+  "targetRel": "static/game/res/import/a0/a022f190-c512-4702-be7c-549b7d5ce861.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\b1\\b1adae36-5ad3-44c1-ad2d-f85b4ccf2d12.atlas",
+  "textureTok": "b8kYiRPZ5ClZQ2Kf+HWB/N",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\b8\\b8918891-3d9e-4295-9436-29ff87581fcd.json"
+ },
+ {
+  "path": "sp/power57/skeleton.json",
+  "uuidToken": "04E1rU3iROkqTBVpl9P+pu",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\04\\04135ad4-de24-4e92-a4c1-56997d3fea6e.json",
+  "targetRel": "static/game/res/import/04/04135ad4-de24-4e92-a4c1-56997d3fea6e.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\2f\\2fc64cf0-afef-463c-86d6-ef9700ae2081.atlas",
+  "textureTok": "aepCS0Z89IWbR1vdzJ8QFa",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\ae\\aea424b4-67cf-4859-b475-bddcc9f1015a.json"
+ },
+ {
+  "path": "sp/power58/skeleton.json",
+  "uuidToken": "39UWeJtktGW6mO7wIdgWZ5",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\39\\39516789-b64b-465b-a98e-ef021d816679.json",
+  "targetRel": "static/game/res/import/39/39516789-b64b-465b-a98e-ef021d816679.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\34\\34c933f6-bf5a-4255-9a5a-6da01f975236.atlas",
+  "textureTok": "68bX5ApNVFLK3zk3xnblbG",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\68\\686d7e40-a4d5-452c-adf3-937c676e56c6.json"
+ },
+ {
+  "path": "sp/power59_bk/skeleton.json",
+  "uuidToken": "f3HkPlXZROLoLJa5tgJHc9",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\f3\\f31e43e5-5d94-4e2e-82c9-6b9b6024773d.json",
+  "targetRel": "static/game/res/import/f3/f31e43e5-5d94-4e2e-82c9-6b9b6024773d.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\f8\\f8dfac8d-9c32-49af-bc58-3ee7d6cefbc2.atlas",
+  "textureTok": "65oxaj9DNALL+S/5s5llwd",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\65\\65a316a3-f433-402c-bf92-ff9b39965c1d.json"
+ },
+ {
+  "path": "sp/power59/skeleton.json",
+  "uuidToken": "04d3v3qUxERoynYLdIX82P",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\04\\04777bf7-a94c-4446-8ca7-60b7485fcd8f.json",
+  "targetRel": "static/game/res/import/04/04777bf7-a94c-4446-8ca7-60b7485fcd8f.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\87\\87636c83-2644-40a1-b526-d3213a377499.atlas",
+  "textureTok": "e0RpF4EvJBWYxKFYGSRZNo",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\e0\\e0469178-12f2-4159-8c4a-158192459368.json"
+ },
+ {
+  "path": "sp/power591/skeleton.json",
+  "uuidToken": "d1311rDCBHWb6ZuWn0JFA1",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\d1\\d1df5d6b-0c20-4759-be99-b969f4245035.json",
+  "targetRel": "static/game/res/import/d1/d1df5d6b-0c20-4759-be99-b969f4245035.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\3e\\3eec2f50-17f4-4f11-96de-e59460a93606.atlas",
+  "textureTok": "015VrjO7VPnImdcBVXK5er",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\01\\01e55ae3-3bb5-4f9c-899d-7015572b97ab.json"
+ },
+ {
+  "path": "sp/power60/skeleton.json",
+  "uuidToken": "9fFRctHCFEcow6DThdBTDo",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\9f\\9f15172d-1c21-4472-8c3a-0d385d0530e8.json",
+  "targetRel": "static/game/res/import/9f/9f15172d-1c21-4472-8c3a-0d385d0530e8.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\54\\543a3194-9fb1-4e5c-9df4-64400ce375a0.atlas",
+  "textureTok": "107APduC1FCLCZqevHlMsd",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\10\\10ec03dd-b82d-4508-b099-a9ebc794cb1d.json"
+ },
+ {
+  "path": "sp/power61/skeleton.json",
+  "uuidToken": "09M5lh0PhN1bcIMyysure9",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\09\\09339961-d0f8-4dd5-b708-332cacbab7bd.json",
+  "targetRel": "static/game/res/import/09/09339961-d0f8-4dd5-b708-332cacbab7bd.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\69\\69b351b3-ffa7-4db1-9d7b-8ce02a7b12b4.atlas",
+  "textureTok": "1aHfebZ1FPULWNUUpJB+Vr",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\1a\\1a1df79b-6751-4f50-b58d-514a4907e56b.json"
+ },
+ {
+  "path": "sp/santa001/skeleton.json",
+  "uuidToken": "34fjKl/aVCRIXRsRLGLtPG",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\34\\347e32a5-fda5-4244-85d1-b112c62ed3c6.json",
+  "targetRel": "static/game/res/import/34/347e32a5-fda5-4244-85d1-b112c62ed3c6.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\fb\\fbbd060e-cb91-4e29-9f1a-e4c24df1b12e.atlas",
+  "textureTok": "40SvYpkXtLuabHDwEeORgl",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\40\\404af629-917b-4bb9-a6c7-0f011e391825.json"
+ },
+ {
+  "path": "sp/skeleton.json",
+  "uuidToken": "8eHv4p+A9IELxbmPWqZxQP",
+  "target": "ide-live\\mirror\\ide\\static\\game\\res\\import\\8e\\8e1efe29-f80f-4810-bc5b-98f5aa67140f.json",
+  "targetRel": "static/game/res/import/8e/8e1efe29-f80f-4810-bc5b-98f5aa67140f.json",
+  "atlasFile": "ide-live\\mirror\\ide\\static\\game\\res\\raw-assets\\04\\0482bc68-c09a-46b1-9f1c-d55995504435.atlas",
+  "textureTok": "57XVR3GghH4ahsUCWuBBRa",
+  "textureFile": "ide-live\\mirror\\ide\\static\\game\\res\\import\\57\\575d5477-1a08-47e1-a86c-5025ae04145a.json"
+ }
+]

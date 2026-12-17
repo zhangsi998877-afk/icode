@@ -1,0 +1,8 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+       const target = comp.curQiQi || comp.node;
++      if (!target || !target.position) {
++        return { error: "no target", curQiQi: typeof comp.curQiQi, qiqiRU: comp.qiqiRU && comp.qiqiRU.name, qiqiRD: comp.qiqiRD && comp.qiqiRD.name, nodeChildren: (comp.node.children || []).map((c) => c.name + ":" + ((c._components || []).map((x) => x.constructor && x.constructor.name).join("|"))) };
++      }
+*** End Patch

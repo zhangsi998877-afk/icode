@@ -1,0 +1,23 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+       const m2 = await measure();
+       rec.controlGap = m2.gap;
+       rec.controlPixels = m2.pixels;
++      rec.controlBox = m2.box;
++      if (process.env.GROUND_DEBUG) {
++        const rows = [];
++        const noDevCtl = null;
++        const cc2 = decodePng(await canvas.screenshot());
++        for (let y = (m2.box ? m2.box.y : 0) - 4; y < (m2.box ? m2.box.y + m2.box.h + 30 : 0); y++) {
++          let hits = 0;
++          for (let i = (m2.box ? m2.box.x : 0); i < (m2.box ? m2.box.x + m2.box.w : 1); i++) {
++            const k = (y * cc2.width + i) * 4;
++            const d = Math.abs(cc2.data[k] - C.data[k]) + Math.abs(cc2.data[k + 1] - C.data[k + 1]) + Math.abs(cc2.data[k + 2] - C.data[k + 2]);
++            if (d > 24) hits++;
++          }
++          rows.push(y + ":" + hits);
++        }
++        rec.controlRows = rows.join(" ");
++      }
+*** End Patch

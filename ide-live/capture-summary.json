@@ -1,0 +1,80 @@
+[
+ {
+  "mode": 0,
+  "game": 26117701,
+  "alias": "图形化小低组",
+  "rendered": false,
+  "info": {
+   "url": "https://ide.icode.org.cn/?highLevel=1&mode=0&game=26117701&channel=learn_2026",
+   "text": "登录过期 登录信息已过期请重新登录 ICode赛事专属训练平台（图形化小低组） ♘ 0 ☰ 0 ☰ 菜单 𑁍 中文 ☓ 退出 D C V F 1 Dev行走 Dev 右转 ▾ 1 飞船前进 飞船 右转 ▾ 等待 4 重复 次 执行 如果 执行 = ▾ 并且 ▾ 赋值 a ▾ 为 赋值 b ▾ 为 将 a ▾ 增加 将 b ▾ 增加 1 a ▾ b ▾ 1 1 + ▾ 定义 函数 - 定义 函数 - 返回 如果 返回 D C V F",
+   "canvas": true,
+   "devtool": false
+  },
+  "shot": "D:\\kaifa_stu\\icode\\ide-live\\track-26117701.png"
+ },
+ {
+  "mode": 0,
+  "game": 26117702,
+  "alias": "图形化小高组",
+  "rendered": false,
+  "info": {
+   "url": "https://ide.icode.org.cn/?highLevel=1&mode=0&game=26117702&channel=learn_2026",
+   "text": "登录过期 登录信息已过期请重新登录 ICode赛事专属训练平台（图形化小高组） ♘ 0 ☰ 0 ☰ 菜单 𑁍 中文 ☓ 退出 D C V F 1 Dev行走 Dev 右转 ▾ 1 飞船前进 飞船 右转 ▾ 等待 4 重复 次 执行 如果 执行 = ▾ 并且 ▾ 赋值 a ▾ 为 赋值 b ▾ 为 将 a ▾ 增加 将 b ▾ 增加 1 a ▾ b ▾ 1 1 + ▾ 定义 函数 - 定义 函数 - 返回 如果 返回 D C V F",
+   "canvas": true,
+   "devtool": false
+  },
+  "shot": "D:\\kaifa_stu\\icode\\ide-live\\track-26117702.png"
+ },
+ {
+  "mode": 1,
+  "game": 26117711,
+  "alias": "Python小高组",
+  "rendered": false,
+  "info": {
+   "url": "https://ide.icode.org.cn/?highLevel=1&mode=1&game=26117711&channel=learn_2026",
+   "text": "登录过期 登录信息已过期请重新登录 ICode赛事专属训练平台（Python小高组） ♘ 0 ☰ 0 ☰ 菜单 𑁍 中文 ☓ 退出 1",
+   "canvas": true,
+   "devtool": false
+  },
+  "shot": "D:\\kaifa_stu\\icode\\ide-live\\track-26117711.png"
+ },
+ {
+  "mode": 1,
+  "game": 26117712,
+  "alias": "Python中学组",
+  "rendered": true,
+  "info": {
+   "url": "https://ide.icode.org.cn/?highLevel=1&mode=1&game=26117712&channel=learn_2026",
+   "text": "ICode赛事专属训练平台（Python中学组） 测试学生 剩余: 12d 120 / 120 ♘ 146 ☰ 19 ☰ 菜单 𑁍 中文 ☓ 退出 1 2 # 在本关卡中，您不能使用for,while,map,enumerate,enum等结构来完成任务。 # 你必须使用递归来解决完成这个任务。 step turnLeft turnRight for while function if if_else wait power",
+   "canvas": true,
+   "devtool": false
+  },
+  "shot": "D:\\kaifa_stu\\icode\\ide-live\\track-26117712.png"
+ },
+ {
+  "mode": 2,
+  "game": 26117721,
+  "alias": "C++小学组",
+  "rendered": false,
+  "info": {
+   "url": "https://ide.icode.org.cn/?highLevel=1&mode=2&game=26117721&channel=learn_2026",
+   "text": "登录过期 登录信息已过期请重新登录 ICode赛事专属训练平台（C++小学组） ♘ 0 ☰ 0 ☰ 菜单 𑁍 中文 ☓ 退出 1",
+   "canvas": true,
+   "devtool": false
+  },
+  "shot": "D:\\kaifa_stu\\icode\\ide-live\\track-26117721.png"
+ },
+ {
+  "mode": 2,
+  "game": 26117722,
+  "alias": "C++中学组",
+  "rendered": false,
+  "info": {
+   "url": "https://ide.icode.org.cn/?highLevel=1&mode=2&game=26117722&channel=learn_2026",
+   "text": "登录过期 登录信息已过期请重新登录 ICode赛事专属训练平台（C++中学组） ♘ 0 ☰ 0 ☰ 菜单 𑁍 中文 ☓ 退出 1",
+   "canvas": true,
+   "devtool": false
+  },
+  "shot": "D:\\kaifa_stu\\icode\\ide-live\\track-26117722.png"
+ }
+]

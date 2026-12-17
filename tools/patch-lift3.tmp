@@ -1,0 +1,6 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding-lift.mjs
+@@
+-  return { changed: n, bbox: maxX < 0 ? null : { x: minX, y: minY, w: maxX - minX + 1, h: maxY - maxY + 1 } };
++  return { changed: n, bbox: maxX < 0 ? null : { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1 } };
+*** End Patch

@@ -1,0 +1,13 @@
+import { readFileSync, writeFileSync } from "node:fs";
+const j = JSON.parse(readFileSync("./evidence/23-2026final.json", "utf8"));
+const nr = j.normalized_result;
+const art = nr.steps.at(-1).artifacts || {};
+if (art.screenshot) writeFileSync("./evidence/23-2026final.png", Buffer.from(art.screenshot.value.data_base64, "base64"));
+console.log("=== xhr ===");
+const reqs = (nr.events.items || []).filter(x => x.kind === "request");
+for (const e of reqs.filter(x => x.resource_type === "xhr")) console.log("  ", String(e.url.url).replace("http://127.0.0.1:8080", ""));
+console.log("external:", reqs.filter(x => !String(x.url.url).includes("127.0.0.1:8080")).map(x => x.url.url).join(", ") || "(none)");
+console.log("=== a11y ===");
+console.log((art.accessibility && art.accessibility.value.text || "(none)").slice(0, 800));
+console.log("=== history ===");
+console.log(JSON.stringify(art.history && art.history.value || {}).slice(0, 400));

@@ -1,0 +1,21 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding-lift.mjs
+@@
+ import { decodePng } from "./lib/png.mjs";
++import { encodePng } from "./lib/crop-png.mjs";
+@@
+-        const l1 = decodePng(await canvas.screenshot());
++        const l1 = decodePng(await canvas.screenshot());
++        {
++          const b = dev.bbox;
++          const W = 170, H = 130, S = 3;
++          const ox = Math.max(0, b.x - 50), oy = Math.max(0, b.y + b.h - 70);
++          const out = Buffer.alloc(W * S * H * S * 4, 0);
++          for (let j = 0; j < H * S; j++) for (let i = 0; i < W * S; i++) {
++            const sx = Math.min(l1.width - 1, ox + Math.floor(i / S));
++            const sy = Math.min(l1.height - 1, oy + Math.floor(j / S));
++            l1.data.copy(out, (j * W * S + i) * 4, (sy * l1.width + sx) * 4, (sy * l1.width + sx) * 4 + 4);
++          }
++          fs.writeFileSync(path.join(OUT, `lift-${game}-L${level}-sign${sign}.png`), encodePng(W * S, H * S, out));
++        }
+*** End Patch

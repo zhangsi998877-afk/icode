@@ -1,0 +1,11 @@
+import { readFileSync } from "node:fs";
+const nr = JSON.parse(readFileSync("D:/kaifa_stu/icode/evidence/10-original-login.json", "utf8")).normalized_result;
+const items = nr.events.items || [];
+const kinds = {};
+for (const e of items) kinds[e.kind] = (kinds[e.kind] || 0) + 1;
+console.log("event kinds:", JSON.stringify(kinds));
+console.log("--- non-request events ---");
+for (const e of items.filter(x => x.kind !== "request")) console.log(JSON.stringify(e).slice(0, 500));
+console.log("--- a11y (original login) ---");
+const art = nr.steps.at(-1).artifacts || {};
+console.log((art.accessibility && art.accessibility.value.text || "(none)").slice(0, 1200));

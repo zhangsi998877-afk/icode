@@ -1,0 +1,770 @@
+[
+  {
+    "url": "https://c.icode.org.cn/static/img/DevBg.4c18593.svg",
+    "rel": "static/img/DevBg.4c18593.svg",
+    "bytes": 29747,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/btn_blockly_2.fd9c2d5.png",
+    "rel": "static/img/btn_blockly_2.fd9c2d5.png",
+    "bytes": 49617,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/btn_python_3.ede66a4.png",
+    "rel": "static/img/btn_python_3.ede66a4.png",
+    "bytes": 10969,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/cpp_mode_21.2ec2f9b.jpg",
+    "rel": "static/img/cpp_mode_21.2ec2f9b.jpg",
+    "bytes": 20717,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/python_mode_11.eacd2c7.png",
+    "rel": "static/img/python_mode_11.eacd2c7.png",
+    "bytes": 11366,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/python_mode_12.2acff61.png",
+    "rel": "static/img/python_mode_12.2acff61.png",
+    "bytes": 11344,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/register.3e3ae3e.png",
+    "rel": "static/img/register.3e3ae3e.png",
+    "bytes": 14023,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/register2023.3e3ae3e.png",
+    "rel": "static/img/register2023.3e3ae3e.png",
+    "bytes": 14023,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/std_enter.6188971.png",
+    "rel": "static/img/std_enter.6188971.png",
+    "bytes": 10933,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/std_register.3e08bd9.png",
+    "rel": "static/img/std_register.3e08bd9.png",
+    "bytes": 10479,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/title2026.5894491.png",
+    "rel": "static/img/title2026.5894491.png",
+    "bytes": 286752,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/fonts/element-icons.535877f.woff",
+    "rel": "/static/fonts/element-icons.535877f.woff",
+    "bytes": 28200,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/fonts/element-icons.732389d.ttf",
+    "rel": "/static/fonts/element-icons.732389d.ttf",
+    "bytes": 55956,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/rankBg2023.ce8efe2.png",
+    "rel": "/static/img/rankBg2023.ce8efe2.png",
+    "bytes": 140577,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/OKConfirmBtn.5c33c14.png",
+    "rel": "/static/img/OKConfirmBtn.5c33c14.png",
+    "bytes": 20831,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/PopUp_bg.f9773b5.png",
+    "rel": "/static/img/PopUp_bg.f9773b5.png",
+    "bytes": 73139,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/CancelBtn.5822124.png",
+    "rel": "/static/img/CancelBtn.5822124.png",
+    "bytes": 19029,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/OKBtn.f87eb6f.png",
+    "rel": "/static/img/OKBtn.f87eb6f.png",
+    "bytes": 17959,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/rankBg.ce8efe2.png",
+    "rel": "/static/img/rankBg.ce8efe2.png",
+    "bytes": 140577,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/h4-background-img-1.abebabe.png",
+    "rel": "/static/img/h4-background-img-1.abebabe.png",
+    "bytes": 99972,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/background.ec6d479.png",
+    "rel": "/static/img/background.ec6d479.png",
+    "bytes": 26780,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/steZh.301cde3.png",
+    "rel": "/static/img/steZh.301cde3.png",
+    "bytes": 20457,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/steEn.336cfac.png",
+    "rel": "/static/img/steEn.336cfac.png",
+    "bytes": 20959,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/myPoints-modified.04810ad.png",
+    "rel": "/static/img/myPoints-modified.04810ad.png",
+    "bytes": 15477,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/std_bg.859c678.png",
+    "rel": "/static/img/std_bg.859c678.png",
+    "bytes": 261134,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ad.28c06e2.svg",
+    "rel": "/static/img/ad.28c06e2.svg",
+    "bytes": 30701,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ad.b0061f4.svg",
+    "rel": "/static/img/ad.b0061f4.svg",
+    "bytes": 29374,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/af.3ce6fa6.svg",
+    "rel": "/static/img/af.3ce6fa6.svg",
+    "bytes": 19253,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/af.8cc13c0.svg",
+    "rel": "/static/img/af.8cc13c0.svg",
+    "bytes": 19074,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/as.32ab049.svg",
+    "rel": "/static/img/as.32ab049.svg",
+    "bytes": 30486,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/as.08ca19b.svg",
+    "rel": "/static/img/as.08ca19b.svg",
+    "bytes": 30994,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/aw.b160655.svg",
+    "rel": "/static/img/aw.b160655.svg",
+    "bytes": 10355,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bm.cacf003.svg",
+    "rel": "/static/img/bm.cacf003.svg",
+    "bytes": 22501,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bm.20288a1.svg",
+    "rel": "/static/img/bm.20288a1.svg",
+    "bytes": 22437,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bn.58be36c.svg",
+    "rel": "/static/img/bn.58be36c.svg",
+    "bytes": 13347,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bn.e6229dd.svg",
+    "rel": "/static/img/bn.e6229dd.svg",
+    "bytes": 13493,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bo.08c23d6.svg",
+    "rel": "/static/img/bo.08c23d6.svg",
+    "bytes": 103314,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bo.773f360.svg",
+    "rel": "/static/img/bo.773f360.svg",
+    "bytes": 105129,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bt.db2d8ae.svg",
+    "rel": "/static/img/bt.db2d8ae.svg",
+    "bytes": 24784,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bt.7980c7a.svg",
+    "rel": "/static/img/bt.7980c7a.svg",
+    "bytes": 24510,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bz.2a39104.svg",
+    "rel": "/static/img/bz.2a39104.svg",
+    "bytes": 42642,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/bz.8689640.svg",
+    "rel": "/static/img/bz.8689640.svg",
+    "bytes": 42775,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/dm.bffb342.svg",
+    "rel": "/static/img/dm.bffb342.svg",
+    "bytes": 15787,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/dm.bc9ddfe.svg",
+    "rel": "/static/img/dm.bc9ddfe.svg",
+    "bytes": 16266,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/do.fe777ef.svg",
+    "rel": "/static/img/do.fe777ef.svg",
+    "bytes": 41376,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/do.07ad6f1.svg",
+    "rel": "/static/img/do.07ad6f1.svg",
+    "bytes": 42358,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ec.670e102.svg",
+    "rel": "/static/img/ec.670e102.svg",
+    "bytes": 28777,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ec.5f14d4f.svg",
+    "rel": "/static/img/ec.5f14d4f.svg",
+    "bytes": 29347,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/es.4a45e07.svg",
+    "rel": "/static/img/es.4a45e07.svg",
+    "bytes": 81677,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/es.085f413.svg",
+    "rel": "/static/img/es.085f413.svg",
+    "bytes": 83056,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/fj.134f183.svg",
+    "rel": "/static/img/fj.134f183.svg",
+    "bytes": 24201,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/fj.b5698f5.svg",
+    "rel": "/static/img/fj.b5698f5.svg",
+    "bytes": 24214,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/fk.1dad502.svg",
+    "rel": "/static/img/fk.1dad502.svg",
+    "bytes": 28833,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/fk.122cf26.svg",
+    "rel": "/static/img/fk.122cf26.svg",
+    "bytes": 28577,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/gs.cba1797.svg",
+    "rel": "/static/img/gs.cba1797.svg",
+    "bytes": 31527,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/gs.144512f.svg",
+    "rel": "/static/img/gs.144512f.svg",
+    "bytes": 31929,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/gt.7175829.svg",
+    "rel": "/static/img/gt.7175829.svg",
+    "bytes": 31671,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/gt.ecac4a8.svg",
+    "rel": "/static/img/gt.ecac4a8.svg",
+    "bytes": 31671,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/hr.824ab44.svg",
+    "rel": "/static/img/hr.824ab44.svg",
+    "bytes": 31032,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/hr.df2be25.svg",
+    "rel": "/static/img/hr.df2be25.svg",
+    "bytes": 31643,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ht.b48bf62.svg",
+    "rel": "/static/img/ht.b48bf62.svg",
+    "bytes": 13350,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ht.4836361.svg",
+    "rel": "/static/img/ht.4836361.svg",
+    "bytes": 13514,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/io.8b90fd9.svg",
+    "rel": "/static/img/io.8b90fd9.svg",
+    "bytes": 23024,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/io.ffc19ab.svg",
+    "rel": "/static/img/io.ffc19ab.svg",
+    "bytes": 22719,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ir.1348920.svg",
+    "rel": "/static/img/ir.1348920.svg",
+    "bytes": 15397,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ir.9800640.svg",
+    "rel": "/static/img/ir.9800640.svg",
+    "bytes": 15297,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/je.dca499c.svg",
+    "rel": "/static/img/je.dca499c.svg",
+    "bytes": 34727,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/je.12100c8.svg",
+    "rel": "/static/img/je.12100c8.svg",
+    "bytes": 35432,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ky.c6f26cd.svg",
+    "rel": "/static/img/ky.c6f26cd.svg",
+    "bytes": 23408,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ky.b026c33.svg",
+    "rel": "/static/img/ky.b026c33.svg",
+    "bytes": 23394,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/lk.b36959d.svg",
+    "rel": "/static/img/lk.b36959d.svg",
+    "bytes": 10724,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/lk.4b671ac.svg",
+    "rel": "/static/img/lk.4b671ac.svg",
+    "bytes": 10736,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/md.b8414a9.svg",
+    "rel": "/static/img/md.b8414a9.svg",
+    "bytes": 11126,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/md.8fd9dbf.svg",
+    "rel": "/static/img/md.8fd9dbf.svg",
+    "bytes": 11239,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/me.6a320bf.svg",
+    "rel": "/static/img/me.6a320bf.svg",
+    "bytes": 56551,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/me.bae48d5.svg",
+    "rel": "/static/img/me.bae48d5.svg",
+    "bytes": 57187,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/mp.7dfee37.svg",
+    "rel": "/static/img/mp.7dfee37.svg",
+    "bytes": 22568,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/mp.2e974c8.svg",
+    "rel": "/static/img/mp.2e974c8.svg",
+    "bytes": 22795,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/mt.fc394c9.svg",
+    "rel": "/static/img/mt.fc394c9.svg",
+    "bytes": 13958,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/mt.e7648f9.svg",
+    "rel": "/static/img/mt.e7648f9.svg",
+    "bytes": 12800,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/mx.45ed2d6.svg",
+    "rel": "/static/img/mx.45ed2d6.svg",
+    "bytes": 85231,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/mx.edea79b.svg",
+    "rel": "/static/img/mx.edea79b.svg",
+    "bytes": 80779,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ni.e327a38.svg",
+    "rel": "/static/img/ni.e327a38.svg",
+    "bytes": 17278,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/ni.2cf1c36.svg",
+    "rel": "/static/img/ni.2cf1c36.svg",
+    "bytes": 17316,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/om.d117d38.svg",
+    "rel": "/static/img/om.d117d38.svg",
+    "bytes": 22255,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/om.5a76aea.svg",
+    "rel": "/static/img/om.5a76aea.svg",
+    "bytes": 22239,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/pn.3f02d1c.svg",
+    "rel": "/static/img/pn.3f02d1c.svg",
+    "bytes": 13503,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/pn.a2bb95f.svg",
+    "rel": "/static/img/pn.a2bb95f.svg",
+    "bytes": 13449,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/py.3d22590.svg",
+    "rel": "/static/img/py.3d22590.svg",
+    "bytes": 16221,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/py.f10a241.svg",
+    "rel": "/static/img/py.f10a241.svg",
+    "bytes": 16392,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/rs.cf0e0fb.svg",
+    "rel": "/static/img/rs.cf0e0fb.svg",
+    "bytes": 181676,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/rs.8910af1.svg",
+    "rel": "/static/img/rs.8910af1.svg",
+    "bytes": 181519,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sm.253adf4.svg",
+    "rel": "/static/img/sm.253adf4.svg",
+    "bytes": 15683,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sm.30cdd4c.svg",
+    "rel": "/static/img/sm.30cdd4c.svg",
+    "bytes": 15549,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sv.af19046.svg",
+    "rel": "/static/img/sv.af19046.svg",
+    "bytes": 77830,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sv.a9a914a.svg",
+    "rel": "/static/img/sv.a9a914a.svg",
+    "bytes": 78308,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sx.ee2b613.svg",
+    "rel": "/static/img/sx.ee2b613.svg",
+    "bytes": 12263,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sx.57763f0.svg",
+    "rel": "/static/img/sx.57763f0.svg",
+    "bytes": 12183,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/tm.04873ec.svg",
+    "rel": "/static/img/tm.04873ec.svg",
+    "bytes": 38349,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/tm.5f90637.svg",
+    "rel": "/static/img/tm.5f90637.svg",
+    "bytes": 38220,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/va.17fd993.svg",
+    "rel": "/static/img/va.17fd993.svg",
+    "bytes": 28728,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/va.50dc325.svg",
+    "rel": "/static/img/va.50dc325.svg",
+    "bytes": 28667,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/vg.229361c.svg",
+    "rel": "/static/img/vg.229361c.svg",
+    "bytes": 10030,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/vg.0d58225.svg",
+    "rel": "/static/img/vg.0d58225.svg",
+    "bytes": 10007,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/arab.908ab9b.svg",
+    "rel": "/static/img/arab.908ab9b.svg",
+    "bytes": 24499,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/arab.0d3df3f.svg",
+    "rel": "/static/img/arab.0d3df3f.svg",
+    "bytes": 24638,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/dg.30a726a.svg",
+    "rel": "/static/img/dg.30a726a.svg",
+    "bytes": 23024,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/dg.e2847ce.svg",
+    "rel": "/static/img/dg.e2847ce.svg",
+    "bytes": 22719,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/eac.d242c2e.svg",
+    "rel": "/static/img/eac.d242c2e.svg",
+    "bytes": 13640,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/eac.855c85c.svg",
+    "rel": "/static/img/eac.855c85c.svg",
+    "bytes": 13649,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/es-ga.041d8ca.svg",
+    "rel": "/static/img/es-ga.041d8ca.svg",
+    "bytes": 28221,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/es-ga.5c5cb9b.svg",
+    "rel": "/static/img/es-ga.5c5cb9b.svg",
+    "bytes": 28364,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/gb-nir.d7bd7df.svg",
+    "rel": "/static/img/gb-nir.d7bd7df.svg",
+    "bytes": 22278,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/gb-nir.cb8ba91.svg",
+    "rel": "/static/img/gb-nir.cb8ba91.svg",
+    "bytes": 23955,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sh-ac.622c62d.svg",
+    "rel": "/static/img/sh-ac.622c62d.svg",
+    "bytes": 143530,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sh-ac.3e4eb7d.svg",
+    "rel": "/static/img/sh-ac.3e4eb7d.svg",
+    "bytes": 140711,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sh-hl.7a413d4.svg",
+    "rel": "/static/img/sh-hl.7a413d4.svg",
+    "bytes": 35710,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sh-hl.128f233.svg",
+    "rel": "/static/img/sh-hl.128f233.svg",
+    "bytes": 35105,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sh-ta.33e56ca.svg",
+    "rel": "/static/img/sh-ta.33e56ca.svg",
+    "bytes": 28784,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/sh-ta.4698ff9.svg",
+    "rel": "/static/img/sh-ta.4698ff9.svg",
+    "bytes": 28298,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/un.7022816.svg",
+    "rel": "/static/img/un.7022816.svg",
+    "bytes": 18735,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/un.f8dc407.svg",
+    "rel": "/static/img/un.f8dc407.svg",
+    "bytes": 19027,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://static.icode.org.cn/assets/zone/static/img/tips.60ed0de.png",
+    "rel": "/assets/zone/static/img/tips.60ed0de.png",
+    "bytes": 10754,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://static.icode.org.cn/assets/zone/static/img/steZh.301cde3.png",
+    "rel": "/assets/zone/static/img/steZh.301cde3.png",
+    "bytes": 20457,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/logoutbtn-non.a765f75.png",
+    "rel": "/static/img/logoutbtn-non.a765f75.png",
+    "bytes": 15505,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/statics/assets/backgrounds/std_bg_wrc.jpg",
+    "rel": "/statics/assets/backgrounds/std_bg_wrc.jpg",
+    "bytes": 1311880,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/back.b89e6b4.jpg",
+    "rel": "/static/img/back.b89e6b4.jpg",
+    "bytes": 209383,
+    "status": "downloaded"
+  },
+  {
+    "url": "https://c.icode.org.cn/static/img/web_bg.090c10d.png",
+    "rel": "/static/img/web_bg.090c10d.png",
+    "bytes": 287787,
+    "status": "downloaded"
+  }
+]

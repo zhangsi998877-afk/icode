@@ -1,0 +1,383 @@
+[
+  {
+    "path": "event/getEvent",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/index.vue",
+      "components/contest/2026_final/index.vue",
+      "components/contest/2026_global/index.vue",
+      "components/contest/israel2026/index.vue",
+      "components/contest/israel2026/login.vue",
+      "components/contest/israel2026/main.vue",
+      "components/contest/mgtv/main.vue",
+      "components/contest/template/index.vue",
+      "components/contest/template/login.vue",
+      "components/contest/template/main.vue",
+      "components/contest/wrc/index.vue",
+      "components/contest/wrc/template/login.vue",
+      "components/contest/wrc/template/main.vue",
+      "components/contest/wrc_learn/compete-Pre.vue",
+      "components/contest/wrc_learn/index.vue",
+      "components/contest/wrc_learn/login.vue",
+      "components/contest/wrc_learn/signup.vue",
+      "components/contest/wrc_learn/userIndex.vue",
+      "components/contest/www/index.vue",
+      "components/contest/www/main.vue"
+    ]
+  },
+  {
+    "path": "event/getEventUser",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/login.vue",
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/login.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/2026_global/userIndex.vue",
+      "components/contest/israel2026/login.vue",
+      "components/contest/teacher/login.vue",
+      "components/contest/template/login.vue",
+      "components/contest/wrc/template/login.vue",
+      "components/contest/wrc_learn/login.vue"
+    ]
+  },
+  {
+    "path": "event/updateEventUser",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/confirmInfomation.vue"
+    ]
+  },
+  {
+    "path": "event/userLogin",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026_final/login.vue"
+    ]
+  },
+  {
+    "path": "event/userSignUp",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/login.vue",
+      "components/contest/2026_final/login.vue",
+      "components/contest/israel2026/login.vue",
+      "components/contest/template/login.vue",
+      "components/contest/wrc/template/login.vue"
+    ]
+  },
+  {
+    "path": "foo/getTime",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/index.vue",
+      "components/contest/2026_final/compete-Pre.vue",
+      "components/contest/2026_final/index.vue",
+      "components/contest/2026_global/index.vue",
+      "components/contest/2026_global/userIndex.vue",
+      "components/contest/israel2026/index.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/mgtv/index.vue",
+      "components/contest/template/index.vue",
+      "components/contest/template/main.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/index.vue",
+      "components/contest/wrc/template/main.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/compete-Pre.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "game/queryGameInfo",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/2026_global/userIndex.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "game/queryRankData",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026_final/userIndex.vue"
+    ]
+  },
+  {
+    "path": "game/queryUserGameScore",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "israel/user/access",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/israel2026/index.vue"
+    ]
+  },
+  {
+    "path": "israel/user/guest",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/israel2026/index.vue"
+    ]
+  },
+  {
+    "path": "mobile/querySchoolMsg",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/confirmInfomation.vue",
+      "components/contest/2026/login.vue",
+      "components/contest/israel2026/login.vue",
+      "components/contest/template/login.vue"
+    ]
+  },
+  {
+    "path": "mobile/querySchoolMsg?schoolName=",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/signup.vue",
+      "components/contest/2026_final/login.vue",
+      "components/contest/2026_final/signup.vue",
+      "components/contest/teacher/login.vue",
+      "components/contest/teacher/signup.vue",
+      "components/contest/template/signup.vue",
+      "components/contest/wrc/template/login.vue",
+      "components/contest/wrc/template/signup.vue",
+      "components/contest/wrc_learn/login.vue",
+      "components/contest/wrc_learn/signup.vue"
+    ]
+  },
+  {
+    "path": "mobile/sendMsg",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/signup.vue",
+      "components/contest/2026_final/signup.vue",
+      "components/contest/teacher/signup.vue",
+      "components/contest/wrc/template/signup.vue",
+      "components/contest/wrc_learn/signup.vue"
+    ]
+  },
+  {
+    "path": "mobile/studentSignUp",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/signup.vue",
+      "components/contest/2026_final/signup.vue",
+      "components/contest/teacher/login.vue",
+      "components/contest/teacher/signup.vue",
+      "components/contest/template/signup.vue",
+      "components/contest/wrc/template/signup.vue",
+      "components/contest/wrc_learn/login.vue",
+      "components/contest/wrc_learn/signup.vue"
+    ]
+  },
+  {
+    "path": "rank/querySchoolLeaderboard",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "rank/queryUserLeaderboard",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_global/rank.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/teacher/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "sms/sendMsg",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/template/signup.vue"
+    ]
+  },
+  {
+    "path": "sms/userRegister",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/template/signup.vue"
+    ]
+  },
+  {
+    "path": "user/channel/userLogin",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/login.vue",
+      "components/contest/2026_global/login.vue",
+      "components/contest/israel2026/login.vue",
+      "components/contest/teacher/login.vue",
+      "components/contest/template/login.vue",
+      "components/contest/wrc/template/login.vue",
+      "components/contest/wrc_learn/login.vue"
+    ]
+  },
+  {
+    "path": "user/channel/wrcIdentity",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/wrc/template/login.vue"
+    ]
+  },
+  {
+    "path": "user/checkGamePassword",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/teacher/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "user/enterGame",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/2026_global/userIndex.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/teacher/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "user/getWrcUserInfo",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/wrc/template/userIndex.vue"
+    ]
+  },
+  {
+    "path": "user/logout",
+    "methods": [
+      "POST"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/2026_global/index.vue",
+      "components/contest/2026_global/userIndex.vue",
+      "components/contest/israel2026/userIndex.vue",
+      "components/contest/teacher/userIndex.vue",
+      "components/contest/template/userIndex.vue",
+      "components/contest/wrc/template/userIndex.vue",
+      "components/contest/wrc_learn/userIndex.vue"
+    ]
+  },
+  {
+    "path": "user/queryUserGameMsg",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/teacher/userIndex.vue"
+    ]
+  },
+  {
+    "path": "user/queryUserInfo",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/login.vue",
+      "components/contest/2026_final/login.vue",
+      "components/contest/2026_global/login.vue",
+      "components/contest/israel2026/index.vue",
+      "components/contest/israel2026/login.vue",
+      "components/contest/teacher/login.vue",
+      "components/contest/teacher/user-groups.vue",
+      "components/contest/template/login.vue",
+      "components/contest/wrc/template/login.vue",
+      "components/contest/wrc_learn/login.vue"
+    ]
+  },
+  {
+    "path": "user/queryUserSchoolRanks",
+    "methods": [
+      "GET"
+    ],
+    "files": [
+      "components/contest/2026/userIndex.vue",
+      "components/contest/2026_final/userIndex.vue",
+      "components/contest/2026_global/userIndex.vue",
+      "components/contest/teacher/userIndex.vue"
+    ]
+  }
+]

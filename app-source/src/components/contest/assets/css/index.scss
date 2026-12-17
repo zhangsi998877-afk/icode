@@ -1,0 +1,12 @@
+/*
+ * PLACEHOLDER - original SCSS source was not recoverable.
+ *
+ * Webpack source maps only carry JavaScript/Vue SFC content, so the original
+ * .scss text is not present in any published *.js.map. What IS recoverable is
+ * the fully compiled result, which this project links in public/index.html:
+ *
+ *   src/styles/app.compiled.css   (byte-identical to production app.css)
+ *
+ * All visual styling therefore renders correctly. This file exists only so
+ * that the \`import\` statement in the recovered source resolves.
+ */

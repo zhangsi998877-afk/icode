@@ -1,0 +1,8 @@
+@echo off
+rem Per-machine deployment overrides. Copy this file to deploy.local.cmd (git-ignored)
+rem and edit the values; app/start.js, app/ide.js and app/supervisor.js all honour them.
+rem Use this when 8080/8081 are already taken, or to move the portal to a known port.
+
+set "ICODE_HOST=0.0.0.0"
+set "ICODE_PORT=8080"
+set "ICODE_IDE_PORT=8081"

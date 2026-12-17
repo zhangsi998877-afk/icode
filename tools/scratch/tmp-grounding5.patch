@@ -1,0 +1,52 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+ function pxDiff(a, b, thr = 24) {
+@@
+ }
++
++// A level screenshot is only trustworthy once the canvas stops changing: the
++// IDE fades the scene in on every level switch, and a shot taken during the
++// fade differs from the next one over the whole canvas.
++async function settle(page, canvas, tries = 25) {
++  await page.evaluate(() => { try { cc.director.pause(); } catch (e) {} });
++  for (let i = 0; i < tries; i++) {
++    const a = await canvas.screenshot();
++    await page.waitForTimeout(260);
++    const b = await canvas.screenshot();
++    const img = decodePng(a);
++    if (pxDiff(img, decodePng(b)).changed < img.width * img.height * 0.002)
++      return { stable: true, tries: i + 1 };
++    await page.evaluate(() => { try { cc.director.resume(); } catch (e) {} });
++    await page.waitForTimeout(240);
++    await page.evaluate(() => { try { cc.director.pause(); } catch (e) {} });
++  }
++  return { stable: false, tries };
++}
+@@
+-    // freeze the scene so the three captures are comparable frame by frame
+-    await page.evaluate(() => { try { cc.director.pause(); } catch (e) {} });
+-    await page.waitForTimeout(220);
++    // freeze the scene so the three captures are comparable frame by frame
++    const stable = await settle(page, await page.$("canvas"));
+     const canvas = await page.$("canvas");
+     const box = await canvas.boundingBox();
++    rec.stable = stable.stable;
+@@
+-        const below = [];
++        const below = [];
+         for (const l of tm.getLayers()) {
+           const name = l.getLayerName();
+           if (!GROUND_LAYERS.has(name)) continue;
+-          const gid = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY + 1));
+-          if (gid) below.push({ layer: name, gid });
++          // the game places the walkable tile on the Dev's own cell
++          const own = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY));
++          const next = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY + 1));
++          if (own || next) below.push({ layer: name, own: !!own, next: !!next });
+         }
+         out.groundBelow = below;
+-        out.walkCell = !!comp.walkLayerMap[dev.curPosX + "_" + (dev.curPosY + 1)];
++        out.walkCell = !!comp.walkLayerMap[dev.curPosX + "_" + dev.curPosY];
++        out.walkCellNext = !!comp.walkLayerMap[dev.curPosX + "_" + (dev.curPosY + 1)];
+*** End Patch

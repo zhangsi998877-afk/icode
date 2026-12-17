@@ -1,0 +1,24 @@
+*** Begin Patch
+*** Update File: tools/fetch-missing-mirror-files.mjs
+@@
+-  const have = candidates.find((c) => fs.existsSync(path.join(RES, c.rel)));
+-  if (have) { present++; rows.push({ asset: String(v[0]), uuid: u, state: "present", rel: have.rel }); continue; }
+-  // nothing local: ask production for every candidate path
+-  let got = null;
++  const have = candidates.filter((c) => fs.existsSync(path.join(RES, c.rel)));
++  // ask production about every candidate path so a partial local copy is
++  // completed as well, not just a completely missing asset
++  let got = null;
+   for (const c of candidates) {
++    if (have.some((h) => h.rel === c.rel)) continue;
+     const url = "/static/game/res/" + c.rel.split(path.sep).join("/");
+     const r = await get(url);
+     if (r.status === 200 && r.body.length > 0) { got = { rel: c.rel, url, body: r.body }; break; }
+   }
+-  if (!got) { prodMissing++; rows.push({ asset: String(v[0]), uuid: u, state: "not-served-by-production" }); continue; }
++  if (!got) {
++    if (have.length) { present++; rows.push({ asset: String(v[0]), uuid: u, state: "present", rel: have[0].rel }); }
++    else { prodMissing++; rows.push({ asset: String(v[0]), uuid: u, state: "not-served-by-production" }); }
++    continue;
++  }
+*** End Patch

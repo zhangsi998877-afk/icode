@@ -1,0 +1,17 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding-control.mjs
+@@
+-      rec.ok = !!rec.synDetected;
++      rec.ok = !!rec.pitDetected;
+       rec.issues = [];
+-      if (!rec.synDetected) rec.issues.push(`synthetic lift not detected (main=${rec.mainGap} syn=${rec.synGap})`);
++      if (!rec.pitDetected) rec.issues.push(`synthetic pit not detected (main=${rec.mainGap} pit=${rec.pitGap})`);
++      else if (!rec.synDetected) rec.issues.push(`synthetic lift not detected (main=${rec.mainGap} syn=${rec.synGap})`);
+@@
+-    log(`${game} L${String(level).padStart(3)} main=${rec.mainGap} syn=${rec.synGap}(${rec.synReason}) ctrl=${rec.ctrlGap}(${rec.ctrlReason}) ${rec.ok ? "PASS" : "!! " + (rec.issues || []).join("; ")}`);
++    log(`${game} L${String(level).padStart(3)} main=${rec.mainGap} pit=${rec.pitGap}(${rec.pitReason}) syn=${rec.synGap} ${rec.ok ? "PASS" : "!! " + (rec.issues || []).join("; ")}`);
+@@
+-  synDetected: results.filter((r) => r.synDetected).length,
++  pitDetected: results.filter((r) => r.pitDetected).length,
++  synDetected: results.filter((r) => r.synDetected).length,
+*** End Patch

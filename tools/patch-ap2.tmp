@@ -1,0 +1,34 @@
+*** Begin Patch
+*** Update File: tools/verify-airship-parity.mjs
+@@
+ for (const p of WANT) {
+   for (const b of byPath[p] || []) {
+     const uuid = dash(decodeUuid(b.tok));
+     const rel = path.join("import", uuid.slice(0, 2), uuid + ".json");
+     const ip = path.join(RES, rel);
+     const url = "/static/game/res/" + rel.split(path.sep).join("/");
+-    if (!fs.existsSync(ip)) { missing++; rows.push({ path: p, uuid, state: "missing-local", url }); continue; }
++    // a texture asset keeps its metadata in res/import and its image bytes in
++    // res/raw-assets, so both parts have to be compared
++    const rawRel = path.join("raw-assets", uuid.slice(0, 2), uuid + ".png");
++    const rawIp = path.join(RES, rawRel);
++    const rawUrl = "/static/game/res/" + rawRel.split(path.sep).join("/");
++    const targets = [{ kind: "meta", ip, url }];
++    if (b.type === 2) targets.push({ kind: "image", ip: rawIp, url: rawUrl });
++    for (const t of targets) {
++    if (!fs.existsSync(t.ip)) { missing++; rows.push({ path: p, kind: t.kind, uuid, state: "missing-local", url: t.url }); continue; }
+-    const local = fs.readFileSync(ip);
+-    const r = await get(url);
+-    if (r.status !== 200) { noProd++; rows.push({ path: p, uuid, state: "prod-" + r.status, url }); continue; }
++    const local = fs.readFileSync(t.ip);
++    const r = await get(t.url);
++    if (r.status !== 200) { noProd++; rows.push({ path: p, kind: t.kind, uuid, state: "prod-" + r.status, url: t.url }); continue; }
+     const eq = sha(local) === sha(r.body);
+     if (eq) same++; else diff++;
+-    rows.push({ path: p, uuid, state: eq ? "identical" : "DIFFERS", bytes: local.length, prodBytes: r.body.length,
++    rows.push({ path: p, kind: t.kind, uuid, state: eq ? "identical" : "DIFFERS", bytes: local.length, prodBytes: r.body.length,
+       localSha: sha(local), prodSha: sha(r.body), url });
++    }
+   }
+ }
+*** End Patch

@@ -1,0 +1,12 @@
+*** Begin Patch
+*** Update File: tools/verify-airship-parity.mjs
+@@
+     const rawRel = path.join("raw-assets", uuid.slice(0, 2), uuid + ".png");
+@@
+     const targets = [{ kind: "meta", ip, url }];
+     if (b.type === 2) targets.push({ kind: "image", ip: rawIp, url: rawUrl });
++    if (b.type === 5) {
++      const atlasRel = path.join("raw-assets", uuid.slice(0, 2), uuid + ".atlas");
++      targets.push({ kind: "atlas", ip: path.join(RES, atlasRel), url: "/static/game/res/" + atlasRel.split(path.sep).join("/") });
++    }
+*** End Patch

@@ -1,0 +1,21 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-        const below = [];
++        const below = [];
+         for (const l of tm.getLayers()) {
+           if (!GROUND_LAYERS.has(l.getLayerName())) continue;
+-          // the game places the walkable tile on the Dev's own cell
+-          const own = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY));
+-          const next = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY + 1));
++          // the game places the walkable tile on the Dev's own cell
++          // (some levels park the Dev outside the map, and Cocos throws on an
++          //  invalid position, so every read is bounds checked)
++          const size = tm.getMapSize();
++          const at = (x, y) => {
++            if (x < 0 || y < 0 || x >= size.width || y >= size.height) return 0;
++            try { return l.getTileGIDAt(cc.v2(x, y)); } catch (e) { return 0; }
++          };
++          const own = at(dev.curPosX, dev.curPosY);
++          const next = at(dev.curPosX, dev.curPosY + 1);
+*** End Patch

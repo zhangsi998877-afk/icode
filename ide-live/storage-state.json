@@ -1,0 +1,68 @@
+{
+  "cookies": [
+    {
+      "name": "USERID",
+      "value": "",
+      "domain": ".icode.org.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SESSION",
+      "value": "",
+      "domain": "service.icode.org.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SERVERID",
+      "value": "",
+      "domain": "service.icode.org.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SERVERCORSID",
+      "value": "",
+      "domain": "service.icode.org.cn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://ide.icode.org.cn",
+      "localStorage": [
+        {
+          "name": "language",
+          "value": "zh"
+        },
+        {
+          "name": "userGameLevel",
+          "value": "{\"userId\":\"9000003\",\"gameId\":\"26117712\",\"levelId\":120}"
+        }
+      ]
+    },
+    {
+      "origin": "https://c.icode.org.cn",
+      "localStorage": [
+        {
+          "name": "language",
+          "value": "zh"
+        }
+      ]
+    }
+  ]
+}

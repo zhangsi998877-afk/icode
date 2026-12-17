@@ -1,0 +1,11 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-function supportGap(nodDev, noMap, fromY, maxScan = 120) {
+-  const { x, w } = nodDev;
++function supportGap(nodDev, noMap, box, fromY, maxScan = 120) {
++  const { x, w } = box;
+@@
+-      const gap = supportGap(B, C, devBox.bbox.y + devBox.bbox.h);
++      const gap = supportGap(B, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h);
+*** End Patch

@@ -1,0 +1,33 @@
+{
+  "host": "0.0.0.0",
+  "port": 8080,
+  "openHost": "http://127.0.0.1:8080",
+  "ide": {
+    "enabled": true,
+    "port": 8081,
+    "note": "The real IDE (mirror of ide.icode.org.cn) runs on its own origin so it sits at '/' exactly like production: its vue-router (history mode) only has routes /, /errorMsg, /checkLang, /chooseMode, /:cid/:data, so a /ide/ prefix would render an empty view."
+  },
+  "practice": {
+    "alwaysOpen": true,
+    "practiceChannel": "learn_2026",
+    "clockTarget": null,
+    "clockTargetNote": "null = auto: midpoint of the real captured event window for practiceChannel",
+    "needPassword": false,
+    "gamePassword": "8888",
+    "showSignup": true,
+    "autoEnroll": true,
+    "finalsChannel": "2026_final"
+  },
+  "rank": {
+    "personalOpen": true,
+    "schoolOpen": true
+  },
+  "ideHost": "ide.icode.org.cn",
+  "ideAliases": [],
+  "ideAlias": {
+    "enabled": false,
+    "port": 80,
+    "note": "Optional extra layer only. The 'enter game' button is already forced local by the served-JS rewrite + index bootstrap + sw.js (no hosts/DNS/DoH needed). Enable this (plus enable-ide-local.cmd) only to also answer direct http://ide.icode.org.cn visits on port 80."
+  },
+  "publicHost": "auto"
+}

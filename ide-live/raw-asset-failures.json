@@ -1,0 +1,197 @@
+[
+ {
+  "path": "ui/barAtlas.plist",
+  "url": "/static/game/res/raw-assets/10/10458898-7e55-4d4a-b7b9-07473c664b36.plist",
+  "status": 404
+ },
+ {
+  "path": "ui/uiAtlas.plist",
+  "url": "/static/game/res/raw-assets/3a/3a60192d-f8e5-4846-87de-6124f734e72d.plist",
+  "status": 404
+ },
+ {
+  "path": "ui/icons/uiIconsAtlas.plist",
+  "url": "/static/game/res/raw-assets/76/767050fd-379c-4815-b218-f9b342b9eda7.plist",
+  "status": 404
+ },
+ {
+  "path": "ui/btn/btnAtlas.plist",
+  "url": "/static/game/res/raw-assets/9e/9ec21a5c-7005-4e33-bbf1-9c6019f8adcd.plist",
+  "status": 404
+ },
+ {
+  "path": "sp/hero_rd/skeleton.json",
+  "url": "/static/game/res/raw-assets/e1/e150905d-dba7-4471-a94d-7640c2d5d55a.json",
+  "status": 404
+ },
+ {
+  "path": "sp/hero_ru/skeleton.json",
+  "url": "/static/game/res/raw-assets/e5/e52e8d34-48a0-4157-b05b-9e78567dd421.json",
+  "status": 404
+ },
+ {
+  "path": "sp/airship_lu/skeleton.json",
+  "url": "/static/game/res/raw-assets/fe/fef42ab4-455b-4662-9f45-8fb69e90d6cd.json",
+  "status": 404
+ },
+ {
+  "path": "sp/airship_rd/skeleton.json",
+  "url": "/static/game/res/raw-assets/4a/4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4.json",
+  "status": 404
+ },
+ {
+  "path": "sp/brokenpower/skeleton.json",
+  "url": "/static/game/res/raw-assets/42/42b60aa9-ea9c-4062-a64b-1b5cd7de8041.json",
+  "status": 404
+ },
+ {
+  "path": "sp/freeairship_lu/skeleton.json",
+  "url": "/static/game/res/raw-assets/c4/c4fe3564-e824-42f1-9758-830b7758457d.json",
+  "status": 404
+ },
+ {
+  "path": "sp/freeairship_rd/skeleton.json",
+  "url": "/static/game/res/raw-assets/ac/aca3846d-cef6-4a0c-99fd-78df749c92af.json",
+  "status": 404
+ },
+ {
+  "path": "sp/freepower/skeleton.json",
+  "url": "/static/game/res/raw-assets/9a/9aff6eb9-d870-4507-97e6-e47eb8222e89.json",
+  "status": 404
+ },
+ {
+  "path": "sp/freepower161/skeleton.json",
+  "url": "/static/game/res/raw-assets/86/8668158f-9a1b-4041-9d91-56152974587e.json",
+  "status": 404
+ },
+ {
+  "path": "sp/freepower2/skeleton.json",
+  "url": "/static/game/res/raw-assets/fc/fc13eccd-2837-4588-a92b-ca37d3f26326.json",
+  "status": 404
+ },
+ {
+  "path": "sp/freepower81/skeleton.json",
+  "url": "/static/game/res/raw-assets/9a/9a6ed95a-78a0-4b98-ba2a-64cee6408d68.json",
+  "status": 404
+ },
+ {
+  "path": "sp/hero_2_rd/skeleton.json",
+  "url": "/static/game/res/raw-assets/82/8263a037-6874-494c-bd81-9c971c1df069.json",
+  "status": 404
+ },
+ {
+  "path": "sp/hero_2_ru/image/skeleton.json",
+  "url": "/static/game/res/raw-assets/eb/eb96703d-d897-4b43-b610-ffa3ccb3f476.json",
+  "status": 404
+ },
+ {
+  "path": "sp/hero_2_ru/skeleton.json",
+  "url": "/static/game/res/raw-assets/52/5297c488-d8ac-4e19-8f24-5c3d38b062d7.json",
+  "status": 404
+ },
+ {
+  "path": "sp/path/skeleton.json",
+  "url": "/static/game/res/raw-assets/d0/d09d7704-d68d-4ff5-b0dd-f23134fad4c0.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power/skeleton.json",
+  "url": "/static/game/res/raw-assets/1e/1ec2abb6-f45c-4117-9bed-080369972f6c.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power1200/skeleton.json",
+  "url": "/static/game/res/raw-assets/2b/2b75f675-f303-403d-b32d-7c0bfacc4f31.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power2/skeleton.json",
+  "url": "/static/game/res/raw-assets/06/06ff628a-a089-4bd9-aba0-e92921a7a7f6.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power51/skeleton.json",
+  "url": "/static/game/res/raw-assets/71/7100cc69-639d-4903-8439-fdc04400de1e.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power52/bk/skeleton.json",
+  "url": "/static/game/res/raw-assets/74/745f81d7-3d68-4faa-a678-545c605a16a5.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power52/skeleton.json",
+  "url": "/static/game/res/raw-assets/85/858f8016-88e2-4650-b4c9-616e91f18f73.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power53/skeleton.json",
+  "url": "/static/game/res/raw-assets/95/95824d24-fa62-4c5a-9892-08a17b511561.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power54/bk/skeleton.json",
+  "url": "/static/game/res/raw-assets/77/778e850b-8904-4682-9468-17b01f27ebfd.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power54/skeleton.json",
+  "url": "/static/game/res/raw-assets/99/99c51bcf-17d6-491a-a74f-0a7251e35137.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power55/skeleton.json",
+  "url": "/static/game/res/raw-assets/9d/9d3ae090-2202-419b-807b-69370dbc66d6.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power56/skeleton.json",
+  "url": "/static/game/res/raw-assets/a0/a022f190-c512-4702-be7c-549b7d5ce861.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power57/skeleton.json",
+  "url": "/static/game/res/raw-assets/04/04135ad4-de24-4e92-a4c1-56997d3fea6e.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power58/skeleton.json",
+  "url": "/static/game/res/raw-assets/39/39516789-b64b-465b-a98e-ef021d816679.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power59/skeleton.json",
+  "url": "/static/game/res/raw-assets/04/04777bf7-a94c-4446-8ca7-60b7485fcd8f.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power591/skeleton.json",
+  "url": "/static/game/res/raw-assets/d1/d1df5d6b-0c20-4759-be99-b969f4245035.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power59_bk/skeleton.json",
+  "url": "/static/game/res/raw-assets/f3/f31e43e5-5d94-4e2e-82c9-6b9b6024773d.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power60/skeleton.json",
+  "url": "/static/game/res/raw-assets/9f/9f15172d-1c21-4472-8c3a-0d385d0530e8.json",
+  "status": 404
+ },
+ {
+  "path": "sp/power61/skeleton.json",
+  "url": "/static/game/res/raw-assets/09/09339961-d0f8-4dd5-b708-332cacbab7bd.json",
+  "status": 404
+ },
+ {
+  "path": "sp/santa001/skeleton.json",
+  "url": "/static/game/res/raw-assets/34/347e32a5-fda5-4244-85d1-b112c62ed3c6.json",
+  "status": 404
+ },
+ {
+  "path": "sp/skeleton.json",
+  "url": "/static/game/res/raw-assets/8e/8e1efe29-f80f-4810-bc5b-98f5aa67140f.json",
+  "status": 404
+ }
+]

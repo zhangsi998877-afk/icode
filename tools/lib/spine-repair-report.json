@@ -1,0 +1,258 @@
+[
+ {
+  "path": "sp/airship_lu/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 19,
+  "target": "static/game/res/import/fe/fef42ab4-455b-4662-9f45-8fb69e90d6cd.json"
+ },
+ {
+  "path": "sp/airship_rd/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 22,
+  "target": "static/game/res/import/4a/4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4.json"
+ },
+ {
+  "path": "sp/brokenpower/skeleton.json",
+  "mode": "reused-authentic",
+  "slots": 18,
+  "anims": "daiji,dianji",
+  "regions": 11,
+  "target": "static/game/res/import/42/42b60aa9-ea9c-4062-a64b-1b5cd7de8041.json"
+ },
+ {
+  "path": "sp/freeairship_lu/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 19,
+  "target": "static/game/res/import/c4/c4fe3564-e824-42f1-9758-830b7758457d.json"
+ },
+ {
+  "path": "sp/freeairship_rd/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 22,
+  "target": "static/game/res/import/ac/aca3846d-cef6-4a0c-99fd-78df749c92af.json"
+ },
+ {
+  "path": "sp/freepower/skeleton.json",
+  "mode": "reused-authentic",
+  "slots": 18,
+  "anims": "daiji,dianji",
+  "regions": 11,
+  "target": "static/game/res/import/9a/9aff6eb9-d870-4507-97e6-e47eb8222e89.json"
+ },
+ {
+  "path": "sp/freepower161/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 2,
+  "target": "static/game/res/import/86/8668158f-9a1b-4041-9d91-56152974587e.json"
+ },
+ {
+  "path": "sp/freepower2/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 2,
+  "target": "static/game/res/import/fc/fc13eccd-2837-4588-a92b-ca37d3f26326.json"
+ },
+ {
+  "path": "sp/freepower81/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 3,
+  "target": "static/game/res/import/9a/9a6ed95a-78a0-4b98-ba2a-64cee6408d68.json"
+ },
+ {
+  "path": "sp/hero_2_rd/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 1,
+  "target": "static/game/res/import/82/8263a037-6874-494c-bd81-9c971c1df069.json"
+ },
+ {
+  "path": "sp/hero_2_ru/image/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 1,
+  "target": "static/game/res/import/eb/eb96703d-d897-4b43-b610-ffa3ccb3f476.json"
+ },
+ {
+  "path": "sp/hero_2_ru/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 1,
+  "target": "static/game/res/import/52/5297c488-d8ac-4e19-8f24-5c3d38b062d7.json"
+ },
+ {
+  "path": "sp/path/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 2,
+  "target": "static/game/res/import/d0/d09d7704-d68d-4ff5-b0dd-f23134fad4c0.json"
+ },
+ {
+  "path": "sp/power/skeleton.json",
+  "mode": "reused-authentic",
+  "slots": 18,
+  "anims": "daiji,dianji",
+  "regions": 11,
+  "target": "static/game/res/import/1e/1ec2abb6-f45c-4117-9bed-080369972f6c.json"
+ },
+ {
+  "path": "sp/power1200/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 7,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 7,
+  "target": "static/game/res/import/2b/2b75f675-f303-403d-b32d-7c0bfacc4f31.json"
+ },
+ {
+  "path": "sp/power2/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 12,
+  "target": "static/game/res/import/06/06ff628a-a089-4bd9-aba0-e92921a7a7f6.json"
+ },
+ {
+  "path": "sp/power51/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 3,
+  "target": "static/game/res/import/71/7100cc69-639d-4903-8439-fdc04400de1e.json"
+ },
+ {
+  "path": "sp/power52/bk/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 3,
+  "target": "static/game/res/import/74/745f81d7-3d68-4faa-a678-545c605a16a5.json"
+ },
+ {
+  "path": "sp/power52/skeleton.json",
+  "mode": "reused-authentic",
+  "slots": 18,
+  "anims": "daiji,dianji",
+  "regions": 11,
+  "target": "static/game/res/import/85/858f8016-88e2-4650-b4c9-616e91f18f73.json"
+ },
+ {
+  "path": "sp/power54/bk/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 12,
+  "target": "static/game/res/import/77/778e850b-8904-4682-9468-17b01f27ebfd.json"
+ },
+ {
+  "path": "sp/power54/skeleton.json",
+  "mode": "reused-authentic",
+  "slots": 18,
+  "anims": "daiji,dianji",
+  "regions": 11,
+  "target": "static/game/res/import/99/99c51bcf-17d6-491a-a74f-0a7251e35137.json"
+ },
+ {
+  "path": "sp/power55/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 12,
+  "target": "static/game/res/import/9d/9d3ae090-2202-419b-807b-69370dbc66d6.json"
+ },
+ {
+  "path": "sp/power56/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 12,
+  "target": "static/game/res/import/a0/a022f190-c512-4702-be7c-549b7d5ce861.json"
+ },
+ {
+  "path": "sp/power57/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 3,
+  "target": "static/game/res/import/04/04135ad4-de24-4e92-a4c1-56997d3fea6e.json"
+ },
+ {
+  "path": "sp/power58/skeleton.json",
+  "mode": "reused-authentic",
+  "slots": 18,
+  "anims": "daiji,dianji",
+  "regions": 11,
+  "target": "static/game/res/import/39/39516789-b64b-465b-a98e-ef021d816679.json"
+ },
+ {
+  "path": "sp/power59_bk/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 2,
+  "target": "static/game/res/import/f3/f31e43e5-5d94-4e2e-82c9-6b9b6024773d.json"
+ },
+ {
+  "path": "sp/power59/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 7,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 7,
+  "target": "static/game/res/import/04/04777bf7-a94c-4446-8ca7-60b7485fcd8f.json"
+ },
+ {
+  "path": "sp/power591/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 4,
+  "target": "static/game/res/import/d1/d1df5d6b-0c20-4759-be99-b969f4245035.json"
+ },
+ {
+  "path": "sp/power60/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 1,
+  "target": "static/game/res/import/9f/9f15172d-1c21-4472-8c3a-0d385d0530e8.json"
+ },
+ {
+  "path": "sp/power61/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 1,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 1,
+  "target": "static/game/res/import/09/09339961-d0f8-4dd5-b708-332cacbab7bd.json"
+ },
+ {
+  "path": "sp/santa001/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 6,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 9,
+  "target": "static/game/res/import/34/347e32a5-fda5-4244-85d1-b112c62ed3c6.json"
+ },
+ {
+  "path": "sp/skeleton.json",
+  "mode": "rebuilt-from-atlas",
+  "slots": 2,
+  "anims": "animation,daiji,dianji,stay,walk,boom,fashu,huanhu,jump",
+  "regions": 2,
+  "target": "static/game/res/import/8e/8e1efe29-f80f-4810-bc5b-98f5aa67140f.json"
+ }
+]

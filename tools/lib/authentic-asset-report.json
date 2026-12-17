@@ -1,0 +1,502 @@
+{
+ "replacedSpines": [
+  {
+   "path": "sp/hero_rd/skeleton.json",
+   "uuid": "e150905d-dba7-4471-a94d-7640c2d5d55a",
+   "bytes": 151388,
+   "bones": 19,
+   "slots": 17,
+   "anims": [
+    "boom",
+    "fashu",
+    "huanhu",
+    "jump",
+    "stay",
+    "stay1",
+    "stay2",
+    "stay3",
+    "stay4",
+    "walk"
+   ],
+   "hash": "bx5zsZEMnwLGbOsqGrbKoR3AIIQ",
+   "textures": [
+    "5cf1NM5I5CVa6TqlPGizOO"
+   ]
+  },
+  {
+   "path": "sp/hero_ru/skeleton.json",
+   "uuid": "e52e8d34-48a0-4157-b05b-9e78567dd421",
+   "bytes": 135313,
+   "bones": 19,
+   "slots": 15,
+   "anims": [
+    "boom",
+    "fashu",
+    "huanhu",
+    "jump",
+    "stay",
+    "stay1",
+    "stay2",
+    "stay3",
+    "stay4",
+    "walk"
+   ],
+   "hash": "1xmJFWNWJz0xC+imvGkL+udc9KE",
+   "textures": [
+    "45w0qyvOlEarGPrlxoNpwE"
+   ]
+  },
+  {
+   "path": "sp/airship_lu/skeleton.json",
+   "uuid": "fef42ab4-455b-4662-9f45-8fb69e90d6cd",
+   "bytes": 12958,
+   "bones": 5,
+   "slots": 4,
+   "anims": [
+    "animation"
+   ],
+   "hash": "2HZh36oaN3SJ/eJrL16xbK+GXrc",
+   "textures": [
+    "4fIGbVRXNKQIioUAiUQrq1"
+   ]
+  },
+  {
+   "path": "sp/airship_rd/skeleton.json",
+   "uuid": "4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4",
+   "bytes": 13409,
+   "bones": 5,
+   "slots": 4,
+   "anims": [
+    "animation"
+   ],
+   "hash": "cEAihS4nMGynZy8O/h7eaVRazLg",
+   "textures": [
+    "e47F9fkLlLd4/Qpl44/IOM"
+   ]
+  },
+  {
+   "path": "sp/freeairship_lu/skeleton.json",
+   "uuid": "c4fe3564-e824-42f1-9758-830b7758457d",
+   "bytes": 12958,
+   "bones": 5,
+   "slots": 4,
+   "anims": [
+    "animation"
+   ],
+   "hash": "2HZh36oaN3SJ/eJrL16xbK+GXrc",
+   "textures": [
+    "98900TOehDmYG26HgHkiDb"
+   ]
+  },
+  {
+   "path": "sp/freeairship_rd/skeleton.json",
+   "uuid": "aca3846d-cef6-4a0c-99fd-78df749c92af",
+   "bytes": 13409,
+   "bones": 5,
+   "slots": 4,
+   "anims": [
+    "animation"
+   ],
+   "hash": "cEAihS4nMGynZy8O/h7eaVRazLg",
+   "textures": [
+    "cc7951TEhF45zhVHtSgByp"
+   ]
+  },
+  {
+   "path": "sp/freepower161/skeleton.json",
+   "uuid": "8668158f-9a1b-4041-9d91-56152974587e",
+   "bytes": 1363,
+   "bones": 3,
+   "slots": 2,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "(headerless)",
+   "textures": [
+    "14Zi17H5lFUIGzhAZmgcpw"
+   ]
+  },
+  {
+   "path": "sp/freepower2/skeleton.json",
+   "uuid": "fc13eccd-2837-4588-a92b-ca37d3f26326",
+   "bytes": 1363,
+   "bones": 3,
+   "slots": 2,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "(headerless)",
+   "textures": [
+    "29PXtaGYRD47sXH0PCfUKe"
+   ]
+  },
+  {
+   "path": "sp/freepower81/skeleton.json",
+   "uuid": "9a6ed95a-78a0-4b98-ba2a-64cee6408d68",
+   "bytes": 2402,
+   "bones": 4,
+   "slots": 3,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "6jh9QG7/IOmdwRLYEu7eZy1VbKQ",
+   "textures": [
+    "5dV2brD6VC67ruu5zt5UdR"
+   ]
+  },
+  {
+   "path": "sp/hero_2_rd/skeleton.json",
+   "uuid": "8263a037-6874-494c-bd81-9c971c1df069",
+   "bytes": 1140,
+   "bones": 2,
+   "slots": 1,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "c/r+Far5Tqok1nKsUEoreWicOkY",
+   "textures": [
+    "9dWMf9Pu5M/r2yFsvhLN9q"
+   ]
+  },
+  {
+   "path": "sp/hero_2_ru/image/skeleton.json",
+   "uuid": "eb96703d-d897-4b43-b610-ffa3ccb3f476",
+   "bytes": 1104,
+   "bones": 2,
+   "slots": 1,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "7iAJoehvY5R+kWmHapuV/MZOqdI",
+   "textures": [
+    "1fd1Xeqy1JqZ8Ji7OdObTY"
+   ]
+  },
+  {
+   "path": "sp/hero_2_ru/skeleton.json",
+   "uuid": "5297c488-d8ac-4e19-8f24-5c3d38b062d7",
+   "bytes": 1140,
+   "bones": 2,
+   "slots": 1,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "c/r+Far5Tqok1nKsUEoreWicOkY",
+   "textures": [
+    "77/oT0+ZNIibzAVS7a0Gi5"
+   ]
+  },
+  {
+   "path": "sp/path/skeleton.json",
+   "uuid": "d09d7704-d68d-4ff5-b0dd-f23134fad4c0",
+   "bytes": 1976,
+   "bones": 3,
+   "slots": 2,
+   "anims": [
+    "lujing"
+   ],
+   "hash": "NtfrLgp2x67Mq31HuVfy97VivW4",
+   "textures": [
+    "c4/u4esMhLmbxW5//3ygSU"
+   ]
+  },
+  {
+   "path": "sp/power1200/skeleton.json",
+   "uuid": "2b75f675-f303-403d-b32d-7c0bfacc4f31",
+   "bytes": 8254,
+   "bones": 9,
+   "slots": 8,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "IYQ9vzFLx0fqrLPyKo5mvmZHCgY",
+   "textures": [
+    "25GLPvlcVDrq3AAN/W0JpZ"
+   ]
+  },
+  {
+   "path": "sp/power2/skeleton.json",
+   "uuid": "06ff628a-a089-4bd9-aba0-e92921a7a7f6",
+   "bytes": 18162,
+   "bones": 14,
+   "slots": 12,
+   "anims": [
+    "daiji",
+    "dianji"
+   ],
+   "hash": "1o0OB9IbVohVDsljCmr10Wh6P+s",
+   "textures": [
+    "06jz41HTFCf4SgjK3hQe2h"
+   ]
+  },
+  {
+   "path": "sp/power51/skeleton.json",
+   "uuid": "7100cc69-639d-4903-8439-fdc04400de1e",
+   "bytes": 2316,
+   "bones": 4,
+   "slots": 3,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "Omupa6t/GBLcAS9NwyiMROZ51lA",
+   "textures": [
+    "fc/lyxspRIVKiVbayfyl6q"
+   ]
+  },
+  {
+   "path": "sp/power52/bk/skeleton.json",
+   "uuid": "745f81d7-3d68-4faa-a678-545c605a16a5",
+   "bytes": 2316,
+   "bones": 4,
+   "slots": 3,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "Omupa6t/GBLcAS9NwyiMROZ51lA",
+   "textures": [
+    "4d848x/XBOz4+N/BkgGYM5"
+   ]
+  },
+  {
+   "path": "sp/power54/bk/skeleton.json",
+   "uuid": "778e850b-8904-4682-9468-17b01f27ebfd",
+   "bytes": 18162,
+   "bones": 14,
+   "slots": 12,
+   "anims": [
+    "daiji",
+    "dianji"
+   ],
+   "hash": "1o0OB9IbVohVDsljCmr10Wh6P+s",
+   "textures": [
+    "4dHjQ4SCVG2Z/ZiT/abx4A"
+   ]
+  },
+  {
+   "path": "sp/power55/skeleton.json",
+   "uuid": "9d3ae090-2202-419b-807b-69370dbc66d6",
+   "bytes": 18162,
+   "bones": 14,
+   "slots": 12,
+   "anims": [
+    "daiji",
+    "dianji"
+   ],
+   "hash": "1o0OB9IbVohVDsljCmr10Wh6P+s",
+   "textures": [
+    "4bLhsRJJBJFa3pYiFAHnHb"
+   ]
+  },
+  {
+   "path": "sp/power56/skeleton.json",
+   "uuid": "a022f190-c512-4702-be7c-549b7d5ce861",
+   "bytes": 18162,
+   "bones": 14,
+   "slots": 12,
+   "anims": [
+    "daiji",
+    "dianji"
+   ],
+   "hash": "1o0OB9IbVohVDsljCmr10Wh6P+s",
+   "textures": [
+    "b8kYiRPZ5ClZQ2Kf+HWB/N"
+   ]
+  },
+  {
+   "path": "sp/power57/skeleton.json",
+   "uuid": "04135ad4-de24-4e92-a4c1-56997d3fea6e",
+   "bytes": 2428,
+   "bones": 4,
+   "slots": 3,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "RCrM1TdDaxI1dismkLo2eOAsQrc",
+   "textures": [
+    "aepCS0Z89IWbR1vdzJ8QFa"
+   ]
+  },
+  {
+   "path": "sp/power59/skeleton.json",
+   "uuid": "04777bf7-a94c-4446-8ca7-60b7485fcd8f",
+   "bytes": 7968,
+   "bones": 9,
+   "slots": 8,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "jPXNf9hoxZzaGHEJapZ1bXkUqvw",
+   "textures": [
+    "e0RpF4EvJBWYxKFYGSRZNo"
+   ]
+  },
+  {
+   "path": "sp/power591/skeleton.json",
+   "uuid": "d1df5d6b-0c20-4759-be99-b969f4245035",
+   "bytes": 2177,
+   "bones": 4,
+   "slots": 3,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "(headerless)",
+   "textures": [
+    "015VrjO7VPnImdcBVXK5er",
+    "24nZqXpndH1Y4Snq0Lbnbt"
+   ]
+  },
+  {
+   "path": "sp/power59_bk/skeleton.json",
+   "uuid": "f31e43e5-5d94-4e2e-82c9-6b9b6024773d",
+   "bytes": 2630,
+   "bones": 3,
+   "slots": 2,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "zLOX7bTMZNMeWmR2rhClkcFaljI",
+   "textures": [
+    "65oxaj9DNALL+S/5s5llwd"
+   ]
+  },
+  {
+   "path": "sp/power60/skeleton.json",
+   "uuid": "9f15172d-1c21-4472-8c3a-0d385d0530e8",
+   "bytes": 2819,
+   "bones": 4,
+   "slots": 3,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "Cx2H4OfxGaGMBoT/bLFjE+ZBdd8",
+   "textures": [
+    "107APduC1FCLCZqevHlMsd",
+    "5a0XUf03lGjJFTIj3B0jtL",
+    "960Ck4XhxDT6pOeTtVKsP3"
+   ]
+  },
+  {
+   "path": "sp/power61/skeleton.json",
+   "uuid": "09339961-d0f8-4dd5-b708-332cacbab7bd",
+   "bytes": 1611,
+   "bones": 3,
+   "slots": 2,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "r5bQN9hKEIVy/5Dl0ENOTHXlSOw",
+   "textures": [
+    "1aHfebZ1FPULWNUUpJB+Vr",
+    "ae9dQpR8hNAYEmk4PpAdL7"
+   ]
+  },
+  {
+   "path": "sp/santa001/skeleton.json",
+   "uuid": "347e32a5-fda5-4244-85d1-b112c62ed3c6",
+   "bytes": 90386,
+   "bones": 10,
+   "slots": 9,
+   "anims": [
+    "daiji"
+   ],
+   "hash": "7Q9bhfOwJiDEVrBWx0nQzfpnvcY",
+   "textures": [
+    "40SvYpkXtLuabHDwEeORgl"
+   ]
+  },
+  {
+   "path": "sp/skeleton.json",
+   "uuid": "8e1efe29-f80f-4810-bc5b-98f5aa67140f",
+   "bytes": 2537,
+   "bones": 3,
+   "slots": 2,
+   "anims": [
+    "animation"
+   ],
+   "hash": "(headerless)",
+   "textures": [
+    "57XVR3GghH4ahsUCWuBBRa"
+   ]
+  }
+ ],
+ "fetchedAssets": [
+  {
+   "path": "DATAVO10010001.json",
+   "uuid": "8f6df7b7-a630-4c13-bb2a-c17eafbf10db",
+   "ext": "json",
+   "wrote": [
+    "import:52816"
+   ]
+  },
+  {
+   "path": "DATAVO10010101.json",
+   "uuid": "c85a9022-3a3d-4371-9e83-b76d8609420b",
+   "ext": "json",
+   "wrote": [
+    "import:42567"
+   ]
+  },
+  {
+   "path": "map/Parse.py",
+   "uuid": "0504a882-ee14-4d20-b25c-21ab9399d3f2",
+   "ext": "py",
+   "wrote": [
+    "import:55",
+    "raw:818"
+   ]
+  },
+  {
+   "path": "map/airship2.rar",
+   "uuid": "7199d4b2-006a-4a02-acf7-897efdc23cbe",
+   "ext": "rar",
+   "wrote": [
+    "import:59",
+    "raw:6384"
+   ]
+  },
+  {
+   "path": "map/mars_map.tps",
+   "uuid": "444ff4a9-cdd0-41b5-8f2d-e96a5cb12384",
+   "ext": "tps",
+   "wrote": [
+    "import:59",
+    "raw:7036"
+   ]
+  }
+ ],
+ "stillMissing": [
+  {
+   "path": "map/mapAtlas.plist",
+   "uuid": "a49ef622-c8be-4623-8c84-23122c1ed93b",
+   "ext": "plist",
+   "note": "not served by production"
+  },
+  {
+   "path": "ui/barAtlas.plist",
+   "uuid": "10458898-7e55-4d4a-b7b9-07473c664b36",
+   "ext": "plist",
+   "note": "not served by production"
+  },
+  {
+   "path": "ui/uiAtlas.plist",
+   "uuid": "3a60192d-f8e5-4846-87de-6124f734e72d",
+   "ext": "plist",
+   "note": "not served by production"
+  },
+  {
+   "path": "ui/icons/uiIconsAtlas.plist",
+   "uuid": "767050fd-379c-4815-b218-f9b342b9eda7",
+   "ext": "plist",
+   "note": "not served by production"
+  },
+  {
+   "path": "ui/btn/btnAtlas.plist",
+   "uuid": "9ec21a5c-7005-4e33-bbf1-9c6019f8adcd",
+   "ext": "plist",
+   "note": "not served by production"
+  }
+ ],
+ "notFound404": [],
+ "texturesFetched": 0,
+ "texturesMissing": []
+}

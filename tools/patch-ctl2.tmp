@@ -1,0 +1,31 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding-control.mjs
+@@
+ import { decodePng } from "./lib/png.mjs";
++import { encodePng } from "./lib/crop-png.mjs";
+@@
+-      const syn = { width: s1.width, height: s1.height, data: Buffer.from(s1.data) };
++      const syn = { width: s1.width, height: s1.height, data: Buffer.from(s1.data) };
+       const b = dev.bbox;
+-      const top = b.y - LIFT;
++      const lift = Math.max(LIFT, b.h + 80);
++      rec.liftUsed = lift;
++      const top = b.y - lift;
+@@
+-          const dst = ((y - LIFT) * s1.width + x) * 4;
++          const dst = ((y - lift) * s1.width + x) * 4;
+@@
+-      const cdev = pxDiff(c1, c2);
++      {
++        const W = 170, H = 130, S = 3;
++        const ox = Math.max(0, dev.bbox.x - 50), oy = Math.max(0, dev.bbox.y - 40);
++        const out = Buffer.alloc(W * S * H * S * 4, 0);
++        for (let j = 0; j < H * S; j++) for (let i = 0; i < W * S; i++) {
++          const sx = Math.min(c1.width - 1, ox + Math.floor(i / S));
++          const sy = Math.min(c1.height - 1, oy + Math.floor(j / S));
++          c1.data.copy(out, (j * W * S + i) * 4, (sy * c1.width + sx) * 4, (sy * c1.width + sx) * 4 + 4);
++        }
++        fs.writeFileSync(path.join(OUT, `ctrl-${game}-L${level}.png`), encodePng(W * S, H * S, out));
++      }
++      const cdev = pxDiff(c1, c2);
+*** End Patch

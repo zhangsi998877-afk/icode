@@ -1,0 +1,9 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-      await settle(page, await page.$("canvas"));
++      const c = await page.$("canvas");
++      await settle(page, c);
++      return c;
+     };
+*** End Patch

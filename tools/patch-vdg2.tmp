@@ -1,0 +1,57 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-    // S1 everything, S2 the Dev hidden, S3 the whole map hidden (background only)
+-    const s1 = await canvas.screenshot();
+-    await hideDev();
+-    await page.waitForTimeout(240);
+-    const s2 = await canvas.screenshot();
+-    await page.evaluate(() => {
+-      const m = window._map;
+-      const comp = (m._components || []).find((c) => c.tiledMap);
+-      if (comp) comp.node.active = false;
+-    });
+-    await page.waitForTimeout(240);
+-    const s3 = await canvas.screenshot();
+-    await page.evaluate(() => {
+-      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) c.active = true; walk(c); } })(m);
+-      const comp = (m._components || []).find((c) => c.tiledMap);
+-      if (comp) comp.node.active = true;
+-    });
+-    await page.waitForTimeout(200);
+-
+-    const A = decodePng(s1), B = decodePng(s2), C = decodePng(s3);
+-    const devBox = pxDiff(A, B);
++    // S1 everything, S2 the Dev hidden, S3 the whole map hidden (background only)
++    // The level fades in, so a shot taken while the transition is still
++    // running differs from the next one over the whole canvas. If that
++    // happens the level is reloaded and the three shots are taken again.
++    let A, B, C, devBox, attempt = 0;
++    for (;;) {
++      const s1 = await canvas.screenshot();
++      await hideDev();
++      await page.waitForTimeout(240);
++      const s2 = await canvas.screenshot();
++      await page.evaluate(() => {
++        const m = window._map;
++        const comp = (m._components || []).find((c) => c.tiledMap);
++        if (comp) comp.node.active = false;
++      });
++      await page.waitForTimeout(240);
++      const s3 = await canvas.screenshot();
++      A = decodePng(s1); B = decodePng(s2); C = decodePng(s3);
++      devBox = pxDiff(A, B);
++      if (devBox.changed < 20000 || ++attempt >= 3) break;
++      // the frame was still moving: restore, reload and try again
++      await page.evaluate(() => {
++        const m = window._map;
++        (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) c.active = true; walk(c); } })(m);
++        const comp = (m._components || []).find((c) => c.tiledMap);
++        if (comp) comp.node.active = true;
++      });
++      canvas = await loadLevel();
++    }
++    rec.attempts = attempt + 1;
++    if (devBox.changed >= 20000) rec.unstableFrame = true;
+     rec.devPixels = devBox.changed;
+*** End Patch

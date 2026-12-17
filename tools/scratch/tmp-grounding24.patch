@@ -1,0 +1,23 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+       await page.evaluate(() => {
+         const m = window._map;
+-        const comp = (m._components || []).find((x) => x.tiledMap);
+-        if (comp && comp.tileMapNode) comp.tileMapNode.active = false;
+-        // HighGround blocks are drawn by their own component, not by the tile
+-        // map, so they have to be hidden as well
++        // The walkable layers are sibling nodes of the TileMap node, and the
++        // high blocks and the flyers are objects of their own, so every kind
++        // of support has to be hidden separately.
+         (function walk(n) {
+           for (const c of n.children) {
+-            if (c.getComponent && (c.getComponent("AirShip") || c.getComponent("HighGround"))) c.active = false;
++            if (/^ground_/.test(c.name)) c.active = false;
++            if (c.getComponent && (c.getComponent("AirShip") || c.getComponent("HighGround"))) c.active = false;
++            if (c.name === "FLYER") c.active = false;
+             walk(c);
+           }
+         })(m);
+       });
+*** End Patch

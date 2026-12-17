@@ -1,0 +1,7 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     const A = decodePng(s1), B = decodePng(s2), C = decodePng(s3);
++    rec.mapHiddenDiff = pxDiff(B, C).changed;
++    rec.canvasSize = { w: A.width, h: A.height };
+*** End Patch

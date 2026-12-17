@@ -1,0 +1,79 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     // S1: everything, S2: Dev hidden, S3: map hidden
+     const s1 = await canvas.screenshot();
++    const hideDev = () => page.evaluate(() => {
++      const m = window._map;
++      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) c.active = false; walk(c); } })(m);
++    });
++    const showDev = () => page.evaluate(() => {
++      const m = window._map;
++      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) c.active = true; walk(c); } })(m);
++    });
++    const hideMap = () => page.evaluate(() => {
++      const m = window._map;
++      const comp = (m._components || []).find((c) => c.tiledMap);
++      if (comp) comp.node.active = false;
++    });
++    const showMap = () => page.evaluate(() => {
++      const m = window._map;
++      const comp = (m._components || []).find((c) => c.tiledMap);
++      if (comp) comp.node.active = true;
++    });
++
++    const measure = async () => {
++      const vis = decodePng(await canvas.screenshot());
++      await hideDev();
++      await page.waitForTimeout(240);
++      const noDev = decodePng(await canvas.screenshot());
++      await showDev();
++      await page.waitForTimeout(200);
++      const box = pxDiff(vis, noDev);
++      if (!box.bbox) return { pixels: 0, box: null, gap: null };
++      return { pixels: box.changed, box: box.bbox, gap: supportGap(noDev, C, box.bbox, box.bbox.y + box.bbox.h) };
++    };
++
++    await hideDev();
+     await page.evaluate(() => {
+       const m = window._map;
+       (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) c.active = false; walk(c); } })(m);
+@@
+     const A = decodePng(s1), B = decodePng(s2), C = decodePng(s3);
+@@
+-    rec.devPixels = devBox.changed;
+-    rec.devBox = devBox.bbox;
++    rec.devPixels = devBox.changed;
++    rec.devBox = devBox.bbox;
++
++    // ---- negative control -------------------------------------------------
++    // Erase the walkable tile the Dev stands on (through the engine's own
++    // setTileGIDAt). The Dev must then visibly float, and the measured support
++    // gap must grow. If it does not, the detector cannot be trusted.
++    const ctrl = await page.evaluate(() => {
++      const m = window._map;
++      const comp = (m._components || []).find((c) => c.tiledMap);
++      let dev = null;
++      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) dev = c.getComponent("QiQi"); walk(c); } })(m);
++      if (!comp || !dev) return { error: "no map/dev" };
++      for (const l of comp.tiledMap.getLayers()) {
++        if (!/^ground_/.test(l.getLayerName())) continue;
++        const gid = l.getTileGIDAt(cc.v2(dev.curPosX, dev.curPosY));
++        if (gid) { l.setTileGIDAt(0, dev.curPosX, dev.curPosY); return { layer: l.getLayerName(), gid, x: dev.curPosX, y: dev.curPosY }; }
++      }
++      return { error: "no ground tile under the Dev" };
++    });
++    rec.control = ctrl;
++    if (!ctrl.error) {
++      await page.waitForTimeout(320);
++      const m2 = await measure();
++      rec.controlGap = m2.gap;
++      rec.controlPixels = m2.pixels;
++      await page.evaluate((c) => {
++        const m = window._map;
++        const comp = (m._components || []).find((x) => x.tiledMap);
++        for (const l of comp.tiledMap.getLayers()) if (l.getLayerName() === c.layer) l.setTileGIDAt(c.gid, c.x, c.y);
++      }, ctrl);
++      await page.waitForTimeout(200);
++    }
+*** End Patch

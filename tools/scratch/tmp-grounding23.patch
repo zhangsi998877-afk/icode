@@ -1,0 +1,18 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+       await page.evaluate(() => {
+         const m = window._map;
+         const comp = (m._components || []).find((x) => x.tiledMap);
+         if (comp && comp.tileMapNode) comp.tileMapNode.active = false;
+-        (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
++        // HighGround blocks are drawn by their own component, not by the tile
++        // map, so they have to be hidden as well
++        (function walk(n) {
++          for (const c of n.children) {
++            if (c.getComponent && (c.getComponent("AirShip") || c.getComponent("HighGround"))) c.active = false;
++            walk(c);
++          }
++        })(m);
+       });
+*** End Patch

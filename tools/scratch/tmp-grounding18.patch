@@ -1,0 +1,29 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     rec.control = ctrl;
+     if (!ctrl.error && ctrl.hiddenLayers.length) {
+       await page.waitForTimeout(320);
+-      const m2 = await measure();
+-      rec.controlGap = m2.gap;
+-      rec.controlPixels = m2.pixels;
+-      rec.controlBox = m2.box;
++      // capture the control state explicitly: the Dev must still be painted
++      // (otherwise the control proves nothing) and the ground under it must
++      // have disappeared.
++      const cVis = await canvas.screenshot();
++      await hideDev();
++      await page.waitForTimeout(240);
++      const cNoDev = await canvas.screenshot();
++      await showDev();
++      await page.waitForTimeout(200);
++      fs.writeFileSync(path.join(OUT, `${RUN}-L${String(lv).padStart(3, "0")}-control.png`), cVis);
++      const cB = decodePng(cNoDev), cA = decodePng(cVis);
++      const cBox = pxDiff(cA, cB);
++      rec.controlPixels = cBox.changed;
++      rec.controlBox = cBox.bbox;
++      // measure the gap with the ORIGINAL Dev box so a vanished Dev cannot
++      // silently turn into a "no gap" verdict
++      if (devBox.bbox) rec.controlGap = supportGap(cB, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h);
++      rec.controlGapRecalc = cBox.bbox ? supportGap(cB, C, cBox.bbox, cBox.bbox.y + cBox.bbox.h) : null;
+*** End Patch

@@ -1,0 +1,18 @@
+{
+  "js-md5": 14,
+  "element-ui": 7,
+  "vue": 4,
+  "element-china-area-data": 2,
+  "flag-icons": 2,
+  "axios": 1,
+  "babel-polyfill": 1,
+  "lodash": 1,
+  "normalize.css": 1,
+  "qs": 1,
+  "swiper": 1,
+  "vue-awesome-swiper": 1,
+  "vue-i18n": 1,
+  "vue-router": 1,
+  "vuex": 1,
+  "weixin-js-sdk": 1
+}

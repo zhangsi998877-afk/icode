@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.1" orientation="isometric" renderorder="right-down" width="20" height="20" tilewidth="186" tileheight="138" infinite="0" nextlayerid="13" nextobjectid="121">
+ <tileset firstgid="1" name="map2" tilewidth="178" tileheight="350" tilecount="70" columns="10">
+  <image source="map2.png" width="1780" height="2450"/>
+  <tile id="0">
+   <properties>
+    <property name="tag" value="2"/>
+   </properties>
+  </tile>
+  <tile id="1">
+   <properties>
+    <property name="tag" value="5"/>
+   </properties>
+  </tile>
+  <tile id="2">
+   <properties>
+    <property name="tag" value="6"/>
+   </properties>
+  </tile>
+  <tile id="3">
+   <properties>
+    <property name="tag" value="3"/>
+   </properties>
+  </tile>
+  <tile id="4">
+   <properties>
+    <property name="tag" value="4"/>
+   </properties>
+  </tile>
+  <tile id="5">
+   <properties>
+    <property name="tag" value="7"/>
+   </properties>
+  </tile>
+  <tile id="6">
+   <properties>
+    <property name="tag" type="int" value="54"/>
+   </properties>
+  </tile>
+  <tile id="7">
+   <properties>
+    <property name="tag" value="13"/>
+   </properties>
+  </tile>
+  <tile id="8">
+   <properties>
+    <property name="tag" value="18"/>
+   </properties>
+  </tile>
+  <tile id="9">
+   <properties>
+    <property name="tag" value="19"/>
+   </properties>
+  </tile>
+  <tile id="10">
+   <properties>
+    <property name="tag" value="8"/>
+   </properties>
+  </tile>
+  <tile id="11">
+   <properties>
+    <property name="tag" value="9"/>
+   </properties>
+  </tile>
+  <tile id="12">
+   <properties>
+    <property name="tag" value="10"/>
+   </properties>
+  </tile>
+  <tile id="13">
+   <properties>
+    <property name="tag" value="11"/>
+   </properties>
+  </tile>
+  <tile id="14">
+   <properties>
+    <property name="tag" value="17"/>
+   </properties>
+  </tile>
+  <tile id="15">
+   <properties>
+    <property name="tag" value="16"/>
+   </properties>
+  </tile>
+  <tile id="16">
+   <properties>
+    <property name="tag" value="12"/>
+   </properties>
+  </tile>
+  <tile id="17">
+   <properties>
+    <property name="tag" value="14"/>
+   </properties>
+  </tile>
+  <tile id="18">
+   <properties>
+    <property name="tag" value="15"/>
+   </properties>
+  </tile>
+  <tile id="20">
+   <properties>
+    <property name="tag" value="20"/>
+   </properties>
+  </tile>
+  <tile id="21">
+   <properties>
+    <property name="tag" value="21"/>
+   </properties>
+  </tile>
+  <tile id="22">
+   <properties>
+    <property name="tag" value="22"/>
+   </properties>
+  </tile>
+  <tile id="23">
+   <properties>
+    <property name="tag" value="23"/>
+   </properties>
+  </tile>
+  <tile id="24">
+   <properties>
+    <property name="tag" value="24"/>
+   </properties>
+  </tile>
+  <tile id="25">
+   <properties>
+    <property name="tag" value="25"/>
+   </properties>
+  </tile>
+  <tile id="26">
+   <properties>
+    <property name="tag" value="26"/>
+   </properties>
+  </tile>
+  <tile id="27">
+   <properties>
+    <property name="tag" value="27"/>
+   </properties>
+  </tile>
+  <tile id="28">
+   <properties>
+    <property name="tag" value="28"/>
+   </properties>
+  </tile>
+  <tile id="29">
+   <properties>
+    <property name="tag" value="29"/>
+   </properties>
+  </tile>
+  <tile id="30">
+   <properties>
+    <property name="tag" value="30"/>
+   </properties>
+  </tile>
+  <tile id="31">
+   <properties>
+    <property name="tag" type="int" value="32"/>
+   </properties>
+  </tile>
+  <tile id="32">
+   <properties>
+    <property name="tag" type="int" value="31"/>
+   </properties>
+  </tile>
+  <tile id="33">
+   <properties>
+    <property name="tag" type="int" value="34"/>
+   </properties>
+  </tile>
+  <tile id="34">
+   <properties>
+    <property name="tag" type="int" value="33"/>
+   </properties>
+  </tile>
+  <tile id="35">
+   <properties>
+    <property name="tag" type="int" value="35"/>
+   </properties>
+  </tile>
+  <tile id="40">
+   <properties>
+    <property name="tag" type="int" value="2"/>
+   </properties>
+  </tile>
+  <tile id="46">
+   <properties>
+    <property name="tag" type="int" value="46"/>
+   </properties>
+  </tile>
+  <tile id="48">
+   <properties>
+    <property name="tag" type="int" value="48"/>
+   </properties>
+  </tile>
+ </tileset>
+ <tileset firstgid="71" name="frame3" tilewidth="182" tileheight="350" tilecount="12" columns="6">
+  <image source="frame3.png" width="1092" height="700"/>
+  <tile id="1">
+   <properties>
+    <property name="tag" type="int" value="100"/>
+   </properties>
+  </tile>
+ </tileset>
+ <layer id="12" name="ground_b100" width="20" height="20" offsetx="0" offsety="100">
+  <properties>
+   <property name="y" type="int" value="-100"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,0,0,0,4,4,4,4,4,4,4,0,4,4,4,0,0,0,
+0,0,4,4,0,4,4,0,0,0,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,0,0,0,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,0,4,4,0,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,0,4,4,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,0,0,0,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,0,0,0,0,4,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,0,4,0,0,4,4,0,0,0,
+0,0,4,4,4,4,0,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,4,4,4,4,0,0,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="1" name="ground_b1" width="20" height="20" offsetx="0" offsety="50">
+  <properties>
+   <property name="y" type="int" value="-50"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,0,0,4,4,4,4,4,4,4,0,4,4,4,0,0,0,
+0,0,4,4,0,2,4,0,0,0,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,0,0,0,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,0,4,4,0,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,0,4,4,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,0,0,0,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,0,0,0,0,4,0,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,0,4,0,0,4,4,0,0,0,
+0,0,4,4,4,4,0,4,4,4,4,4,4,0,15,4,4,0,0,0,
+0,0,4,4,4,4,0,4,4,4,4,0,0,4,4,4,4,0,0,0,
+0,0,4,4,4,4,0,4,4,0,4,0,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,0,4,4,4,4,4,4,4,0,0,0,
+0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="ground_grid" width="20" height="20">
+  <data encoding="csv">
+72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0,
+0,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,71,0
+</data>
+ </layer>
+ <layer id="7" name="flyers" width="20" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,36,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,36,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,36,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,36,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="4" name="Spaceship" width="20" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="3" name="ground_1" width="20" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,1,4,1,1,1,1,1,1,1,4,1,4,4,1,1,0,0,0,
+0,0,1,4,1,1,1,1,4,1,1,1,1,1,1,1,1,0,0,0,
+0,0,4,4,4,1,4,1,1,15,1,1,4,4,2,1,1,0,0,0,
+0,0,4,4,0,0,1,1,1,1,1,1,4,0,1,1,1,0,0,0,
+0,0,4,4,0,0,1,0,0,0,4,4,1,1,1,4,1,0,0,0,
+0,0,1,1,4,4,4,0,0,0,0,0,1,1,1,1,1,0,0,0,
+0,0,4,1,1,1,4,0,4,4,0,1,1,4,4,4,1,0,0,0,
+0,0,4,1,2,1,0,0,4,4,0,0,1,4,2,4,1,0,0,0,
+0,0,4,1,1,1,0,0,0,0,0,0,1,4,1,1,1,0,0,0,
+0,0,1,1,4,0,0,0,0,4,0,0,1,1,1,1,1,0,0,0,
+0,0,1,1,4,1,1,1,1,1,1,0,1,0,0,1,1,0,0,0,
+0,0,4,1,4,1,0,1,1,1,1,1,0,0,0,0,1,0,0,0,
+0,0,4,1,1,1,0,4,4,1,1,0,0,4,0,0,1,0,0,0,
+0,0,1,4,1,1,0,2,4,0,1,0,4,4,4,1,1,0,0,0,
+0,0,4,4,4,1,4,1,1,0,1,1,4,1,1,1,1,0,0,0,
+0,0,4,4,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="8" name="flyer">
+  <object id="93" name="6_10" type="0" x="896.033" y="1446.4">
+   <properties>
+    <property name="index" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="94" name="7_6" type="1" x="1039.06" y="894.268">
+   <properties>
+    <property name="index" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="95" name="11_7" type="2" x="1587.65" y="1042.66">
+   <properties>
+    <property name="index" type="int" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="104" name="10_11" type="3" x="1439.19" y="1585.42">
+   <properties>
+    <property name="index" type="int" value="3"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="5" name="energy" width="20" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,47,0,0,7,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0,0,0,
+0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,7,0,0,0,0,0,0,7,0,0,0,7,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,
+0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,7,0,0,0,47,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="9" name="freeEnergy">
+  <object id="57" name="3_13" type="0_y_-3" x="459.736" y="1834.07">
+   <properties>
+    <property name="index" type="int" value="0"/>
+    <property name="path" value="0_y_-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="58" name="7_2" type="0_x_-3" x="1002.55" y="316.007">
+   <properties>
+    <property name="index" type="int" value="1"/>
+    <property name="path" value="0_x_-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="59" name="16_3" type="0_y_4" x="2253.85" y="470.513">
+   <properties>
+    <property name="index" type="int" value="2"/>
+    <property name="path" value="0_y_4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="103" name="13_17" type="0_x_-3" x="1836.36" y="2393.21">
+   <properties>
+    <property name="index" type="int" value="3"/>
+    <property name="path" value="0_x_-3"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="10" name="energy">
+  <object id="69" name="5_16" type="8" x="733.766" y="2269.61">
+   <properties>
+    <property name="index" type="int" value="8"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="97" name="12_9" type="9" x="1714.13" y="1304.04">
+   <properties>
+    <property name="index" type="int" value="9"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="98" name="4_8" type="10" x="599.697" y="1162.49">
+   <properties>
+    <property name="index" type="int" value="10"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="99" name="6_12" type="11" x="863.501" y="1730.44">
+   <properties>
+    <property name="index" type="int" value="11"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="109" name="5_9" type="4" x="752.129" y="1297.2">
+   <properties>
+    <property name="index" type="int" value="4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="110" name="10_14" type="5" x="1421.36" y="1975.61">
+   <properties>
+    <property name="index" type="int" value="5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="111" name="9_5" type="6" x="1285.46" y="743.265">
+   <properties>
+    <property name="index" type="int" value="6"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="112" name="10_4" type="7" x="1414.57" y="586.033">
+   <properties>
+    <property name="index" type="int" value="7"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="113" name="10_2" type="12" x="1436.81" y="320.762">
+   <properties>
+    <property name="index" type="int" value="12"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="114" name="9_17" type="13" x="1286.82" y="2382.64">
+   <properties>
+    <property name="index" type="int" value="13"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="115" name="16_9" type="14" x="2248.05" y="1276.07">
+   <properties>
+    <property name="index" type="int" value="14"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="116" name="15_11" type="15" x="2119.41" y="1565.43">
+   <properties>
+    <property name="index" type="int" value="15"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="6" name="dev" width="20" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,16,16,16,16,16,16,16,16,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,16,0,0,16,0,0,0,0,0,16,0,0,0,
+0,0,0,0,0,0,0,16,0,0,16,0,0,0,0,0,16,0,0,0,
+0,0,0,0,0,0,0,16,16,16,16,0,0,0,0,0,16,0,0,0,
+0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,0,16,0,0,0,
+0,0,0,0,0,0,0,16,16,16,16,16,16,16,16,16,16,0,0,0,
+0,0,0,16,16,16,0,16,0,0,16,0,16,0,0,0,16,0,0,0,
+0,0,0,16,0,16,0,16,0,0,16,0,16,0,0,0,16,0,0,0,
+0,0,0,16,16,16,16,14,16,16,16,0,16,0,0,0,16,0,0,0,
+0,0,0,16,0,0,0,0,0,0,16,0,16,16,16,16,16,0,0,0,
+0,0,0,16,0,16,16,16,16,16,16,0,0,0,0,0,0,0,0,0,
+0,0,0,16,0,16,0,0,0,0,16,0,0,0,0,0,0,0,0,0,
+0,0,0,16,0,16,0,0,0,0,16,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,16,0,0,0,0,16,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,16,0,0,0,0,16,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,16,16,16,16,16,16,16,16,16,16,16,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>

@@ -1,0 +1,97 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-    // ---- negative control -------------------------------------------------
+-    // Hide every walkable ground layer and every spaceship. The Dev is then
+-    // provably floating in the void, so the measured support gap must grow.
+-    // A detector that cannot see this cannot be trusted to prove the opposite.
+-    const ctrl = await page.evaluate(() => {
+-      const m = window._map;
+-      const comp = (m._components || []).find((c) => c.tiledMap);
+-      if (!comp) return { error: "no map" };
+-      const hiddenLayers = [];
+-      for (const l of comp.tiledMap.getLayers()) {
+-        if (/^ground_\d/.test(l.getLayerName())) { l.node.active = false; hiddenLayers.push(l.getLayerName()); }
+-      }
+-      let ships = 0;
+-      (function walk(n) {
+-        for (const c of n.children) {
+-          if (c.getComponent && c.getComponent("AirShip")) { c.active = false; ships++; }
+-          walk(c);
+-        }
+-      })(m);
+-      return { hiddenLayers, ships };
+-    });
+-    rec.control = ctrl;
+-    if (!ctrl.error && ctrl.hiddenLayers.length) {
+-      await page.waitForTimeout(320);
+-      // capture the control state explicitly: the Dev must still be painted
+-      // (otherwise the control proves nothing) and the ground under it must
+-      // have disappeared.
+-      const cVis = await canvas.screenshot();
+-      await hideDev();
+-      await page.waitForTimeout(240);
+-      const cNoDev = await canvas.screenshot();
+-      await showDev();
+-      await page.waitForTimeout(200);
+-      fs.writeFileSync(path.join(OUT, `${RUN}-L${String(lv).padStart(3, "0")}-control.png`), cVis);
+-      const cB = decodePng(cNoDev), cA = decodePng(cVis);
+-      const cBox = pxDiff(cA, cB);
+-      rec.controlPixels = cBox.changed;
+-      rec.controlBox = cBox.bbox;
+-      // measure the gap with the ORIGINAL Dev box so a vanished Dev cannot
+-      // silently turn into a "no gap" verdict
+-      if (devBox.bbox) rec.controlGap = supportGap(cB, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h);
+-      rec.controlGapRecalc = cBox.bbox ? supportGap(cB, C, cBox.bbox, cBox.bbox.y + cBox.bbox.h) : null;
+-      await page.evaluate(() => {
+-        const m = window._map;
+-        const comp = (m._components || []).find((x) => x.tiledMap);
+-        for (const l of comp.tiledMap.getLayers()) l.node.active = true;
+-        (function walk(n) {
+-          for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); }
+-        })(m);
+-      });
+-      await page.waitForTimeout(200);
+-    }
++    // ---- negative controls ------------------------------------------------
++    // Two independent controls, each of which removes exactly one support:
++    //   (a) hide the spaceships      (b) hide the walkable ground layers
++    // In either case the Dev is provably floating, so the support gap must
++    // grow. A control only counts when the Dev is still painted in it -
++    // otherwise the game reacted and the control proves nothing.
++    const controlCase = async (name) => {
++      await page.evaluate((name) => {
++        const m = window._map;
++        const comp = (m._components || []).find((x) => x.tiledMap);
++        if (name === "ships") {
++          (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
++        } else {
++          for (const l of comp.tiledMap.getLayers()) if (/^ground_\d/.test(l.getLayerName())) l.node.active = false;
++        }
++      }, name);
++      await page.waitForTimeout(320);
++      const cVis = await canvas.screenshot();
++      await hideDev();
++      await page.waitForTimeout(240);
++      const cNoDev = await canvas.screenshot();
++      await showDev();
++      await page.waitForTimeout(200);
++      const cB = decodePng(cNoDev), cA = decodePng(cVis);
++      const cBox = pxDiff(cA, cB);
++      fs.writeFileSync(path.join(OUT, `${RUN}-L${String(lv).padStart(3, "0")}-control-${name}.png`), cVis);
++      const gap = devBox.bbox ? supportGap(cB, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : null;
++      await page.evaluate((name) => {
++        const m = window._map;
++        const comp = (m._components || []).find((x) => x.tiledMap);
++        if (name === "ships") {
++          (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); } })(m);
++        } else {
++          for (const l of comp.tiledMap.getLayers()) l.node.active = true;
++        }
++      }, name);
++      await page.waitForTimeout(200);
++      return { name, devPixels: cBox.changed, gap, valid: cBox.changed > 0 };
++    };
++    rec.controlShips = await controlCase("ships");
++    rec.controlGround = await controlCase("ground");
+*** End Patch

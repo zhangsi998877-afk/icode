@@ -1,0 +1,28 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     if (devBox.bbox) {
+-      rec.supportGap = supportGap(B, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h);
++      const sg = supportGap(B, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h);
++      rec.supportGap = sg.gap;
++      rec.gapReason = sg.reason;
+@@
+-      const gap = devBox.bbox ? supportGap(cCtrl, cBg, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : null;
++      const csg = devBox.bbox ? supportGap(cCtrl, cBg, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : { gap: null, reason: "no-box" };
++      const gap = csg.gap;
+@@
+-      rec.control = { gap, devPainted, valid: devPainted, grew: gap === null || (rec.supportGap !== null && gap > rec.supportGap + 10) };
++      rec.control = { gap, reason: csg.reason, devPainted, valid: devPainted, grew: gap === null || (rec.supportGap !== null && gap > rec.supportGap + 10) };
+@@
+-    rec.floating = rec.supportGap === null ? true : rec.supportGap > FLOAT_GAP;
+-    rec.ok = rendered && rec.stable && rec.devPixels > 0 && !rec.floating;
++    rec.floating = rec.gapReason === "none" || (rec.supportGap !== null && rec.supportGap > FLOAT_GAP);
++    rec.unmeasurable = rec.gapReason === "edge";
++    rec.ok = rendered && rec.stable && rec.devPixels > 0 && !rec.floating;
+@@
+-    if (rec.supportGap === null) rec.issues.push("no painted support below the Dev (FLOATING)");
+-    else if (rec.supportGap > FLOAT_GAP) rec.issues.push(`support gap ${rec.supportGap}px (FLOATING)`);
++    if (rec.gapReason === "none") rec.issues.push("no painted support below the Dev within 140px (FLOATING)");
++    else if (rec.supportGap === null) rec.issues.push("support gap not measurable (Dev at the map edge)");
++    else if (rec.supportGap > FLOAT_GAP) rec.issues.push(`support gap ${rec.supportGap}px (FLOATING)`);
+*** End Patch

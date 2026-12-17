@@ -1,0 +1,39 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     const LIFT = 70;
+     const lifted = await page.evaluate((LIFT) => {
+       const m = window._map;
+-      let devNode = null;
+-      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) devNode = c; walk(c); } })(m);
+-      if (!devNode) return null;
+-      devNode.setPosition(devNode.position.x, devNode.position.y - LIFT);
+-      return { x: devNode.position.x, y: devNode.position.y, base: devNode.position.y };
++      let comp = null;
++      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) comp = c.getComponent("QiQi"); walk(c); } })(m);
++      if (!comp) return null;
++      // the visible robot lives on the "curQiQi" sprite node; the container is
++      // re-positioned by the game every frame, so lifting the container is a
++      // no-op. Lift the sprite itself.
++      const target = comp.curQiQi || comp.node;
++      const before = { x: target.position.x, y: target.position.y, name: target.name };
++      target.setPosition(target.position.x, target.position.y - LIFT);
++      return { before, after: { x: target.position.x, y: target.position.y } };
+     }, LIFT);
+@@
+-    await page.evaluate((LIFT) => {
++    await page.evaluate((LIFT) => {
+       const m = window._map;
+-      (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) c.setPosition(c.position.x, c.position.y + LIFT); walk(c); } })(m);
++      (function walk(n) {
++        for (const c of n.children) {
++          if (c.getComponent && c.getComponent("QiQi")) {
++            const comp = c.getComponent("QiQi");
++            const target = comp.curQiQi || comp.node;
++            target.setPosition(target.position.x, target.position.y + LIFT);
++          }
++          walk(c);
++        }
++      })(m);
+     }, LIFT);
+*** End Patch

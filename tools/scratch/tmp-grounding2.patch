@@ -1,0 +1,7 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-        out.devAnchor = { x: dev.node.anchorPoint.x, y: dev.node.anchorPoint.y };
++        const ap = dev.node.anchorPoint || dev.node._anchorPoint;
++        out.devAnchor = ap ? { x: ap.x, y: ap.y } : null;
+*** End Patch

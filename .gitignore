@@ -1,0 +1,40 @@
+# Reverse-engineering evidence and probe output: ~1.4 GB of screenshots/logs.
+# Kept out of git on purpose - it is reproducible from tools/ and is not needed to run the app.
+evidence/
+_scratch/
+.probe/
+scenarios/
+
+# Raw capture trees that app/public and ide-live/mirror already contain (verified by
+# deleting them from a release copy and re-running the full browser end-to-end: PASS).
+# Kept on the original machine only; not needed to run the portal or the IDE.
+mirror/
+ide-mirror/
+
+# Tooling runtimes. The app itself has ZERO third-party dependencies (pure node: builtins),
+# so nothing here is required to serve the portal or the IDE.
+node_modules/
+.rea-runtime/
+rea/
+
+# Machine-specific runtime state. The three files below hold the live student accounts,
+# progress and editor drafts. They are recreated from app/data/seed.json on first boot, so a
+# fresh clone starts with a clean roster. To MOVE an existing class to another machine, copy
+# these three files across by hand (see README "迁移到另一台电脑").
+app/data/runtime.json
+app/data/ide-progress.json
+app/data/ide-drafts.json
+app/data/supervisor.pid
+app/data/supervisor.pid.*
+app/data/supervisor.build
+app/data/*.bak
+app/data/urls.txt
+*.log
+
+# Per-machine deployment overrides (ports/host). Copy deploy.local.cmd.example instead.
+deploy.local.cmd
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store

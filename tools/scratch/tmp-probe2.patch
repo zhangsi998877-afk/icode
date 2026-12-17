@@ -1,0 +1,27 @@
+*** Begin Patch
+*** Update File: tools/probe-dev-grounding.mjs
+@@
+   try {
+     const d = window.Global && window.Global.Data;
+@@
+   } catch (e) { out.globalErr = String(e); }
++  // scene tree
++  const tree = [];
++  (function walk(n, d) {
++    if (d > 4) return;
++    tree.push("  ".repeat(d) + n.name + " [" + (n._components || []).map((c) => c.__scriptAsset && c.__scriptAsset._name).filter(Boolean).join(",") + "]");
++    for (const c of n.children) walk(c, d + 1);
++  })(cc.director.getScene(), 0);
++  out.tree = tree.slice(0, 60);
++  // the MapComponent
++  const comps = (m._components || []).map((c) => ({ name: c.__scriptAsset && c.__scriptAsset._name, keys: Object.keys(c).filter((k) => typeof c[k] !== "function").slice(0, 40) }));
++  out.mapComponents = comps;
++  const mapComp = (m._components || []).find((c) => c.tiledMap);
++  if (mapComp) {
++    out.mapCompKeys = Object.keys(mapComp).filter((k) => typeof mapComp[k] !== "function");
++    out.tiledMapLayers = mapComp.tiledMap.getLayers().map((l) => l.getLayerName());
++    out.mapSize = mapComp.tiledMap.getMapSize();
++  }
+   return out;
+ });
+*** End Patch

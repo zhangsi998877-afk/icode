@@ -1,0 +1,230 @@
+{
+ "hasMap": true,
+ "mapKeys": [
+  "_name",
+  "_objFlags",
+  "_parent",
+  "_children",
+  "_active",
+  "_level",
+  "_components",
+  "_prefab",
+  "_opacity",
+  "_color",
+  "_contentSize",
+  "_anchorPoint",
+  "_position",
+  "_scaleX",
+  "_scaleY",
+  "_scale",
+  "_rotationX",
+  "_rotationY",
+  "_quat",
+  "_skewX",
+  "_skewY",
+  "_localZOrder",
+  "_zIndex",
+  "groupIndex",
+  "_activeInHierarchy",
+  "_id",
+  "__eventTargets",
+  "_renderFlag",
+  "_reorderChildDirty",
+  "_widget",
+  "_renderComponent",
+  "_capturingListeners",
+  "_bubblingListeners",
+  "_touchListener",
+  "_mouseListener",
+  "_matrix",
+  "_worldMatrix",
+  "_localMatDirty",
+  "_worldMatDirty",
+  "_eventMask",
+  "_cullingMask"
+ ],
+ "mapHasTiledMap": false,
+ "devProps": [
+  "_name",
+  "_objFlags",
+  "node",
+  "__scriptAsset",
+  "_enabled",
+  "qiqiRU",
+  "qiqiRD",
+  "qiqiProgress",
+  "barProgress",
+  "curQiQi",
+  "hideQiQI",
+  "targets",
+  "layer",
+  "isWin",
+  "curPosX",
+  "curPosY",
+  "curStepX",
+  "curStepY",
+  "curDir",
+  "curStepDir",
+  "curHP",
+  "curStepHp",
+  "maxHP",
+  "_id",
+  "__eventTargets",
+  "_originalPos",
+  "_initDataList",
+  "_hp"
+ ],
+ "devPos": {
+  "x": 7,
+  "y": 10,
+  "nodePos": {
+   "x": 1568,
+   "y": 1494
+  }
+ },
+ "devNode": {
+  "name": "qiqiContainer",
+  "children": [
+   {
+    "name": "qiqi_RD",
+    "comps": [
+     "CCClass"
+    ]
+   },
+   {
+    "name": "qiqi_RU",
+    "comps": [
+     "CCClass"
+    ]
+   },
+   {
+    "name": "progressBar",
+    "comps": [
+     "CCClass"
+    ]
+   }
+  ],
+  "comps": [
+   "CCClass"
+  ],
+  "parent": "mapContainer",
+  "parentChain": [
+   "qiqiContainer",
+   "mapContainer",
+   "container",
+   "dragNode",
+   "Canvas",
+   "helloworld"
+  ]
+ },
+ "shipCount": 1,
+ "shipProps": [
+  "_name",
+  "_objFlags",
+  "node",
+  "__scriptAsset",
+  "_enabled",
+  "canPlayerControl",
+  "canFreeMove",
+  "index",
+  "curPosX",
+  "curPosY",
+  "curStepX",
+  "curStepY",
+  "curDir",
+  "curStepDir",
+  "tag",
+  "layer",
+  "spine",
+  "baseName",
+  "_id",
+  "__eventTargets"
+ ],
+ "shipPos": {
+  "x": 7,
+  "y": 10,
+  "nodePos": {
+   "x": 1568,
+   "y": 1539
+  }
+ },
+ "tree": [
+  "helloworld []",
+  "  Canvas []",
+  "    Main Camera []",
+  "    Game_BG []",
+  "    bg_skeleton []",
+  "      skeleton []",
+  "    dragNode []",
+  "      container []",
+  "        mapContainer []",
+  "      hintContainer []",
+  "    particleContainer []",
+  "      snow2 []",
+  "    uiNode []",
+  "      interfaceContainer []",
+  "        interfaceGame []",
+  "      popBoardContainer []"
+ ],
+ "mapComponents": [
+  {
+   "name": false,
+   "keys": [
+    "_name",
+    "_objFlags",
+    "node",
+    "__scriptAsset",
+    "_enabled",
+    "tiledMap",
+    "pathLayer",
+    "airShips",
+    "flyers",
+    "energys",
+    "solars",
+    "walkLayerMap",
+    "tileMapNode",
+    "qiqiContainer",
+    "statTagPreb",
+    "startTag",
+    "_id",
+    "__eventTargets",
+    "isWin"
+   ]
+  }
+ ],
+ "mapCompKeys": [
+  "_name",
+  "_objFlags",
+  "node",
+  "__scriptAsset",
+  "_enabled",
+  "tiledMap",
+  "pathLayer",
+  "airShips",
+  "flyers",
+  "energys",
+  "solars",
+  "walkLayerMap",
+  "tileMapNode",
+  "qiqiContainer",
+  "statTagPreb",
+  "startTag",
+  "_id",
+  "__eventTargets",
+  "isWin"
+ ],
+ "tiledMapLayers": [
+  "ground_b100",
+  "ground_b1",
+  "ground_grid",
+  "flyers",
+  "Spaceship",
+  "ground_1",
+  "energy",
+  "dev"
+ ],
+ "mapSize": {
+  "width": 20,
+  "height": 20
+ }
+}

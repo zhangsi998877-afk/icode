@@ -1,0 +1,2 @@
+webpackJsonp([50],{JK72:function(e,t,n){"use strict";Object.defineProperty(t,"__esModule",{value:!0});var r={data:function(){return{}},created:function(){window.location.href="https://www.icode.org.cn/raceCenter"}},c={render:function(){var e=this.$createElement;return(this._self._c||e)("div",{staticClass:"t404"})},staticRenderFns:[]},a=n("VU/8")(r,c,!1,null,null,null);t.default=a.exports}});
+//# sourceMappingURL=50.8b7ca372b86a446e695e.js.map

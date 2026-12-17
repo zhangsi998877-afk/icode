@@ -1,0 +1,36 @@
+{
+  "name": "icode-learn-2026-recovered",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Source recovered from the published source maps of https://c.icode.org.cn/learn_2026 (Vue 2 + webpack). Study/practice tree; the verified runnable replica lives in ../app.",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "axios": "0.27.2",
+    "babel-polyfill": "6.26.0",
+    "element-china-area-data": "5.1.0",
+    "element-ui": "2.15.14",
+    "flag-icons": "6.6.6",
+    "js-md5": "0.7.3",
+    "lodash": "4.17.21",
+    "normalize.css": "8.0.1",
+    "qs": "6.11.0",
+    "swiper": "5.4.2",
+    "vue": "2.6.14",
+    "vue-awesome-swiper": "5.2.1",
+    "vue-i18n": "8.28.2",
+    "vue-router": "3.6.5",
+    "vuex": "3.6.2",
+    "weixin-js-sdk": "1.6.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "5.0.8",
+    "@vue/cli-service": "5.0.8",
+    "sass": "1.62.1",
+    "sass-loader": "13.3.2",
+    "vue-template-compiler": "2.6.14"
+  },
+  "browserslist": ["> 1%", "last 2 versions", "not dead"]
+}

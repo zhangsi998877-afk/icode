@@ -1,0 +1,53 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-    const controlCase = async (name) => {
+-      await page.evaluate((name) => {
++    const controlCase = async (name) => {
++      // The Dev itself is never touched: hiding the robot makes the game treat
++      // the level as failed and delete it, which would invalidate the control.
++      // Instead the tile map and the spaceships are hidden, so the Dev stays
++      // exactly where it is but has nothing under it any more.
++      await page.evaluate((name) => {
+         const m = window._map;
+         const comp = (m._components || []).find((x) => x.tiledMap);
+         if (name === "ships") {
+           (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
+         } else {
+-          for (const l of comp.tiledMap.getLayers()) if (/^ground_\d/.test(l.getLayerName())) l.node.active = false;
++          if (comp.tileMapNode) comp.tileMapNode.active = false;
++          (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
+         }
+       }, name);
+       await page.waitForTimeout(320);
+       const cVis = await canvas.screenshot();
+-      await hideDev();
+-      await page.waitForTimeout(240);
+-      const cNoDev = await canvas.screenshot();
+-      await showDev();
+-      await page.waitForTimeout(200);
+-      const cB = decodePng(cNoDev), cA = decodePng(cVis);
+-      const cBox = pxDiff(cA, cB);
++      const cB = decodePng(cVis);
+       fs.writeFileSync(path.join(OUT, `${RUN}-L${String(lv).padStart(3, "0")}-control-${name}.png`), cVis);
+-      const gap = devBox.bbox ? supportGap(cB, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : null;
++      // the gap is measured on the "map visible, Dev hidden" image, so the
++      // control image is compared against the same reference with the support
++      // removed; the Dev box is the one measured before the control.
++      const gap = devBox.bbox ? supportGap(cB, C, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : null;
+       await page.evaluate((name) => {
+         const m = window._map;
+         const comp = (m._components || []).find((x) => x.tiledMap);
+         if (name === "ships") {
+           (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); } })(m);
+         } else {
+-          for (const l of comp.tiledMap.getLayers()) l.node.active = true;
++          if (comp.tileMapNode) comp.tileMapNode.active = true;
++          (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); } })(m);
+         }
+       }, name);
+       await page.waitForTimeout(200);
+-      return { name, devPixels: cBox.changed, gap, valid: cBox.changed > 0 };
++      return { name, gap, valid: true };
+     };
+*** End Patch

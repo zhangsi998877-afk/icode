@@ -1,0 +1,36 @@
+[
+  {
+    "url": "https://c.icode.org.cn/contests/mgtv/mgtv_video.mp4",
+    "status": "downloaded",
+    "bytes": 1518373
+  },
+  {
+    "url": "https://c.icode.org.cn/statics/assets/backgrounds/std_bg_${eventInfo.bgImg}.jpg",
+    "status": "downloaded",
+    "bytes": 614
+  },
+  {
+    "url": "https://c.icode.org.cn/contests/wrc/wrc_2026_bg.png",
+    "status": "downloaded",
+    "bytes": 1281706
+  },
+  {
+    "url": "https://c.icode.org.cn/statics/assets/backgrounds/std_bg_wrc.jpg",
+    "status": "present"
+  },
+  {
+    "url": "https://c.icode.org.cn/statics/assets/backgrounds/std_bg_${this.eventInfo.bgImg}.jpg",
+    "status": "downloaded",
+    "bytes": 614
+  },
+  {
+    "url": "https://c.icode.org.cn/contests/asean/aseanBg.jpg",
+    "status": "downloaded",
+    "bytes": 307636
+  },
+  {
+    "url": "https://c.icode.org.cn/statics/assets/backgrounds/std_bg_${bgImg}.jpg",
+    "status": "downloaded",
+    "bytes": 614
+  }
+]

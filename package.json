@@ -1,0 +1,17 @@
+{
+  "name": "icode-local-training-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ICode learn_2026 local replica: training portal + byte-identical exercise IDE mirror. No third-party runtime dependencies.",
+  "main": "app/supervisor.js",
+  "scripts": {
+    "start": "node app/supervisor.js",
+    "start:foreground": "node app/start.js",
+    "ports": "node -e \"const c=require('./app/config.json');console.log((process.env.ICODE_PORT||c.port)+' '+(process.env.ICODE_IDE_PORT||((c.ide||{}).port)))\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,614 @@
+[
+  {
+    "path": "src/App.vue",
+    "kind": "source",
+    "bytes": 809,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/details.png",
+    "kind": "inline-base64",
+    "bytes": 1491,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/edit.png",
+    "kind": "inline-base64",
+    "bytes": 674,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/exitBtn.png",
+    "kind": "inline-base64",
+    "bytes": 364,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/groupLogo.png",
+    "kind": "inline-base64",
+    "bytes": 1330,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/ICodeChina.png",
+    "kind": "inline-base64",
+    "bytes": 8606,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/ICodeLogo2.png",
+    "kind": "inline-base64",
+    "bytes": 3659,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/language.png",
+    "kind": "inline-base64",
+    "bytes": 8287,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/logo.png",
+    "kind": "inline-base64",
+    "bytes": 1429,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/logo3.png",
+    "kind": "inline-base64",
+    "bytes": 5445,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/school-icon.png",
+    "kind": "inline-base64",
+    "bytes": 554,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/images/userNameLogo.png",
+    "kind": "inline-base64",
+    "bytes": 776,
+    "maps": 1
+  },
+  {
+    "path": "src/assets/js/commonMethods.js",
+    "kind": "source",
+    "bytes": 718,
+    "maps": 1
+  },
+  {
+    "path": "src/components/common/knowledge.vue",
+    "kind": "source",
+    "bytes": 7980,
+    "maps": 1
+  },
+  {
+    "path": "src/components/common/LeapPopup.vue",
+    "kind": "source",
+    "bytes": 2952,
+    "maps": 1
+  },
+  {
+    "path": "src/components/common/placeholder.vue",
+    "kind": "source",
+    "bytes": 5602,
+    "maps": 1
+  },
+  {
+    "path": "src/components/common/racePassword.vue",
+    "kind": "source",
+    "bytes": 3546,
+    "maps": 1
+  },
+  {
+    "path": "src/components/common/t404.vue",
+    "kind": "source",
+    "bytes": 293,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_final/compete-Pre.vue",
+    "kind": "source",
+    "bytes": 10943,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_final/index.vue",
+    "kind": "source",
+    "bytes": 5424,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_final/login.vue",
+    "kind": "source",
+    "bytes": 24394,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_final/signup.vue",
+    "kind": "source",
+    "bytes": 16459,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_final/userIndex.vue",
+    "kind": "source",
+    "bytes": 43925,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_global/compete-Pre.vue",
+    "kind": "source",
+    "bytes": 1137,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_global/index.vue",
+    "kind": "source",
+    "bytes": 7518,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_global/login.vue",
+    "kind": "source",
+    "bytes": 5698,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_global/rank.vue",
+    "kind": "source",
+    "bytes": 11685,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026_global/userIndex.vue",
+    "kind": "source",
+    "bytes": 22130,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026/compete-Pre.vue",
+    "kind": "source",
+    "bytes": 7926,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026/confirmInfomation.vue",
+    "kind": "source",
+    "bytes": 12139,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026/index.vue",
+    "kind": "source",
+    "bytes": 5381,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026/login.vue",
+    "kind": "source",
+    "bytes": 23580,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026/signup.vue",
+    "kind": "source",
+    "bytes": 16068,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/2026/userIndex.vue",
+    "kind": "source",
+    "bytes": 38400,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/assets/blockly_mode_01.png",
+    "kind": "inline-base64",
+    "bytes": 6252,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/assets/blockly_mode_02.png",
+    "kind": "inline-base64",
+    "bytes": 6630,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/assets/logo.png",
+    "kind": "inline-base64",
+    "bytes": 5100,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/israel2026/index.vue",
+    "kind": "source",
+    "bytes": 9939,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/israel2026/login.vue",
+    "kind": "source",
+    "bytes": 18571,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/israel2026/main.vue",
+    "kind": "source",
+    "bytes": 5574,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/israel2026/signup.vue",
+    "kind": "source",
+    "bytes": 4296,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/israel2026/userIndex.vue",
+    "kind": "source",
+    "bytes": 27045,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/mgtv/index.vue",
+    "kind": "source",
+    "bytes": 7106,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/mgtv/main.vue",
+    "kind": "source",
+    "bytes": 4620,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/compete-Pre.vue",
+    "kind": "source",
+    "bytes": 4713,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/eventConfig.js",
+    "kind": "source",
+    "bytes": 1978,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/index.vue",
+    "kind": "source",
+    "bytes": 4609,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/login.vue",
+    "kind": "source",
+    "bytes": 19074,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/signup.vue",
+    "kind": "source",
+    "bytes": 14821,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/user-groups.vue",
+    "kind": "source",
+    "bytes": 5102,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/teacher/userIndex.vue",
+    "kind": "source",
+    "bytes": 23968,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/template/event.js",
+    "kind": "source",
+    "bytes": 5688,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/template/index.vue",
+    "kind": "source",
+    "bytes": 5381,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/template/login.vue",
+    "kind": "source",
+    "bytes": 20984,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/template/main.vue",
+    "kind": "source",
+    "bytes": 6802,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/template/signup.vue",
+    "kind": "source",
+    "bytes": 12448,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/template/userIndex.vue",
+    "kind": "source",
+    "bytes": 26808,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/vn/index.vue",
+    "kind": "source",
+    "bytes": 226,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc_learn/compete-Pre.vue",
+    "kind": "source",
+    "bytes": 4172,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc_learn/eventConfig.js",
+    "kind": "source",
+    "bytes": 1528,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc_learn/index.vue",
+    "kind": "source",
+    "bytes": 2240,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc_learn/login.vue",
+    "kind": "source",
+    "bytes": 16564,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc_learn/signup.vue",
+    "kind": "source",
+    "bytes": 11911,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc_learn/userIndex.vue",
+    "kind": "source",
+    "bytes": 31815,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc/compete-Pre.vue",
+    "kind": "source",
+    "bytes": 1776,
+    "maps": 2
+  },
+  {
+    "path": "src/components/contest/wrc/index.vue",
+    "kind": "source",
+    "bytes": 1955,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc/template/index.vue",
+    "kind": "source",
+    "bytes": 3249,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc/template/login.vue",
+    "kind": "source",
+    "bytes": 21366,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc/template/main.vue",
+    "kind": "source",
+    "bytes": 9099,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc/template/signup.vue",
+    "kind": "source",
+    "bytes": 11073,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/wrc/template/userIndex.vue",
+    "kind": "source",
+    "bytes": 28006,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/www/index.vue",
+    "kind": "source",
+    "bytes": 3085,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/www/indexConfig.js",
+    "kind": "source",
+    "bytes": 154626,
+    "maps": 1
+  },
+  {
+    "path": "src/components/contest/www/main.vue",
+    "kind": "source",
+    "bytes": 6882,
+    "maps": 1
+  },
+  {
+    "path": "src/main.js",
+    "kind": "source",
+    "bytes": 828,
+    "maps": 1
+  },
+  {
+    "path": "src/router/_import_components.js",
+    "kind": "source",
+    "bytes": 164,
+    "maps": 1
+  },
+  {
+    "path": "src/router/index.js",
+    "kind": "source",
+    "bytes": 5487,
+    "maps": 1
+  },
+  {
+    "path": "src/service/HttpService.js",
+    "kind": "source",
+    "bytes": 1350,
+    "maps": 1
+  },
+  {
+    "path": "src/store/CommonData.js",
+    "kind": "source",
+    "bytes": 1177,
+    "maps": 1
+  },
+  {
+    "path": "src/store/getters.js",
+    "kind": "source",
+    "bytes": 430,
+    "maps": 1
+  },
+  {
+    "path": "src/store/index.js",
+    "kind": "source",
+    "bytes": 269,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/area.js",
+    "kind": "source",
+    "bytes": 120530,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/browserCheck.js",
+    "kind": "source",
+    "bytes": 717,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/common.js",
+    "kind": "source",
+    "bytes": 5256,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/domain.js",
+    "kind": "source",
+    "bytes": 806,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/error.js",
+    "kind": "source",
+    "bytes": 7648,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/file.js",
+    "kind": "source",
+    "bytes": 4256,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n.js",
+    "kind": "source",
+    "bytes": 1097,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/ar.json",
+    "kind": "source",
+    "bytes": 22905,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/en.json",
+    "kind": "source",
+    "bytes": 17425,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/es.json",
+    "kind": "source",
+    "bytes": 1108,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/fr.json",
+    "kind": "source",
+    "bytes": 1107,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/he.json",
+    "kind": "source",
+    "bytes": 19754,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/vi.json",
+    "kind": "source",
+    "bytes": 17438,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/zh_Hant.json",
+    "kind": "source",
+    "bytes": 2045,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18n/zh.json",
+    "kind": "source",
+    "bytes": 16091,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/i18nUtils.js",
+    "kind": "source",
+    "bytes": 1793,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/MediaUtils.js",
+    "kind": "source",
+    "bytes": 2503,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/time.js",
+    "kind": "source",
+    "bytes": 913,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/validation.js",
+    "kind": "source",
+    "bytes": 2348,
+    "maps": 1
+  },
+  {
+    "path": "src/utils/wechat.js",
+    "kind": "source",
+    "bytes": 968,
+    "maps": 1
+  },
+  {
+    "path": "webpack/bootstrap 6a8e921b1aa4063cabfc",
+    "kind": "source",
+    "bytes": 5970,
+    "maps": 1
+  }
+]

@@ -1,0 +1,20 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     if (devBox.bbox) {
+       const gap = supportGap(B, C, devBox.bbox.y + devBox.bbox.h);
+       rec.supportGap = gap;
++      if (process.env.GROUND_DEBUG) {
++        const rows = [];
++        for (let y = devBox.bbox.y - 6; y < Math.min(B.height, devBox.bbox.y + devBox.bbox.h + 40); y++) {
++          let hits = 0;
++          for (let i = devBox.bbox.x; i < devBox.bbox.x + devBox.bbox.w; i++) {
++            const k = (y * B.width + i) * 4;
++            const d = Math.abs(B.data[k] - C.data[k]) + Math.abs(B.data[k + 1] - C.data[k + 1]) + Math.abs(B.data[k + 2] - C.data[k + 2]);
++            if (d > 24) hits++;
++          }
++          rows.push(y + ":" + hits);
++        }
++        rec.debugRows = rows.join(" ");
++      }
+*** End Patch

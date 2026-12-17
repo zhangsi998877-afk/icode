@@ -1,0 +1,447 @@
+{
+ "hasMap": true,
+ "mapKeys": [
+  "_name",
+  "_objFlags",
+  "_parent",
+  "_children",
+  "_active",
+  "_level",
+  "_components",
+  "_prefab",
+  "_opacity",
+  "_color",
+  "_contentSize",
+  "_anchorPoint",
+  "_position",
+  "_scaleX",
+  "_scaleY",
+  "_scale",
+  "_rotationX",
+  "_rotationY",
+  "_quat",
+  "_skewX",
+  "_skewY",
+  "_localZOrder",
+  "_zIndex",
+  "groupIndex",
+  "_activeInHierarchy",
+  "_id",
+  "__eventTargets",
+  "_renderFlag",
+  "_reorderChildDirty",
+  "_widget",
+  "_renderComponent",
+  "_capturingListeners",
+  "_bubblingListeners",
+  "_touchListener",
+  "_mouseListener",
+  "_matrix",
+  "_worldMatrix",
+  "_localMatDirty",
+  "_worldMatDirty",
+  "_eventMask",
+  "_cullingMask"
+ ],
+ "mapHasTiledMap": false,
+ "devProps": [
+  "_name",
+  "_objFlags",
+  "node",
+  "__scriptAsset",
+  "_enabled",
+  "qiqiRU",
+  "qiqiRD",
+  "qiqiProgress",
+  "barProgress",
+  "curQiQi",
+  "hideQiQI",
+  "targets",
+  "layer",
+  "isWin",
+  "curPosX",
+  "curPosY",
+  "curStepX",
+  "curStepY",
+  "curDir",
+  "curStepDir",
+  "curHP",
+  "curStepHp",
+  "maxHP",
+  "_id",
+  "__eventTargets",
+  "_originalPos",
+  "_initDataList",
+  "_hp"
+ ],
+ "devPos": {
+  "x": 6,
+  "y": 8,
+  "nodePos": {
+   "x": 1661,
+   "y": 1701
+  }
+ },
+ "devNode": {
+  "name": "qiqiContainer",
+  "children": [
+   {
+    "name": "qiqi_RD",
+    "comps": [
+     "CCClass"
+    ]
+   },
+   {
+    "name": "qiqi_RU",
+    "comps": [
+     "CCClass"
+    ]
+   },
+   {
+    "name": "progressBar",
+    "comps": [
+     "CCClass"
+    ]
+   }
+  ],
+  "comps": [
+   "CCClass"
+  ],
+  "parent": "mapContainer",
+  "parentChain": [
+   "qiqiContainer",
+   "mapContainer",
+   "container",
+   "dragNode",
+   "Canvas",
+   "helloworld"
+  ]
+ },
+ "shipCount": 0,
+ "tree": [
+  "helloworld []",
+  "  Canvas []",
+  "    Main Camera []",
+  "    Game_BG []",
+  "    bg_skeleton []",
+  "      skeleton []",
+  "    dragNode []",
+  "      container []",
+  "        mapContainer []",
+  "      hintContainer []",
+  "    particleContainer []",
+  "      snow2 []",
+  "    uiNode []",
+  "      interfaceContainer []",
+  "        interfaceGame []",
+  "      popBoardContainer []"
+ ],
+ "mapComponents": [
+  {
+   "name": false,
+   "keys": [
+    "_name",
+    "_objFlags",
+    "node",
+    "__scriptAsset",
+    "_enabled",
+    "tiledMap",
+    "pathLayer",
+    "airShips",
+    "flyers",
+    "energys",
+    "solars",
+    "walkLayerMap",
+    "tileMapNode",
+    "qiqiContainer",
+    "statTagPreb",
+    "startTag",
+    "_id",
+    "__eventTargets",
+    "isWin"
+   ]
+  }
+ ],
+ "mapCompKeys": [
+  "_name",
+  "_objFlags",
+  "node",
+  "__scriptAsset",
+  "_enabled",
+  "tiledMap",
+  "pathLayer",
+  "airShips",
+  "flyers",
+  "energys",
+  "solars",
+  "walkLayerMap",
+  "tileMapNode",
+  "qiqiContainer",
+  "statTagPreb",
+  "startTag",
+  "_id",
+  "__eventTargets",
+  "isWin"
+ ],
+ "tiledMapLayers": [
+  "ground_b1",
+  "ground_grid",
+  "ground_1",
+  "flyer",
+  "spaceship",
+  "energy",
+  "dev"
+ ],
+ "mapSize": {
+  "width": 20,
+  "height": 20
+ },
+ "mapChildren": [
+  {
+   "d": 0,
+   "name": "TileMap",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "ground_b1",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "ground_grid",
+   "active": false,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "ground_1",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "flyer",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "spaceship",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "energy",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "dev",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "startTag",
+   "active": false,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "Tips_BG",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "label",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "FLYER",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "FLYER",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "FLYER",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "qiqiContainer",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "qiqi_RD",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "qiqi_RU",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 1,
+   "name": "progressBar",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 2,
+   "name": "bar",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 2,
+   "name": "leap_bar_icon",
+   "active": true,
+   "comps": [
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "FLYER",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "FLYER",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  },
+  {
+   "d": 0,
+   "name": "EnergyNode",
+   "active": true,
+   "comps": [
+    "CCClass",
+    "CCClass"
+   ]
+  }
+ ],
+ "highGroundNodes": []
+}

@@ -1,0 +1,94 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     rec.engine = engine;
++
++    const loadLevel = async () => {
++      await fetch(`${IDE}/_local/level?gameId=${GAME}&level=${lv}&userId=${userId}`);
++      await page.goto(`${IDE}/?highLevel=1&mode=${gi.gameMode}&game=${GAME}&channel=2026_global`, { waitUntil: "domcontentloaded" });
++      await waitForLevelRendered(page, 90000);
++      for (let i = 0; i < 160; i++) {
++        const busy = await page.evaluate(() => { try { return cc.loader.getPercent() < 1; } catch (e) { return false; } });
++        if (!busy) break;
++        await page.waitForTimeout(250);
++      }
++      await settle(page, await page.$("canvas"));
++    };
+@@
+-    // ---- negative controls ------------------------------------------------
+-    if (CONTROLS.has(lv)) {
+-      // The Dev itself is never touched: hiding the robot makes the game treat
+-      // the level as failed and delete it, which would invalidate the control.
+-      const controlCase = async (name) => {
+-        await page.evaluate((name) => {
+-          const m = window._map;
+-          const comp = (m._components || []).find((x) => x.tiledMap);
+-          if (name === "ships") {
+-            (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
+-          } else {
+-            if (comp.tileMapNode) comp.tileMapNode.active = false;
+-            (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
+-          }
+-        }, name);
+-        await page.waitForTimeout(320);
+-        const cVis = await canvas.screenshot();
+-        const gap = devBox.bbox ? supportGap(decodePng(cVis), C, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : null;
+-        await page.evaluate((name) => {
+-          const m = window._map;
+-          const comp = (m._components || []).find((x) => x.tiledMap);
+-          if (name === "ships") {
+-            (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); } })(m);
+-          } else {
+-            if (comp.tileMapNode) comp.tileMapNode.active = true;
+-            (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = true; walk(c); } })(m);
+-          }
+-        }, name);
+-        await page.waitForTimeout(200);
+-        return { name, gap, grew: gap !== null && rec.supportGap !== null ? gap > rec.supportGap + 10 : gap === null };
+-      };
+-      rec.controlShips = await controlCase("ships");
+-      rec.controlGround = await controlCase("ground");
+-    }
++    // ---- negative control -------------------------------------------------
++    // Hiding the Dev makes the game treat the level as failed and delete the
++    // robot, so the control runs on a freshly reloaded level where the Dev is
++    // never touched: the tile map and the spaceships are hidden instead, the
++    // Dev is left exactly where it is and has nothing under it any more.
++    if (CONTROLS.has(lv)) {
++      await loadLevel();
++      const c2 = await (await page.$("canvas"));
++      await page.evaluate(() => {
++        const m = window._map;
++        const comp = (m._components || []).find((x) => x.tiledMap);
++        if (comp && comp.tileMapNode) comp.tileMapNode.active = false;
++        (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("AirShip")) c.active = false; walk(c); } })(m);
++      });
++      await page.waitForTimeout(320);
++      const cVis = await c2.screenshot();
++      await page.evaluate(() => {
++        const m = window._map;
++        const comp = (m._components || []).find((x) => x.tiledMap);
++        if (comp) comp.node.active = false;
++      });
++      await page.waitForTimeout(240);
++      const cBg = decodePng(await c2.screenshot());
++      const cCtrl = decodePng(cVis);
++      const gap = devBox.bbox ? supportGap(cCtrl, cBg, devBox.bbox, devBox.bbox.y + devBox.bbox.h) : null;
++      // the control only counts if the Dev is still painted in it
++      let devPainted = false;
++      if (devBox.bbox) {
++        let hits = 0;
++        for (let y = devBox.bbox.y; y < devBox.bbox.y + devBox.bbox.h; y++)
++          for (let x = devBox.bbox.x; x < devBox.bbox.x + devBox.bbox.w; x++) {
++            const k = (y * cCtrl.width + x) * 4;
++            const d = Math.abs(cCtrl.data[k] - cBg.data[k]) + Math.abs(cCtrl.data[k + 1] - cBg.data[k + 1]) + Math.abs(cCtrl.data[k + 2] - cBg.data[k + 2]);
++            if (d > 24) hits++;
++          }
++        devPainted = hits > 50;
++      }
++      rec.control = { gap, devPainted, valid: devPainted, grew: gap === null || (rec.supportGap !== null && gap > rec.supportGap + 10) };
++    }
+@@
+-  const ctl = rec.controlShips ? ` ctlShips=${rec.controlShips.gap}${rec.controlShips.grew ? "+" : "!"} ctlGround=${rec.controlGround.gap}${rec.controlGround.grew ? "+" : "!"}` : "";
++  const ctl = rec.control ? ` ctl=${rec.control.gap}${rec.control.valid ? (rec.control.grew ? "+" : "!") : "?"}` : "";
+*** End Patch

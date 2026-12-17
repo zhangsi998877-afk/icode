@@ -1,0 +1,843 @@
+{
+ "generatedAt": "2026-10-17T16:09:16.582Z",
+ "source": "captured from https://service.icode.org.cn/event/getEvent?channel=learn_2026",
+ "events": {
+  "learn_2026": {
+   "areaId": 86,
+   "autoRegister": 0,
+   "bgImg": "10",
+   "channel": "learn_2026",
+   "endTime": "2026-09-30 23:00:00.0",
+   "eventCode": "261177",
+   "eventExplain": "欢迎参加2026 ICode赛事专属训练平台！",
+   "eventGames": [
+    {
+     "aliasName": "图形化小低组",
+     "eventId": 1177,
+     "gameId": 26117701,
+     "gameName": "ICode赛事专属训练平台（图形化小低组）",
+     "id": 4395,
+     "levelProgress": 0,
+     "maxGrade": 3,
+     "minGrade": 1,
+     "mode": 0
+    },
+    {
+     "aliasName": "图形化小高组",
+     "eventId": 1177,
+     "gameId": 26117702,
+     "gameName": "ICode赛事专属训练平台（图形化小高组）",
+     "id": 4396,
+     "levelProgress": 1,
+     "maxGrade": 6,
+     "minGrade": 4,
+     "mode": 0
+    },
+    {
+     "aliasName": "Python小高组",
+     "eventId": 1177,
+     "gameId": 26117711,
+     "gameName": "ICode赛事专属训练平台（Python小高组）",
+     "id": 4397,
+     "levelProgress": 1,
+     "maxGrade": 6,
+     "minGrade": 4,
+     "mode": 1
+    },
+    {
+     "aliasName": "Python中学组",
+     "eventId": 1177,
+     "gameId": 26117712,
+     "gameName": "ICode赛事专属训练平台（Python中学组）",
+     "id": 4398,
+     "levelProgress": 2,
+     "maxGrade": 12,
+     "minGrade": 7,
+     "mode": 1
+    },
+    {
+     "aliasName": "C++小学组",
+     "eventId": 1177,
+     "gameId": 26117721,
+     "gameName": "ICode赛事专属训练平台（C++小学组）",
+     "id": 4399,
+     "levelProgress": 1,
+     "maxGrade": 6,
+     "minGrade": 1,
+     "mode": 2
+    },
+    {
+     "aliasName": "C++中学组",
+     "eventId": 1177,
+     "gameId": 26117722,
+     "gameName": "ICode赛事专属训练平台（C++中学组）",
+     "id": 4400,
+     "levelProgress": 2,
+     "maxGrade": 12,
+     "minGrade": 7,
+     "mode": 2
+    }
+   ],
+   "eventTitle": "2026 ICode赛事专属训练平台",
+   "eventType": 3,
+   "i18nBtn": true,
+   "id": 1177,
+   "personalRankMaxPage": 0,
+   "registerCondition": "{\"图形化小低组\":26117701,\"图形化小高组\":26117702,\"Python小高组\":26117711,\"Python中学组\":26117712,\"C++小学组\":26117721\"C++中学组\":26117722}",
+   "registerOpen": false,
+   "schoolRankMaxPage": 0,
+   "signUpBtn": false,
+   "startBtn": true,
+   "startTime": "2026-02-27 08:00:00.0",
+   "status": 1,
+   "subTitle": "不止于练习，通关竞赛之路",
+   "supportOrganization": "[\n  \n  {\"技术支持\": [\"ICode中国区组委会\"]}\n]",
+   "testBtn": 0,
+   "toprightLinks": "[\n    {\"name\":\"学习平台\",\"link\":\"https://home.icode.org.cn/\"}\n]",
+   "url": "https://c.icode.org.cn/learn_2026",
+   "vip": false
+  }
+ },
+ "games": [
+  {
+   "gameId": 26117701,
+   "eventId": 1177,
+   "eventCode": "261177",
+   "gameName": "ICode赛事专属训练平台（图形化小低组）",
+   "aliasName": "图形化小低组",
+   "gameMode": 0,
+   "levelProgress": 0,
+   "minGrade": 1,
+   "maxGrade": 3,
+   "gameType": 1,
+   "startTimestamp": 1772150400,
+   "endTimestamp": 1790780400,
+   "gamePassword": "8888",
+   "rankOpen": false
+  },
+  {
+   "gameId": 26117702,
+   "eventId": 1177,
+   "eventCode": "261177",
+   "gameName": "ICode赛事专属训练平台（图形化小高组）",
+   "aliasName": "图形化小高组",
+   "gameMode": 0,
+   "levelProgress": 1,
+   "minGrade": 4,
+   "maxGrade": 6,
+   "gameType": 1,
+   "startTimestamp": 1772150400,
+   "endTimestamp": 1790780400,
+   "gamePassword": "8888",
+   "rankOpen": false
+  },
+  {
+   "gameId": 26117711,
+   "eventId": 1177,
+   "eventCode": "261177",
+   "gameName": "ICode赛事专属训练平台（Python小高组）",
+   "aliasName": "Python小高组",
+   "gameMode": 1,
+   "levelProgress": 1,
+   "minGrade": 4,
+   "maxGrade": 6,
+   "gameType": 1,
+   "startTimestamp": 1772150400,
+   "endTimestamp": 1790780400,
+   "gamePassword": "8888",
+   "rankOpen": false
+  },
+  {
+   "gameId": 26117712,
+   "eventId": 1177,
+   "eventCode": "261177",
+   "gameName": "ICode赛事专属训练平台（Python中学组）",
+   "aliasName": "Python中学组",
+   "gameMode": 1,
+   "levelProgress": 2,
+   "minGrade": 7,
+   "maxGrade": 12,
+   "gameType": 1,
+   "startTimestamp": 1772150400,
+   "endTimestamp": 1790780400,
+   "gamePassword": "8888",
+   "rankOpen": false
+  },
+  {
+   "gameId": 26117721,
+   "eventId": 1177,
+   "eventCode": "261177",
+   "gameName": "ICode赛事专属训练平台（C++小学组）",
+   "aliasName": "C++小学组",
+   "gameMode": 2,
+   "levelProgress": 1,
+   "minGrade": 1,
+   "maxGrade": 6,
+   "gameType": 1,
+   "startTimestamp": 1772150400,
+   "endTimestamp": 1790780400,
+   "gamePassword": "8888",
+   "rankOpen": false
+  },
+  {
+   "gameId": 26117722,
+   "eventId": 1177,
+   "eventCode": "261177",
+   "gameName": "ICode赛事专属训练平台（C++中学组）",
+   "aliasName": "C++中学组",
+   "gameMode": 2,
+   "levelProgress": 2,
+   "minGrade": 7,
+   "maxGrade": 12,
+   "gameType": 1,
+   "startTimestamp": 1772150400,
+   "endTimestamp": 1790780400,
+   "gamePassword": "8888",
+   "rankOpen": false
+  }
+ ],
+ "users": [
+  {
+   "userId": 10001,
+   "account": "student@local.test",
+   "email": "student@local.test",
+   "password": "123456",
+   "firstName": "本地学员",
+   "grade": 4,
+   "age": 10,
+   "schoolName": "ICode 本地练习学校",
+   "schoolCnName": "ICode 本地练习学校",
+   "areaId": 86,
+   "mobile": "13800000001",
+   "userArea": 1,
+   "orgId": 0
+  },
+  {
+   "userId": 10002,
+   "account": "teacher@local.test",
+   "email": "teacher@local.test",
+   "password": "123456",
+   "firstName": "本地教师",
+   "grade": 9,
+   "age": 15,
+   "schoolName": "ICode 本地练习学校",
+   "schoolCnName": "ICode 本地练习学校",
+   "areaId": 86,
+   "mobile": "13800000002",
+   "userArea": 1,
+   "orgId": 0
+  },
+  {
+   "userId": 9000003,
+   "account": "13800000003",
+   "email": "13800000003",
+   "password": "IcodeDemo2026",
+   "firstName": "测试学生",
+   "lastName": "",
+   "grade": 7,
+   "schoolName": "宜昌市猇亭区实验初级中学",
+   "schoolCnName": "宜昌市猇亭区实验初级中学",
+   "areaId": 86,
+   "mobile": "13800000003",
+   "userArea": 1,
+   "orgId": 0
+  }
+ ],
+ "eventUsers": [
+  {
+   "eventCode": "261177",
+   "userId": 10001,
+   "gameId": 26117701,
+   "competeType": 0,
+   "confirmed": 1,
+   "registeredAt": "2026-02-27 09:00:00.0"
+  },
+  {
+   "eventCode": "261177",
+   "userId": 10002,
+   "gameId": 26117702,
+   "competeType": 0,
+   "confirmed": 1,
+   "registeredAt": "2026-02-27 09:00:00.0"
+  },
+  {
+   "eventCode": "261177",
+   "userId": 9000003,
+   "gameId": 26117712,
+   "competeType": 0,
+   "confirmed": 1,
+   "registeredAt": "2026-03-01 09:00:00.0"
+  }
+ ],
+ "scores": [
+  {
+   "gameId": 26117701,
+   "userId": 10001,
+   "userName": "本地学员",
+   "schoolName": "ICode 本地练习学校",
+   "areaId": 86,
+   "score": 860,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 10002,
+   "userName": "本地教师",
+   "schoolName": "ICode 本地练习学校",
+   "areaId": 86,
+   "score": 730,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20000,
+   "userName": "赵小",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 1000,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20001,
+   "userName": "钱丽",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 993,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20002,
+   "userName": "孙小",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 986,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20003,
+   "userName": "李超",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 979,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20004,
+   "userName": "周小",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 972,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20005,
+   "userName": "吴欣",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 965,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20006,
+   "userName": "郑小",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 958,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20007,
+   "userName": "王明",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 951,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20008,
+   "userName": "冯小",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 944,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20009,
+   "userName": "陈芳",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 937,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20010,
+   "userName": "褚小",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 930,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20011,
+   "userName": "卫强",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 923,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20012,
+   "userName": "蒋小",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 916,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20013,
+   "userName": "沈燕",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 909,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20014,
+   "userName": "韩小",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 902,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20015,
+   "userName": "杨宇",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 895,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20016,
+   "userName": "朱小",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 888,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20017,
+   "userName": "秦敏",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 881,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20018,
+   "userName": "尤小",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 874,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20019,
+   "userName": "许杰",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 867,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20020,
+   "userName": "何小",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 860,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20021,
+   "userName": "吕红",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 853,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20022,
+   "userName": "施小",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 846,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20023,
+   "userName": "张涛",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 839,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20024,
+   "userName": "孔小",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 832,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20025,
+   "userName": "曹丽",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 825,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20026,
+   "userName": "严小",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 818,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20027,
+   "userName": "华超",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 811,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20028,
+   "userName": "金小",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 804,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20029,
+   "userName": "魏欣",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 797,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20030,
+   "userName": "陶小",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 790,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20031,
+   "userName": "姜明",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 783,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20032,
+   "userName": "赵小",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 776,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20033,
+   "userName": "钱芳",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 769,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20034,
+   "userName": "孙小",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 762,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20035,
+   "userName": "李强",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 755,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20036,
+   "userName": "周小",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 748,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20037,
+   "userName": "吴燕",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 741,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20038,
+   "userName": "郑小",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 734,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20039,
+   "userName": "王宇",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 727,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20040,
+   "userName": "冯小",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 720,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20041,
+   "userName": "陈敏",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 713,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20042,
+   "userName": "褚小",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 706,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20043,
+   "userName": "卫杰",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 699,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20044,
+   "userName": "蒋小",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 692,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20045,
+   "userName": "沈红",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 685,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20046,
+   "userName": "韩小",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 678,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20047,
+   "userName": "杨涛",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 671,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20048,
+   "userName": "朱小",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 664,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20049,
+   "userName": "秦丽",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 657,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20050,
+   "userName": "尤小",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 650,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20051,
+   "userName": "许超",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 643,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20052,
+   "userName": "何小",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 636,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20053,
+   "userName": "吕欣",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 629,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117701,
+   "userId": 20054,
+   "userName": "施小",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 622,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117702,
+   "userId": 20055,
+   "userName": "张明",
+   "schoolName": "第一实验小学",
+   "areaId": 86,
+   "score": 615,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117711,
+   "userId": 20056,
+   "userName": "孔小",
+   "schoolName": "育才中学",
+   "areaId": 87,
+   "score": 608,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 20057,
+   "userName": "曹芳",
+   "schoolName": "城北小学",
+   "areaId": 88,
+   "score": 601,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117721,
+   "userId": 20058,
+   "userName": "严小",
+   "schoolName": "外国语学校",
+   "areaId": 89,
+   "score": 594,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117722,
+   "userId": 20059,
+   "userName": "华强",
+   "schoolName": "第三中学",
+   "areaId": 90,
+   "score": 587,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  },
+  {
+   "gameId": 26117712,
+   "userId": 9000003,
+   "userName": "测试学生",
+   "schoolName": "宜昌市猇亭区实验初级中学",
+   "areaId": 86,
+   "score": 182,
+   "updatedAt": "2026-09-01 10:00:00.0"
+  }
+ ],
+ "sessions": {},
+ "verifyCodes": {}
+}

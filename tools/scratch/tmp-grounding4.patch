@@ -1,0 +1,10 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+-    const engine = await page.evaluate((GROUND_LAYERS) => {
++    const engine = await page.evaluate((GROUND) => {
++      const GROUND_LAYERS = new Set(GROUND);
+@@
+-    }, [...GROUND_LAYERS]);
++    }, [...GROUND_LAYERS]);
+*** End Patch

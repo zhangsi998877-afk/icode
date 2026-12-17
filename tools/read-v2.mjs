@@ -1,0 +1,15 @@
+import { readFileSync, writeFileSync } from "node:fs";
+const j = JSON.parse(readFileSync("./evidence/22-local-ui-login-v2.json", "utf8"));
+const nr = j.normalized_result;
+const last = nr.steps.at(-1);
+console.log("final url:", last.after_url && last.after_url.url);
+const art = last.artifacts || {};
+if (art.screenshot) writeFileSync("./evidence/22-local-shot.png", Buffer.from(art.screenshot.value.data_base64, "base64"));
+if (art.accessibility) writeFileSync("./evidence/22-local-a11y.txt", art.accessibility.value.text);
+console.log("=== a11y ===");
+console.log((art.accessibility && art.accessibility.value.text || "").slice(0, 1200));
+const reqs = (nr.events.items || []).filter(x => x.kind === "request");
+const ext = reqs.filter(x => !String(x.url.url).includes("127.0.0.1:8080"));
+console.log("=== external requests ===", ext.length ? ext.map(x => x.url.url).join(", ") : "(none)");
+console.log("=== xhr ===");
+for (const e of reqs.filter(x => x.resource_type === "xhr")) console.log("  ", String(e.url.url).replace("http://127.0.0.1:8080", ""));

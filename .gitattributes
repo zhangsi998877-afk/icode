@@ -1,0 +1,9 @@
+# Windows batch files MUST be stored and checked out with CRLF.
+# cmd.exe mis-parses an LF-only batch file: it reads the whole file as one
+# command line, so every Chinese echo line turns into "not recognized as an
+# internal or external command" and the script silently does the wrong thing.
+# Pinning the eol here also means `git archive` (how the release zip is built)
+# always produces working .cmd files, no matter how core.autocrlf is set on
+# the machine that builds or clones it.
+*.cmd text eol=crlf
+*.bat text eol=crlf

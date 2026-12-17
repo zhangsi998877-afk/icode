@@ -1,0 +1,786 @@
+{
+ "missing": [
+  {
+   "path": "map/mapAtlas.plist",
+   "tok": "a4nvYiyL5GI4yEIxIsHtk7",
+   "type": 7,
+   "uuid": "a49ef622-c8be-4623-8c84-23122c1ed93b"
+  },
+  {
+   "path": "ui/barAtlas.plist",
+   "tok": "10RYiYflVNSre5B0c8Zks2",
+   "type": 7,
+   "uuid": "10458898-7e55-4d4a-b7b9-07473c664b36"
+  },
+  {
+   "path": "ui/uiAtlas.plist",
+   "tok": "3aYBkt+OVIRofeYST3NOct",
+   "type": 7,
+   "uuid": "3a60192d-f8e5-4846-87de-6124f734e72d"
+  },
+  {
+   "path": "ui/icons/uiIconsAtlas.plist",
+   "tok": "76cFD9N5xIFbIY+bNCue2n",
+   "type": 7,
+   "uuid": "767050fd-379c-4815-b218-f9b342b9eda7"
+  },
+  {
+   "path": "ui/btn/btnAtlas.plist",
+   "tok": "9ewhpccAVOM7vxnGAZ+K3N",
+   "type": 7,
+   "uuid": "9ec21a5c-7005-4e33-bbf1-9c6019f8adcd"
+  },
+  {
+   "path": "sp/hero_rd/skeleton.json",
+   "tok": "e1UJBd26dEcalNdkDC1dVa",
+   "type": 9,
+   "uuid": "e150905d-dba7-4471-a94d-7640c2d5d55a"
+  },
+  {
+   "path": "sp/hero_ru/skeleton.json",
+   "tok": "e5Lo00SKBBV7BbnnhWfdQh",
+   "type": 9,
+   "uuid": "e52e8d34-48a0-4157-b05b-9e78567dd421"
+  },
+  {
+   "path": "bg/bg_13.jpg",
+   "tok": "1dKyXGAIRKg6gt35zC/TQN",
+   "type": 2,
+   "uuid": "1d2b25c6-0084-4a83-a82d-df9cc2fd340d"
+  },
+  {
+   "path": "bg/bg_02.jpg",
+   "tok": "1eXx5TNRxDdIKbmdHx7dBl",
+   "type": 2,
+   "uuid": "1e5f1e53-351c-4374-829b-99d1f1edd065"
+  },
+  {
+   "path": "bg/bg_06.jpg",
+   "tok": "2d8iGMW01GeZ8BQUumDnXa",
+   "type": 2,
+   "uuid": "2df2218c-5b4d-4679-9f01-414ba60e75da"
+  },
+  {
+   "path": "bg/bg_10.jpg",
+   "tok": "34yg1mEulKzYQX7KYKojte",
+   "type": 2,
+   "uuid": "34ca0d66-12e9-4acd-8417-eca60aa23b5e"
+  },
+  {
+   "path": "bg/mgtv_1.jpg",
+   "tok": "42G8BG1O5K0Z2W2/3wYb7A",
+   "type": 2,
+   "uuid": "421bc046-d4ee-4ad1-9d96-dbfdf061bec0"
+  },
+  {
+   "path": "bg/bg_01.jpg",
+   "tok": "49Rnmr7opFGLTtojeZ1Xwv",
+   "type": 2,
+   "uuid": "494679ab-ee8a-4518-b4ed-a23799d57c2f"
+  },
+  {
+   "path": "bg/bg_12.jpg",
+   "tok": "4e4OXLrHNIlqXuh8rQiD2w",
+   "type": 2,
+   "uuid": "4ee0e5cb-ac73-4896-a5ee-87cad0883db0"
+  },
+  {
+   "path": "bg/bg_09.jpg",
+   "tok": "67Qdhq+TdM1rZGx+UFJRSz",
+   "type": 2,
+   "uuid": "6741d86a-f937-4cd6-b646-c7e5052514b3"
+  },
+  {
+   "path": "bg/bg_05.jpg",
+   "tok": "9dC6fZp9VLn5O9p/5FpaU/",
+   "type": 2,
+   "uuid": "9d0ba7d9-a7d5-4b9f-93bd-a7fe45a5a53f"
+  },
+  {
+   "path": "bg/bg_07.jpg",
+   "tok": "a9L9YcGBtLWJHUPqANuqh1",
+   "type": 2,
+   "uuid": "a92fd61c-181b-4b58-91d4-3ea00dbaa875"
+  },
+  {
+   "path": "bg/bg_04.jpg",
+   "tok": "aeulx088FIdJ1gy00NH8vi",
+   "type": 2,
+   "uuid": "aeba5c74-f3c1-4874-9d60-cb4d0d1fcbe2"
+  },
+  {
+   "path": "bg/bg_08.jpg",
+   "tok": "b7V8BQnsxIYqJUb+vpzZ3q",
+   "type": 2,
+   "uuid": "b757c050-9ecc-4862-a254-6febe9cd9dea"
+  },
+  {
+   "path": "bg/bg_2026.jpg",
+   "tok": "bb9uoFb2hGjJKpB1Z/hwQ0",
+   "type": 2,
+   "uuid": "bbf6ea05-6f68-468c-92a9-07567f870434"
+  },
+  {
+   "path": "bg/bg_03.jpg",
+   "tok": "c45jds+/hG86lwfb79cbuc",
+   "type": 2,
+   "uuid": "c4e6376c-fbf8-46f3-a970-7dbefd71bb9c"
+  },
+  {
+   "path": "bg/bg_11.jpg",
+   "tok": "feUGU/bk5Cl4NCjDi9bntP",
+   "type": 2,
+   "uuid": "fe50653f-6e4e-4297-8342-8c38bd6e7b4f"
+  },
+  {
+   "path": "DATAVO10010001.json",
+   "tok": "8fbfe3pjBME7sqwX6vvxDb",
+   "type": 0,
+   "uuid": "8f6df7b7-a630-4c13-bb2a-c17eafbf10db"
+  },
+  {
+   "path": "DATAVO10010101.json",
+   "tok": "c8WpAiOj1DcZ6Dt22GCUIL",
+   "type": 0,
+   "uuid": "c85a9022-3a3d-4371-9e83-b76d8609420b"
+  },
+  {
+   "path": "map/Parse.py",
+   "tok": "05BKiC7hRNILJcIauTmdPy",
+   "type": 5,
+   "uuid": "0504a882-ee14-4d20-b25c-21ab9399d3f2"
+  },
+  {
+   "path": "map/airship2.rar",
+   "tok": "71mdSyAGpKAqz3iX79wjy+",
+   "type": 5,
+   "uuid": "7199d4b2-006a-4a02-acf7-897efdc23cbe"
+  },
+  {
+   "path": "map/mars_map.tps",
+   "tok": "44T/SpzdBBtY8t6WpcsSOE",
+   "type": 5,
+   "uuid": "444ff4a9-cdd0-41b5-8f2d-e96a5cb12384"
+  },
+  {
+   "path": "particles/snow.plist",
+   "tok": "38+5shJUZHy5za8Cc1sSzi",
+   "type": 8,
+   "uuid": "38fb9b21-2546-47cb-9cda-f02735b12ce2"
+  },
+  {
+   "path": "particles/snow1.plist",
+   "tok": "e0ZZae0NxPr7P6huY+qUJY",
+   "type": 8,
+   "uuid": "e065969e-d0dc-4faf-b3fa-86e63ea94258"
+  },
+  {
+   "path": "particles/snow2.plist",
+   "tok": "fa3Sq7+5hEHK7zE8BETuW3",
+   "type": 8,
+   "uuid": "fadd2abb-fb98-441c-aef3-13c0444ee5b7"
+  },
+  {
+   "path": "particles/snow3.plist",
+   "tok": "9b+0uyxcNGpLgBJD6cLGQB",
+   "type": 8,
+   "uuid": "9bfb4bb2-c5c3-46a4-b801-243e9c2c6401"
+  },
+  {
+   "path": "particles/snow5.plist",
+   "tok": "60q2MPFrtDzonnq/OJGlow",
+   "type": 8,
+   "uuid": "60ab630f-16bb-43ce-89e7-abf3891a5a30"
+  },
+  {
+   "path": "sp/airship_lu/skeleton.atlas",
+   "tok": "c8Wv8BkXhBUbOVUeV15L6D",
+   "type": 5,
+   "uuid": "c85aff01-9178-4151-b395-51e575e4be83"
+  },
+  {
+   "path": "sp/airship_rd/skeleton.atlas",
+   "tok": "d8VCrS5kxOyIhOnMim3bbx",
+   "type": 5,
+   "uuid": "d8542ad2-e64c-4ec8-884e-9cc8a6ddb6f1"
+  },
+  {
+   "path": "sp/brokenpower/skeleton.atlas",
+   "tok": "d9wuw3lmpOeIgLaXASptuf",
+   "type": 5,
+   "uuid": "d9c2ec37-966a-4e78-880b-697012a6db9f"
+  },
+  {
+   "path": "sp/freeairship_lu/skeleton.atlas",
+   "tok": "04AHibO4FKSIq2H8xkTwHO",
+   "type": 5,
+   "uuid": "0400789b-3b81-4a48-8ab6-1fcc644f01ce"
+  },
+  {
+   "path": "sp/freeairship_rd/skeleton.atlas",
+   "tok": "47ITiJ9uxKoa8Kk40NnVvz",
+   "type": 5,
+   "uuid": "47213889-f6ec-4aa1-af0a-938d0d9d5bf3"
+  },
+  {
+   "path": "sp/freepower/skeleton.atlas",
+   "tok": "efmKa3trlAAph2HFfovGUZ",
+   "type": 5,
+   "uuid": "ef98a6b7-b6b9-4002-9876-1c57e8bc6519"
+  },
+  {
+   "path": "sp/freepower161/power61.spine",
+   "tok": "6f0h2Jl6NGGaDL1llckmS8",
+   "type": 5,
+   "uuid": "6fd21d89-97a3-4619-a0cb-d6595c9264bc"
+  },
+  {
+   "path": "sp/freepower161/skeleton.atlas",
+   "tok": "a9Lf8hxKhGrqq8Io6f+HxO",
+   "type": 5,
+   "uuid": "a92dff21-c4a8-46ae-aabc-228e9ff87c4e"
+  },
+  {
+   "path": "sp/freepower2/skeleton.atlas",
+   "tok": "c3S3hT9S9MKZqfL3p2g4z9",
+   "type": 5,
+   "uuid": "c34b7853-f52f-4c29-9a9f-2f7a76838cfd"
+  },
+  {
+   "path": "sp/freepower81/skeleton.atlas",
+   "tok": "8efp2RqRFOVbLbzwYcvFF6",
+   "type": 5,
+   "uuid": "8e7e9d91-a911-4e55-b2db-cf061cbc517a"
+  },
+  {
+   "path": "sp/hero_2_rd/3.8to3.5.py",
+   "tok": "06keGR0Z5J75Px8rl4WZoX",
+   "type": 5,
+   "uuid": "0691e191-d19e-49ef-93f1-f2b978599a17"
+  },
+  {
+   "path": "sp/hero_2_rd/hero_2.spine",
+   "tok": "e5bzKnhUdLOYyGR+TnGJ5Q",
+   "type": 5,
+   "uuid": "e56f32a7-8547-4b39-8c86-47e4e7189e50"
+  },
+  {
+   "path": "sp/hero_2_rd/skeleton.atlas",
+   "tok": "344iLKeNZMr6xx9ijI7KIG",
+   "type": 5,
+   "uuid": "34e222ca-78d6-4caf-ac71-f628c8eca206"
+  },
+  {
+   "path": "sp/hero_2_ru/3.8to3.5.py",
+   "tok": "92Kfc5LRFCB41rIB2jtDNd",
+   "type": 5,
+   "uuid": "9229f739-2d11-4207-8d6b-201da3b4335d"
+  },
+  {
+   "path": "sp/hero_2_ru/hero_2.spine",
+   "tok": "15hBNrwSBK2punL/HCOpa5",
+   "type": 5,
+   "uuid": "1584136b-c120-4ada-9ba7-2ff1c23a96b9"
+  },
+  {
+   "path": "sp/hero_2_ru/image/skeleton.atlas",
+   "tok": "bdJfOqIyRJvobcV9940V4w",
+   "type": 5,
+   "uuid": "bd25f3aa-2324-49be-86dc-57df78d15e30"
+  },
+  {
+   "path": "sp/hero_2_ru/skeleton.atlas",
+   "tok": "b87wOptfBHYoLj57WsAJla",
+   "type": 5,
+   "uuid": "b8ef03a9-b5f0-4762-82e3-e7b5ac00995a"
+  },
+  {
+   "path": "sp/hero_rd/skeleton.atlas",
+   "tok": "a649xlPwFMj4yqOwKgbQaM",
+   "type": 5,
+   "uuid": "a6e3dc65-3f01-4c8f-8caa-3b02a06d068c"
+  },
+  {
+   "path": "sp/hero_ru/skeleton.atlas",
+   "tok": "41eR4kjBlN1Y5gqR3j2r22",
+   "type": 5,
+   "uuid": "41791e24-8c19-4dd5-8e60-a91de3dabdb6"
+  },
+  {
+   "path": "sp/path/skeleton.atlas",
+   "tok": "195f4Ka1pPfp8g+3Ij0UJA",
+   "type": 5,
+   "uuid": "19e5fe0a-6b5a-4f7e-9f20-fb7223d14240"
+  },
+  {
+   "path": "sp/power/skeleton.atlas",
+   "tok": "d7JPrhRYhN/qzk34W6oo8o",
+   "type": 5,
+   "uuid": "d724fae1-4588-4dfe-ace4-df85baa28f28"
+  },
+  {
+   "path": "sp/power1200/3.8to3.5.py",
+   "tok": "1eg9MYU9pBqqehfz6up4e1",
+   "type": 5,
+   "uuid": "1e83d318-53da-41aa-a7a1-7f3eaea787b5"
+  },
+  {
+   "path": "sp/power1200/power59.spine",
+   "tok": "91MEKeSr9DeYKN0Xpwape+",
+   "type": 5,
+   "uuid": "9130429e-4abf-4379-828d-d17a706a97be"
+  },
+  {
+   "path": "sp/power1200/skeleton.atlas",
+   "tok": "fbCoxezLhE7IrW4eOyb6xi",
+   "type": 5,
+   "uuid": "fb0a8c5e-ccb8-44ec-8ad6-e1e3b26fac62"
+  },
+  {
+   "path": "sp/power2/skeleton.atlas",
+   "tok": "abgziw8ShJTYd1MbN+h1N7",
+   "type": 5,
+   "uuid": "ab8338b0-f128-494d-8775-31b37e87537b"
+  },
+  {
+   "path": "sp/power51/power51.spine",
+   "tok": "ebM+hDNsdK0I9OprWYu5P6",
+   "type": 5,
+   "uuid": "eb33e843-36c7-4ad0-8f4e-a6b598bb93fa"
+  },
+  {
+   "path": "sp/power51/power52.spine",
+   "tok": "a7Tb/g7OROdaK8blgUunjD",
+   "type": 5,
+   "uuid": "a74dbfe0-ece4-4e75-a2bc-6e5814ba78c3"
+  },
+  {
+   "path": "sp/power51/skeleton.atlas",
+   "tok": "0069w26uVEbJgRIosPDyLC",
+   "type": 5,
+   "uuid": "00ebdc36-eae5-446c-9811-228b0f0f22c2"
+  },
+  {
+   "path": "sp/power52/bk/power52.spine",
+   "tok": "c4POhHN/JOrIC3yvh9OML5",
+   "type": 5,
+   "uuid": "c43ce847-37f2-4eac-80b7-caf87d38c2f9"
+  },
+  {
+   "path": "sp/power52/bk/skeleton.atlas",
+   "tok": "c7jSK/p01LvKDO4DU4KZxR",
+   "type": 5,
+   "uuid": "c78d22bf-a74d-4bbc-a0ce-e03538299c51"
+  },
+  {
+   "path": "sp/power52/skeleton.atlas",
+   "tok": "6dL+TstApNyJwB1Ne3CLIu",
+   "type": 5,
+   "uuid": "6d2fe4ec-b40a-4dc8-9c01-d4d7b708b22e"
+  },
+  {
+   "path": "sp/power53/skeleton.atlas",
+   "tok": "e1dm9TvVBBcImgZ4+oxOuU",
+   "type": 5,
+   "uuid": "e1766f53-bd50-4170-89a0-678fa8c4eb94"
+  },
+  {
+   "path": "sp/power54/bk/power54.spine",
+   "tok": "adpvVrojBAnJEXL9asaclK",
+   "type": 5,
+   "uuid": "ada6f56b-a230-409c-9117-2fd6ac69c94a"
+  },
+  {
+   "path": "sp/power54/bk/skeleton.atlas",
+   "tok": "abO+Dx+XlIS4B3E4D3fF59",
+   "type": 5,
+   "uuid": "ab3be0f1-f979-484b-8077-1380f77c5e7d"
+  },
+  {
+   "path": "sp/power54/skeleton.atlas",
+   "tok": "ebs4jqEJ5PJaDHKyCY1Zh3",
+   "type": 5,
+   "uuid": "ebb388ea-109e-4f25-a0c7-2b2098d59877"
+  },
+  {
+   "path": "sp/power55/power55.spine",
+   "tok": "a5q9FBNyVJiYxLppTaTNji",
+   "type": 5,
+   "uuid": "a5abd141-3725-4989-8c4b-a694da4cd8e2"
+  },
+  {
+   "path": "sp/power55/skeleton.atlas",
+   "tok": "c22EoRBB5JVJgrOQPf6AnP",
+   "type": 5,
+   "uuid": "c2d84a11-041e-4954-982b-3903dfe809cf"
+  },
+  {
+   "path": "sp/power56/power56.spine",
+   "tok": "7bHvse+TJKta9uKaC0gmE9",
+   "type": 5,
+   "uuid": "7b1efb1e-f932-4ab5-af6e-29a0b482613d"
+  },
+  {
+   "path": "sp/power56/skeleton.atlas",
+   "tok": "b1ra42WtNEwa0t+FtMzy0S",
+   "type": 5,
+   "uuid": "b1adae36-5ad3-44c1-ad2d-f85b4ccf2d12"
+  },
+  {
+   "path": "sp/power57/skeleton.atlas",
+   "tok": "2fxkzwr+9GPIbW75cAriCB",
+   "type": 5,
+   "uuid": "2fc64cf0-afef-463c-86d6-ef9700ae2081"
+  },
+  {
+   "path": "sp/power58/skeleton.atlas",
+   "tok": "34yTP2v1pCVZpabaAfl1I2",
+   "type": 5,
+   "uuid": "34c933f6-bf5a-4255-9a5a-6da01f975236"
+  },
+  {
+   "path": "sp/power59.rar",
+   "tok": "385k2a3kpOCZk+GqQi2Twx",
+   "type": 5,
+   "uuid": "38e64d9a-de4a-4e09-993e-1aa422d93c31"
+  },
+  {
+   "path": "sp/power59/3.8to3.5.py",
+   "tok": "ceC9kGJe9ILIYlVdRj3tbG",
+   "type": 5,
+   "uuid": "ce0bd906-25ef-482c-8625-55d463ded6c6"
+  },
+  {
+   "path": "sp/power59/power59.spine",
+   "tok": "36wlcW8HBH86CsCp9hTfAo",
+   "type": 5,
+   "uuid": "36c25716-f070-47f3-a0ac-0a9f614df028"
+  },
+  {
+   "path": "sp/power59/skeleton.atlas",
+   "tok": "87Y2yDJkRAobUm0yE6N3SZ",
+   "type": 5,
+   "uuid": "87636c83-2644-40a1-b526-d3213a377499"
+  },
+  {
+   "path": "sp/power591/power59.spine",
+   "tok": "1d+UXIrW9N5J7gH0+Gr4OU",
+   "type": 5,
+   "uuid": "1df945c8-ad6f-4de4-9ee0-1f4f86af8394"
+  },
+  {
+   "path": "sp/power591/skeleton.atlas",
+   "tok": "3e7C9QF/RPEZbe5ZRgqTYG",
+   "type": 5,
+   "uuid": "3eec2f50-17f4-4f11-96de-e59460a93606"
+  },
+  {
+   "path": "sp/power59_bk/power59.spine",
+   "tok": "40nhEGkJdJ46zXBPQ5T/OT",
+   "type": 5,
+   "uuid": "409e1106-9097-49e3-acd7-04f4394ff393"
+  },
+  {
+   "path": "sp/power59_bk/skeleton.atlas",
+   "tok": "f836yNnDJJr7xYPufWzvvC",
+   "type": 5,
+   "uuid": "f8dfac8d-9c32-49af-bc58-3ee7d6cefbc2"
+  },
+  {
+   "path": "sp/power60/power60.spine",
+   "tok": "d6BowXwWFFu4v0vnwqjty5",
+   "type": 5,
+   "uuid": "d6068c17-c161-45bb-8bf4-be7c2a8edcb9"
+  },
+  {
+   "path": "sp/power60/skeleton.atlas",
+   "tok": "54OjGUn7FOXJ30ZEAM43Wg",
+   "type": 5,
+   "uuid": "543a3194-9fb1-4e5c-9df4-64400ce375a0"
+  },
+  {
+   "path": "sp/power61/power61.spine",
+   "tok": "3fCrybPm5GKJbgZJ9GegT2",
+   "type": 5,
+   "uuid": "3f0abc9b-3e6e-4628-96e0-649f467a04f6"
+  },
+  {
+   "path": "sp/power61/skeleton.atlas",
+   "tok": "69s1Gz/6dNsZ17jOAqexK0",
+   "type": 5,
+   "uuid": "69b351b3-ffa7-4db1-9d7b-8ce02a7b12b4"
+  },
+  {
+   "path": "sp/santa001/3.8to3.5.py",
+   "tok": "64npBzS19AzaqnyadDSo0L",
+   "type": 5,
+   "uuid": "649e9073-4b5f-40cd-aaa7-c9a7434a8d0b"
+  },
+  {
+   "path": "sp/santa001/santa001.spine",
+   "tok": "26FG2WgTtL4bl1WRsWxV6L",
+   "type": 5,
+   "uuid": "26146d96-813b-4be1-b975-591b16c55e8b"
+  },
+  {
+   "path": "sp/santa001/santa002.spine",
+   "tok": "8699tmuCJBBZJWmEXjTtyB",
+   "type": 5,
+   "uuid": "86f7db66-b822-4105-9256-9845e34edc81"
+  },
+  {
+   "path": "sp/santa001/santa003.spine",
+   "tok": "3ay/n9iQBPuZIT+QXH++xY",
+   "type": 5,
+   "uuid": "3acbf9fd-8900-4fb9-9213-f905c7fbec58"
+  },
+  {
+   "path": "sp/santa001/skeleton.atlas",
+   "tok": "fbvQYOy5FOKZ8a5MJN8bEu",
+   "type": 5,
+   "uuid": "fbbd060e-cb91-4e29-9f1a-e4c24df1b12e"
+  },
+  {
+   "path": "sp/skeleton.atlas",
+   "tok": "04grxowJpGsZ8c1VmVUEQ1",
+   "type": 5,
+   "uuid": "0482bc68-c09a-46b1-9f1c-d55995504435"
+  }
+ ],
+ "fabricated": [
+  {
+   "path": "sp/airship_lu/skeleton.json",
+   "tok": "fe9Cq0RVtGYp9Fj7aekNbN",
+   "uuid": "fef42ab4-455b-4662-9f45-8fb69e90d6cd",
+   "imp": "ide-live/mirror/ide/static/game/res/import/fe/fef42ab4-455b-4662-9f45-8fb69e90d6cd.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/airship_rd/skeleton.json",
+   "tok": "4ax/K18vhP7q1i0hEq1PfU",
+   "uuid": "4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4",
+   "imp": "ide-live/mirror/ide/static/game/res/import/4a/4ac7f2b5-f2f8-4fee-ad62-d2112ad4f7d4.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/freeairship_lu/skeleton.json",
+   "tok": "c4/jVk6CRC8ZdYgwt3WEV9",
+   "uuid": "c4fe3564-e824-42f1-9758-830b7758457d",
+   "imp": "ide-live/mirror/ide/static/game/res/import/c4/c4fe3564-e824-42f1-9758-830b7758457d.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/freeairship_rd/skeleton.json",
+   "tok": "aco4RtzvZKDJn9eN90nJKv",
+   "uuid": "aca3846d-cef6-4a0c-99fd-78df749c92af",
+   "imp": "ide-live/mirror/ide/static/game/res/import/ac/aca3846d-cef6-4a0c-99fd-78df749c92af.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/freepower161/skeleton.json",
+   "tok": "86aBWPmhtAQZ2RVhUpdFh+",
+   "uuid": "8668158f-9a1b-4041-9d91-56152974587e",
+   "imp": "ide-live/mirror/ide/static/game/res/import/86/8668158f-9a1b-4041-9d91-56152974587e.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/freepower2/skeleton.json",
+   "tok": "fcE+zNKDdFiKkryjfT8mMm",
+   "uuid": "fc13eccd-2837-4588-a92b-ca37d3f26326",
+   "imp": "ide-live/mirror/ide/static/game/res/import/fc/fc13eccd-2837-4588-a92b-ca37d3f26326.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/freepower81/skeleton.json",
+   "tok": "9abtlaeKBLmLoqZM7mQI1o",
+   "uuid": "9a6ed95a-78a0-4b98-ba2a-64cee6408d68",
+   "imp": "ide-live/mirror/ide/static/game/res/import/9a/9a6ed95a-78a0-4b98-ba2a-64cee6408d68.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/hero_2_rd/skeleton.json",
+   "tok": "82Y6A3aHRJTL2BnJccHfBp",
+   "uuid": "8263a037-6874-494c-bd81-9c971c1df069",
+   "imp": "ide-live/mirror/ide/static/game/res/import/82/8263a037-6874-494c-bd81-9c971c1df069.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/hero_2_ru/image/skeleton.json",
+   "tok": "eblnA92JdLQ7YQ/6PMs/R2",
+   "uuid": "eb96703d-d897-4b43-b610-ffa3ccb3f476",
+   "imp": "ide-live/mirror/ide/static/game/res/import/eb/eb96703d-d897-4b43-b610-ffa3ccb3f476.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/hero_2_ru/skeleton.json",
+   "tok": "52l8SI2KxOGY8kXD04sGLX",
+   "uuid": "5297c488-d8ac-4e19-8f24-5c3d38b062d7",
+   "imp": "ide-live/mirror/ide/static/game/res/import/52/5297c488-d8ac-4e19-8f24-5c3d38b062d7.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/path/skeleton.json",
+   "tok": "d0nXcE1o1P9bDd8jE0+tTA",
+   "uuid": "d09d7704-d68d-4ff5-b0dd-f23134fad4c0",
+   "imp": "ide-live/mirror/ide/static/game/res/import/d0/d09d7704-d68d-4ff5-b0dd-f23134fad4c0.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power1200/skeleton.json",
+   "tok": "2bdfZ18wNAPbMtfAv6zE8x",
+   "uuid": "2b75f675-f303-403d-b32d-7c0bfacc4f31",
+   "imp": "ide-live/mirror/ide/static/game/res/import/2b/2b75f675-f303-403d-b32d-7c0bfacc4f31.json",
+   "bones": 8,
+   "slots": 7,
+   "anims": 9
+  },
+  {
+   "path": "sp/power2/skeleton.json",
+   "tok": "06/2KKoIlL2aug6Skhp6f2",
+   "uuid": "06ff628a-a089-4bd9-aba0-e92921a7a7f6",
+   "imp": "ide-live/mirror/ide/static/game/res/import/06/06ff628a-a089-4bd9-aba0-e92921a7a7f6.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power51/skeleton.json",
+   "tok": "71AMxpY51JA4Q5/cBEAN4e",
+   "uuid": "7100cc69-639d-4903-8439-fdc04400de1e",
+   "imp": "ide-live/mirror/ide/static/game/res/import/71/7100cc69-639d-4903-8439-fdc04400de1e.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/power52/bk/skeleton.json",
+   "tok": "74X4HXPWhPqqZ4VFxgWhal",
+   "uuid": "745f81d7-3d68-4faa-a678-545c605a16a5",
+   "imp": "ide-live/mirror/ide/static/game/res/import/74/745f81d7-3d68-4faa-a678-545c605a16a5.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/power54/bk/skeleton.json",
+   "tok": "77joULiQRGgpRoF7AfJ+v9",
+   "uuid": "778e850b-8904-4682-9468-17b01f27ebfd",
+   "imp": "ide-live/mirror/ide/static/game/res/import/77/778e850b-8904-4682-9468-17b01f27ebfd.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power55/skeleton.json",
+   "tok": "9dOuCQIgJBm4B7aTcNvGbW",
+   "uuid": "9d3ae090-2202-419b-807b-69370dbc66d6",
+   "imp": "ide-live/mirror/ide/static/game/res/import/9d/9d3ae090-2202-419b-807b-69370dbc66d6.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power56/skeleton.json",
+   "tok": "a0IvGQxRJHAr58VJt9XOhh",
+   "uuid": "a022f190-c512-4702-be7c-549b7d5ce861",
+   "imp": "ide-live/mirror/ide/static/game/res/import/a0/a022f190-c512-4702-be7c-549b7d5ce861.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power57/skeleton.json",
+   "tok": "04E1rU3iROkqTBVpl9P+pu",
+   "uuid": "04135ad4-de24-4e92-a4c1-56997d3fea6e",
+   "imp": "ide-live/mirror/ide/static/game/res/import/04/04135ad4-de24-4e92-a4c1-56997d3fea6e.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/power59/skeleton.json",
+   "tok": "04d3v3qUxERoynYLdIX82P",
+   "uuid": "04777bf7-a94c-4446-8ca7-60b7485fcd8f",
+   "imp": "ide-live/mirror/ide/static/game/res/import/04/04777bf7-a94c-4446-8ca7-60b7485fcd8f.json",
+   "bones": 8,
+   "slots": 7,
+   "anims": 9
+  },
+  {
+   "path": "sp/power591/skeleton.json",
+   "tok": "d1311rDCBHWb6ZuWn0JFA1",
+   "uuid": "d1df5d6b-0c20-4759-be99-b969f4245035",
+   "imp": "ide-live/mirror/ide/static/game/res/import/d1/d1df5d6b-0c20-4759-be99-b969f4245035.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power59_bk/skeleton.json",
+   "tok": "f3HkPlXZROLoLJa5tgJHc9",
+   "uuid": "f31e43e5-5d94-4e2e-82c9-6b9b6024773d",
+   "imp": "ide-live/mirror/ide/static/game/res/import/f3/f31e43e5-5d94-4e2e-82c9-6b9b6024773d.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  },
+  {
+   "path": "sp/power60/skeleton.json",
+   "tok": "9fFRctHCFEcow6DThdBTDo",
+   "uuid": "9f15172d-1c21-4472-8c3a-0d385d0530e8",
+   "imp": "ide-live/mirror/ide/static/game/res/import/9f/9f15172d-1c21-4472-8c3a-0d385d0530e8.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/power61/skeleton.json",
+   "tok": "09M5lh0PhN1bcIMyysure9",
+   "uuid": "09339961-d0f8-4dd5-b708-332cacbab7bd",
+   "imp": "ide-live/mirror/ide/static/game/res/import/09/09339961-d0f8-4dd5-b708-332cacbab7bd.json",
+   "bones": 2,
+   "slots": 1,
+   "anims": 9
+  },
+  {
+   "path": "sp/santa001/skeleton.json",
+   "tok": "34fjKl/aVCRIXRsRLGLtPG",
+   "uuid": "347e32a5-fda5-4244-85d1-b112c62ed3c6",
+   "imp": "ide-live/mirror/ide/static/game/res/import/34/347e32a5-fda5-4244-85d1-b112c62ed3c6.json",
+   "bones": 7,
+   "slots": 6,
+   "anims": 9
+  },
+  {
+   "path": "sp/skeleton.json",
+   "tok": "8eHv4p+A9IELxbmPWqZxQP",
+   "uuid": "8e1efe29-f80f-4810-bc5b-98f5aa67140f",
+   "imp": "ide-live/mirror/ide/static/game/res/import/8e/8e1efe29-f80f-4810-bc5b-98f5aa67140f.json",
+   "bones": 3,
+   "slots": 2,
+   "anims": 9
+  }
+ ]
+}

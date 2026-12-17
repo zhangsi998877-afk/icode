@@ -1,0 +1,42 @@
+*** Begin Patch
+*** Update File: tools/verify-dev-grounding.mjs
+@@
+     const LIFT = 70;
+     const lifted = await page.evaluate((LIFT) => {
+       const m = window._map;
+       let comp = null;
+       (function walk(n) { for (const c of n.children) { if (c.getComponent && c.getComponent("QiQi")) comp = c.getComponent("QiQi"); walk(c); } })(m);
+       if (!comp) return null;
+-      // the visible robot lives on the "curQiQi" sprite node; the container is
+-      // re-positioned by the game every frame, so lifting the container is a
+-      // no-op. Lift the sprite itself.
+-      const target = comp.curQiQi || comp.node;
+-      if (!target || !target.position) {
+-        return { error: "no target", curQiQi: typeof comp.curQiQi, qiqiRU: comp.qiqiRU && comp.qiqiRU.name, qiqiRD: comp.qiqiRD && comp.qiqiRD.name, nodeChildren: (comp.node.children || []).map((c) => c.name + ":" + ((c._components || []).map((x) => x.constructor && x.constructor.name).join("|"))) };
+-      }
+-      const before = { x: target.position.x, y: target.position.y, name: target.name };
+-      target.setPosition(target.position.x, target.position.y - LIFT);
+-      return { before, after: { x: target.position.x, y: target.position.y } };
++      // the visible robot is drawn on the "qiqi_*" sprite children; the
++      // container itself is re-positioned by the game, so lift the sprites.
++      const targets = (comp.node.children || []).filter((c) => /^qiqi/i.test(c.name) && c.position);
++      if (!targets.length) return { error: "no sprite", children: (comp.node.children || []).map((c) => c.name) };
++      for (const t of targets) t.setPosition(t.position.x, t.position.y - LIFT);
++      return { moved: targets.map((t) => t.name), before: targets.map((t) => t.position.y) };
+     }, LIFT);
+@@
+     await page.evaluate((LIFT) => {
+       const m = window._map;
+       (function walk(n) {
+         for (const c of n.children) {
+           if (c.getComponent && c.getComponent("QiQi")) {
+             const comp = c.getComponent("QiQi");
+-            const target = comp.curQiQi || comp.node;
+-            target.setPosition(target.position.x, target.position.y + LIFT);
++            for (const t of (comp.node.children || []).filter((x) => /^qiqi/i.test(x.name) && x.position))
++              t.setPosition(t.position.x, t.position.y + LIFT);
+           }
+           walk(c);
+         }
+       })(m);
+*** End Patch

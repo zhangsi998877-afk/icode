@@ -1,0 +1,15 @@
+import fs from "node:fs";
+const r=JSON.parse(fs.readFileSync("evidence/100-standing-audit/sweep-26117711/report.json","utf8"));
+const res=r.results;
+const full=res.filter(x=>x.shipPixels===x.shipPixels&&x.shipBbox&&x.shipBbox.w>=600);
+const lowcov=res.filter(x=>x.terrainCoverage!==undefined&&x.terrainCoverage<0.35);
+const float=res.filter(x=>(x.issues||[]).some(i=>/FLOATING/.test(i)));
+const noShipButExpected=res.filter(x=>x.expectShip>0&&x.shipPixels===0);
+const shipPx=res.filter(x=>x.expectShip>0).map(x=>x.shipPixels).filter(v=>v>0).sort((a,b)=>a-b);
+console.log("levels:",res.length);
+console.log("INVALID (whole-canvas diff):",full.map(x=>"L"+x.level).join(","));
+console.log("LOW coverage (<0.35):",lowcov.map(x=>"L"+x.level+"("+x.terrainCoverage+")").join(","));
+console.log("FLOATING dev:",float.map(x=>"L"+x.level).join(","));
+console.log("declared ship but 0 px:",noShipButExpected.map(x=>"L"+x.level).join(","));
+console.log("ship pixel counts: n="+shipPx.length,"min",shipPx[0],"p50",shipPx[Math.floor(shipPx.length/2)],"max",shipPx[shipPx.length-1]);
+console.log("levels with declared ship:",res.filter(x=>x.expectShip>0).length);

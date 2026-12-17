@@ -1,0 +1,24 @@
+import { launchIdeBrowser, newIdePage, waitForLevelRendered } from "./lib/ide-browser.mjs";
+const BASE = "http://127.0.0.1:8080", IDE = "http://127.0.0.1:8081";
+const gi = (await (await fetch(`${BASE}/game/queryGameInfo`, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: "gameId=26117711" })).json()).data;
+const phone = "137" + String(Date.now()).slice(-8);
+const reg = await fetch(`${BASE}/portal/register`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone, password: "ship1234", name: "探测", grade: 4, language: "python" }) });
+const sid = (reg.headers.getSetCookie ? reg.headers.getSetCookie() : [reg.headers.get("set-cookie")]).join(";").match(/icode_local_sid=([^;]+)/)[1];
+const userId = (await reg.json()).data.userId;
+const browser = await launchIdeBrowser({ headless: true });
+const ctx = await browser.newContext({ ignoreHTTPSErrors: true, viewport: { width: 1680, height: 1000 } });
+await ctx.addCookies([{ name: "icode_local_sid", value: sid, domain: "127.0.0.1", path: "/" }]);
+const page = await newIdePage(ctx); page.setDefaultTimeout(90000);
+await fetch(`${IDE}/_local/level?gameId=26117711&level=112&userId=${userId}`);
+await page.goto(`${IDE}/?highLevel=1&mode=${gi.gameMode}&game=26117711&channel=2026_global`, { waitUntil: "domcontentloaded" });
+await waitForLevelRendered(page, 60000);
+await page.waitForTimeout(5000);
+const out = await page.evaluate(() => {
+  const cc = window.cc;
+  const cams = [];
+  const walk = (n) => { for (const c of n.children) { const cam = c.getComponent && c.getComponent(cc.Camera); if (cam) cams.push({ node: c.name, proto: Object.getOwnPropertyNames(Object.getPrototypeOf(cam)).join(","), pos: [c.x, c.y], scale: [c.scaleX, c.scaleY], w: cam.width, h: cam.height }); walk(c); } };
+  walk(cc.director.getScene());
+  return { cams, director: Object.getOwnPropertyNames(Object.getPrototypeOf(cc.director)).join(","), canvas: { w: cc.game.canvas.width, h: cc.game.canvas.height, cw: cc.game.canvas.clientWidth, ch: cc.game.canvas.clientHeight } };
+});
+console.log(JSON.stringify(out, null, 1));
+await browser.close();

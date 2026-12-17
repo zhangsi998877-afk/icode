@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地 120 关练习 - ICode learn_2026</title>
+<style>
+  :root { --blue:#2f7fd1; --ink:#20303f; --line:#e3e9ef; --bg:#f4f7fa; --ok:#2b8a3e; --err:#c92a2a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(90deg,#2f7fd1,#57a8e8); color:#fff; padding:14px 24px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:18px; }
+  header .tag { background:rgba(255,255,255,.2); padding:3px 10px; border-radius:11px; font-size:12px; }
+  header a.back { margin-left:auto; color:#fff; text-decoration:none; border:1px solid rgba(255,255,255,.6); padding:6px 14px; border-radius:6px; }
+  main { max-width:1220px; margin:18px auto; padding:0 18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:16px; }
+  .card h2 { margin:0 0 12px; font-size:15px; display:flex; align-items:center; gap:8px; }
+  .card h2 .dot { width:8px; height:8px; border-radius:50%; background:var(--blue); }
+  .toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  select, button, textarea { font-size:14px; }
+  select { padding:8px 10px; border:1px solid var(--line); border-radius:6px; }
+  button { padding:8px 16px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  button.primary { background:var(--blue); color:#fff; border-color:var(--blue); }
+  button.primary:hover { background:#2668ae; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .trackbar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+  .trackbar button.active { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .prog { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:12px; }
+  .prog div { background:var(--bg); border-radius:8px; padding:8px 14px; }
+  .prog span { display:block; font-size:12px; color:#7a8896; }
+  .prog b { font-size:17px; }
+  .map { display:grid; grid-template-columns:repeat(auto-fill,minmax(56px,1fr)); gap:8px; }
+  .lv { aspect-ratio:1; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; font-size:13px; position:relative; }
+  .lv.done { background:#e6f6ea; border-color:#a8dcb5; }
+  .lv.cur { outline:2px solid var(--blue); }
+  .lv .st { font-size:10px; color:#f0a500; height:12px; }
+  .lv .tier { position:absolute; top:2px; left:4px; font-size:9px; color:#9aa7b3; }
+  .task { background:var(--bg); border-radius:8px; padding:12px 14px; white-space:pre-line; margin-bottom:10px; }
+  textarea { width:100%; min-height:190px; border:1px solid var(--line); border-radius:8px; padding:12px; font-family:Consolas,Menlo,monospace; font-size:13px; }
+  .blocks { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px; }
+  .block { border:1px solid var(--line); background:#fff; border-radius:8px; padding:8px 12px; cursor:pointer; }
+  .block.used { opacity:.4; }
+  .slots { display:flex; flex-wrap:wrap; gap:8px; min-height:44px; border:1px dashed var(--line); border-radius:8px; padding:8px; }
+  .slot { background:#eef4fa; border:1px solid #cfe0f2; border-radius:8px; padding:8px 12px; cursor:pointer; }
+  .choices { display:grid; gap:8px; }
+  .choice { border:1px solid var(--line); border-radius:8px; padding:10px 14px; cursor:pointer; background:#fff; font-family:Consolas,monospace; }
+  .choice:hover { background:#f0f6fc; }
+  pre.code { background:#22303c; color:#d6e6f5; padding:12px 14px; border-radius:8px; overflow:auto; font-size:13px; }
+  .msg { margin-top:10px; font-size:13px; min-height:20px; white-space:pre-line; }
+  .msg.ok { color:var(--ok); } .msg.err { color:var(--err); }
+  .hint { color:#7a8896; font-size:12px; margin-top:6px; }
+  .kp { font-size:12px; color:#5a6b7b; margin-bottom:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>本地 120 关练习</h1>
+  <span class="tag" id="trackTag"></span>
+  <a class="back" id="backLink" href="/">返回平台首页</a>
+</header>
+
+<main>
+  <div class="card">
+    <h2><i class="dot"></i>选择赛道（每条赛道 120 关，与线上 maxLevel 一致）</h2>
+    <div class="trackbar" id="trackTabs"></div>
+    <div class="prog" id="prog"></div>
+    <div class="map" id="map"></div>
+  </div>
+
+  <div class="card" id="playCard">
+    <h2><i class="dot"></i>第 <span id="lvNo">-</span> 关 · <span id="lvKp"></span></h2>
+    <div class="kp" id="lvPoint"></div>
+    <div class="task" id="lvTask"></div>
+
+    <div id="pyBox">
+      <textarea id="code" spellcheck="false"></textarea>
+      <div class="toolbar" style="margin-top:8px">
+        <button class="primary" id="runBtn">运行并判题</button>
+        <button id="resetBtn">重置代码</button>
+        <button id="hintBtn">看提示</button>
+      </div>
+    </div>
+
+    <div id="blkBox" style="display:none">
+      <div class="blocks" id="blocks"></div>
+      <div class="slots" id="slots"></div>
+      <div class="toolbar" style="margin-top:10px">
+        <button class="primary" id="checkBlk">提交顺序</button>
+        <button id="clearBlk">清空</button>
+        <button id="hintBlk">看提示</button>
+      </div>
+    </div>
+
+    <div id="cppBox" style="display:none">
+      <pre class="code" id="cppCode"></pre>
+      <div class="choices" id="choices" style="margin-top:10px"></div>
+      <div class="toolbar" style="margin-top:10px">
+        <button id="hintCpp">看提示</button>
+      </div>
+    </div>
+
+    <div class="msg" id="msg"></div>
+    <div class="hint" id="hint"></div>
+  </div>
+
+  <div class="card">
+    <h2><i class="dot"></i>本组排行榜</h2>
+    <div id="rank"></div>
+  </div>
+</main>
+
+<script>
+const qs = new URLSearchParams(location.search);
+const channel = qs.get("channel") || "learn_2026";
+let gameId = qs.get("game") || "";
+$("backLink").href = "/" + channel + "/userIndex";
+function $(id){ return document.getElementById(id); }
+
+let games = [], track = null, levels = [], progress = {}, cur = null, slotOrder = [];
+
+function esc(s){ return String(s==null?"":s).replace(/[&<>]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+
+async function api(path, opts){
+  const r = await fetch(path, opts);
+  return r.json();
+}
+async function post(path, obj){
+  return api(path, { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(obj) });
+}
+
+async function loadEvent(){
+  const j = await api("event/getEvent?channel=" + encodeURIComponent(channel));
+  if (j.code !== 0) return null;
+  games = j.data.eventGames || [];
+  return j.data;
+}
+
+async function loadTrack(gid){
+  gameId = gid;
+  $("trackTag").textContent = "game=" + gid;
+  const j = await api("practice/levels?gameId=" + gid);
+  if (j.code !== 0) { $("map").textContent = "关卡加载失败：" + j.msg; return; }
+  track = j.data;
+  levels = track.levels;
+  const p = await api("practice/progress?gameId=" + gid);
+  progress = (p.code === 0 && p.data && p.data.levels) || {};
+  renderMap(); renderProgress();
+  const firstUndone = levels.find(l => !progress[l.id]) || levels[0];
+  openLevel(firstUndone.id);
+}
+
+function renderMap(){
+  $("map").innerHTML = levels.map(l => {
+    const done = !!progress[l.id];
+    const stars = progress[l.id] || 0;
+    return `<div class="lv ${done?'done':''} ${cur&&cur.id===l.id?'cur':''}" data-id="${l.id}">
+      <i class="tier">T${l.tier}</i>${l.id}<span class="st">${"★".repeat(stars)}</span></div>`;
+  }).join("");
+  [...$("map").children].forEach(el => el.onclick = () => openLevel(Number(el.dataset.id)));
+}
+function renderProgress(){
+  const done = levels.filter(l => progress[l.id]).length;
+  const stars = levels.reduce((a,l)=>a+(progress[l.id]||0),0);
+  const score = Math.round(stars/(levels.length*3)*1000);
+  $("prog").innerHTML = [
+    ["赛道", track.aliasName], ["关卡总数", levels.length],
+    ["已通关", done], ["星星", stars], ["折算成绩", score]
+  ].map(([k,v])=>`<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("");
+}
+
+function openLevel(id){
+  cur = levels.find(l => l.id === id);
+  if (!cur) return;
+  slotOrder = [];
+  $("lvNo").textContent = cur.id;
+  $("lvKp").textContent = cur.category + " · 难度 T" + cur.tier;
+  $("lvPoint").textContent = "知识点：" + cur.point;
+  $("lvTask").textContent = cur.task;
+  $("msg").textContent = ""; $("msg").className = "msg";
+  $("hint").textContent = "";
+  const kind = track.kind;
+  $("pyBox").style.display = kind === "python" ? "" : "none";
+  $("blkBox").style.display = kind === "blockly" ? "" : "none";
+  $("cppBox").style.display = kind === "cpp" ? "" : "none";
+  if (kind === "python") { $("code").value = cur.starter || ""; }
+  if (kind === "blockly") { renderBlocks(); renderSlots(); }
+  if (kind === "cpp") { $("cppCode").textContent = cur.code || ""; renderChoices(); }
+  renderMap();
+}
+
+function renderBlocks(){
+  $("blocks").innerHTML = (cur.blocks||[]).map(b =>
+    `<div class="block" data-id="${b.id}">${esc(b.label)}</div>`).join("");
+  [...$("blocks").children].forEach(el => el.onclick = () => {
+    if (el.classList.contains("used")) return;
+    el.classList.add("used");
+    slotOrder.push(el.dataset.id);
+    renderSlots();
+  });
+}
+function renderSlots(){
+  const map = {}; (cur.blocks||[]).forEach(b => map[b.id]=b.label);
+  $("slots").innerHTML = slotOrder.map((id,i) =>
+    `<div class="slot" data-i="${i}">${i+1}. ${esc(map[id]||id)} ✕</div>`).join("")
+    || '<span class="hint" style="padding:6px">点击上方积木按顺序放入</span>';
+  [...$("slots").children].forEach(el => {
+    if (!el.dataset.i && el.dataset.i !== "0") return;
+    el.onclick = () => {
+      const i = Number(el.dataset.i);
+      const [id] = slotOrder.splice(i,1);
+      const b = (cur.blocks||[]).find(x=>x.id===id);
+      if (b) { const node = [...$("blocks").children].find(n=>n.dataset.id===id); if(node) node.classList.remove("used"); }
+      renderSlots();
+    };
+  });
+}
+function renderChoices(){
+  $("choices").innerHTML = (cur.choices||[]).map((c,i) =>
+    `<div class="choice" data-i="${i}">${esc(c)}</div>`).join("");
+  [...$("choices").children].forEach(el => el.onclick = async () => {
+    const passed = await submitCheck({ choice: Number(el.dataset.i) });
+    void passed;
+  });
+}
+
+async function submitCheck(payload){
+  const j = await post("practice/check", { gameId, levelId: cur.id, ...payload });
+  if (j.code !== 0) { $("msg").className="msg err"; $("msg").textContent = j.msg; return false; }
+  const d = j.data;
+  if (track.kind === "python" && d.results) {
+    $("msg").innerHTML = d.results.map(r =>
+      `<div class="${r.ok?'ok':'err'}">输入 ${esc(r.stdin)} → 期望 ${esc(r.expected)}，实际 ${esc(r.got)}</div>`).join("");
+  } else {
+    $("msg").className = "msg " + (d.passed ? "ok" : "err");
+    $("msg").textContent = d.passed ? "正确！" : "再想想～";
+  }
+  if (d.passed) await saveProgress();
+  return d.passed;
+}
+
+async function saveProgress(){
+  const j = await post("practice/saveProgress", { gameId, levelId: cur.id, stars: 3 });
+  if (j.code === 0) {
+    progress[cur.id] = 3;
+    renderProgress(); renderMap(); loadRank();
+  }
+}
+
+$("runBtn").onclick = () => submitCheck({ code: $("code").value });
+$("resetBtn").onclick = () => { $("code").value = cur.starter || ""; };
+$("hintBtn").onclick = () => { $("hint").textContent = "提示：" + (cur.hint||""); };
+$("hintBlk").onclick = () => { $("hint").textContent = "提示：" + (cur.hint||""); };
+$("hintCpp").onclick = () => { $("hint").textContent = "提示：" + (cur.hint||""); };
+$("checkBlk").onclick = () => submitCheck({ order: slotOrder });
+$("clearBlk").onclick = () => { slotOrder = []; renderBlocks(); renderSlots(); };
+
+async function loadRank(){
+  const j = await api(`rank/queryUserLeaderboard?pageStart=0&pageSize=10&gameId=${gameId}`);
+  if (j.code != 0) { $("rank").textContent = "排行榜不可用（code " + j.code + "）"; return; }
+  const rows = j.data || [];
+  $("rank").innerHTML = `<table style="width:100%;border-collapse:collapse"><thead><tr>
+    <th style="border:1px solid var(--line);padding:8px">名次</th><th style="border:1px solid var(--line);padding:8px">姓名</th>
+    <th style="border:1px solid var(--line);padding:8px">学校</th><th style="border:1px solid var(--line);padding:8px">分数</th></tr></thead><tbody>` +
+    rows.map(x=>`<tr><td style="border:1px solid var(--line);padding:8px">${x.rank}</td><td>${esc(x.userName)}</td><td>${esc(x.schoolName)}</td><td>${x.score}</td></tr>`).join("") +
+    `</tbody></table>`;
+}
+
+async function renderTrackTabs(){
+  $("trackTabs").innerHTML = games.map(g =>
+    `<button data-id="${g.gameId}" class="${String(g.gameId)===String(gameId)?'active':''}">${esc(g.aliasName)}</button>`).join("");
+  [...$("trackTabs").children].forEach(b => b.onclick = () => {
+    [...$("trackTabs").children].forEach(x=>x.classList.remove("active")); b.classList.add("active");
+    loadTrack(b.dataset.id);
+  });
+}
+
+(async function init(){
+  const ev = await loadEvent();
+  if (!ev) { $("map").textContent = "赛事加载失败，请先登录平台"; return; }
+  if (!games.find(g=>String(g.gameId)===String(gameId))) gameId = (games[0]||{}).gameId || "";
+  await renderTrackTabs();
+  await loadTrack(gameId);
+  loadRank();
+})();
+</script>
+</body>
+</html>

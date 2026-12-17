@@ -1,0 +1,6 @@
+*** Begin Patch
+*** Update File: tools/diag-control-shadow.mjs
+@@
+-const userId = (reg.json()).data.userId;
++const userId = (await reg.json()).data.userId;
+*** End Patch

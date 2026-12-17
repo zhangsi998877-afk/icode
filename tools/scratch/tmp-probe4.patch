@@ -1,0 +1,21 @@
+*** Begin Patch
+*** Update File: tools/probe-dev-grounding.mjs
+@@
+   out.mapComponents = comps;
+   const mapComp = (m._components || []).find((c) => c.tiledMap);
+   if (mapComp) {
+@@
+     out.mapSize = mapComp.tiledMap.getMapSize();
++    // what draws the tile the Dev stands on?
++    const kids = [];
++    (function walk(n, d) {
++      for (const c of n.children) {
++        const comps = (c._components || []).map((x) => (x.__scriptAsset && x.__scriptAsset._name) || (x.constructor && x.constructor.name));
++        kids.push({ d, name: c.name, active: c.active, comps });
++        walk(c, d + 1);
++      }
++    })(mapComp.node, 0);
++    out.mapChildren = kids.slice(0, 80);
++    out.highGroundNodes = kids.filter((k) => (k.comps || []).some((x) => x && /highground/i.test(x))).map((k) => k.name);
+   }
+*** End Patch

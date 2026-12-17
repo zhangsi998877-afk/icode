@@ -1,0 +1,292 @@
+[
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396077"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117701",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"图形化小低组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117701,\"gameLevel\":0,\"gameMode\":0,\"gameName\":\"ICode赛事专属训练平台（图形化小低组）\",\"gameType\":1,\"id\":5392,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396266"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117702",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"图形化小高组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117702,\"gameLevel\":0,\"gameMode\":0,\"gameName\":\"ICode赛事专属训练平台（图形化小高组）\",\"gameType\":1,\"id\":5393,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":98,\"msg\":\"数据异常!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396455"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117711",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"Python小高组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117711,\"gameLevel\":0,\"gameMode\":1,\"gameName\":\"ICode赛事专属训练平台（Python小高组）\",\"gameType\":1,\"id\":5394,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117701",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"图形化小低组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117701,\"gameLevel\":0,\"gameMode\":0,\"gameName\":\"ICode赛事专属训练平台（图形化小低组）\",\"gameType\":1,\"id\":5392,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396663"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":98,\"msg\":\"数据异常!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396693"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396723"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396753"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396783"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396813"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396843"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396846"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117702",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"图形化小高组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117702,\"gameLevel\":0,\"gameMode\":0,\"gameName\":\"ICode赛事专属训练平台（图形化小高组）\",\"gameType\":1,\"id\":5393,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":98,\"msg\":\"数据异常!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396876"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396906"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396936"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396966"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792396996"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397026"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397029"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117711",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"Python小高组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117711,\"gameLevel\":0,\"gameMode\":1,\"gameName\":\"ICode赛事专属训练平台（Python小高组）\",\"gameType\":1,\"id\":5394,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":98,\"msg\":\"数据异常!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397059"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397089"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397119"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397149"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397179"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397209"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397212"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117712",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"Python中学组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117712,\"gameLevel\":0,\"gameMode\":1,\"gameName\":\"ICode赛事专属训练平台（Python中学组）\",\"gameType\":1,\"id\":5395,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"competeType\":1,\"edition\":2,\"fromDb\":false,\"gameId\":26117712,\"id\":169348982,\"isClear\":2,\"isPassAllLevel\":0,\"isVip\":0,\"levelId\":120,\"levelProgress\":0,\"maxLevel\":120,\"mode\":1,\"score\":0,\"star\":0,\"startTime\":1779005159,\"userFirstName\":\"测试学生\",\"userId\":9000003,\"userLastName\":\"\"},\"msg\":\"修改数据库信息!\"}"
+ },
+ {
+  "url": "/game/finalCountdown",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":1061587}"
+ },
+ {
+  "url": "/checkPointer/getCheckPointer",
+  "status": 200,
+  "body": "{\"code\":87,\"data\":{\"fromDb\":true,\"gameId\":26117712,\"id\":169348982,\"isClear\":2,\"levelId\":120,\"mode\":1,\"optimizeLine\":0,\"optimizeSteps\":0,\"score\":0,\"stageId\":\"120\",\"star\":0,\"startTime\":1779005159,\"userId\":9000003},\"msg\":\"查询成功\"}"
+ },
+ {
+  "url": "/game/queryGameLevelSetting",
+  "status": 200,
+  "body": "{\"code\":0,\"msg\":\"获取关卡信息成功!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397220"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117721",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"C++小学组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117721,\"gameLevel\":0,\"gameMode\":2,\"gameName\":\"ICode赛事专属训练平台（C++小学组）\",\"gameType\":1,\"id\":5396,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":98,\"msg\":\"数据异常!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397250"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397280"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397310"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397340"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397370"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397400"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397404"
+ },
+ {
+  "url": "/game/queryGameInfo?gameId=26117722",
+  "status": 200,
+  "body": "{\"code\":0,\"data\":{\"aliasName\":\"C++中学组\",\"camera\":false,\"endTime\":1793458800000,\"endTimestamp\":1793458800,\"gameId\":26117722,\"gameLevel\":0,\"gameMode\":2,\"gameName\":\"ICode赛事专属训练平台（C++中学组）\",\"gameType\":1,\"id\":5397,\"maxLevel\":120,\"signType\":false,\"startTime\":1772150400000,\"startTimestamp\":1772150400},\"msg\":\"OK\"}"
+ },
+ {
+  "url": "/game/queryUserGameInfo",
+  "status": 200,
+  "body": "{\"code\":98,\"msg\":\"数据异常!\"}"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397434"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397464"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397494"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397524"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397554"
+ },
+ {
+  "url": "/foo/getTime",
+  "status": 200,
+  "body": "1792397584"
+ }
+]

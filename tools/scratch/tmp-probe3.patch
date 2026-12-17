@@ -1,0 +1,17 @@
+*** Begin Patch
+*** Update File: tools/probe-dev-grounding.mjs
+@@
+   if (found.dev) {
+     const q = found.dev.comp;
+@@
+     out.devPos = { x: q.curPosX, y: q.curPosY, nodePos: q.node.position, nodeAnchor: q.node.anchorPoint };
++    const dn = q.node;
++    out.devNode = {
++      name: dn.name,
++      children: (dn.children || []).map((c) => ({ name: c.name, comps: (c._components || []).map((x) => (x.constructor && x.constructor.name) + (x.node ? "" : "")) })),
++      comps: (dn._components || []).map((c) => (c.constructor && c.constructor.name) || "?"),
++      parent: dn.parent && dn.parent.name,
++      parentChain: (function () { const p = []; let n = dn; while (n) { p.push(n.name); n = n.parent; } return p; })(),
++    };
+   }
+*** End Patch
