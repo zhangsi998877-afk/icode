@@ -1,0 +1,1 @@
+{"__type__":"cc.TextAsset","_name":"frame3","text":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<tileset version=\"1.2\" tiledversion=\"1.3.1\" name=\"frame3\" tilewidth=\"186\" tileheight=\"138\" tilecount=\"2\" columns=\"1\">\n <image source=\"frame3.png\" width=\"364\" height=\"350\"/>\n</tileset>\n"}
