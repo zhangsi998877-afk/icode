@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta dir="auto">
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    
+    <title>ICode the Future</title>
+
+    <script>
+        window.__ICODE_BOOT_MANIFEST__ = [
+            { url: './static/css/element-ui/2.2.1/theme-chalk/index.css', type: 'css', weight: 192874, tier: 1, cssCritical: true },
+            { url: './static/js/jquery/4.0.0/jquery.min.js', type: 'js', weight: 78748, tier: 1 },
+            { url: './static/js/vue/2.5.11/vue.min.js', type: 'js', weight: 86245, tier: 1 },
+            { url: './static/js/vue-router/3.0.1/vue-router.min.js', type: 'js', weight: 24554, tier: 2 },
+            { url: './static/js/vuex/3.0.0/vuex.min.js', type: 'js', weight: 9584, tier: 2 },
+            { url: './static/js/axios/0.17.1/axios.min.js', type: 'js', weight: 12979, tier: 2 },
+            { url: './static/js/element-ui/2.2.1/index.js', type: 'js', weight: 513261, tier: 3 },
+            { url: './static/css/github-markdown.css', type: 'css', weight: 28977, tier: 3 },
+            { url: './static/game/style-desktop.css', type: 'css', weight: 2320, tier: 3, cssCritical: true },
+            { url: './static/game/src/settings.js', type: 'js', weight: 298297, tier: 4, attrs: { charset: 'utf-8' } },
+            { url: './static/game/ide_main.js', type: 'js', weight: 31054, tier: 4, attrs: { icode: '', md5: 'd8d3bcfffb223aabf73973451548b12e', charset: 'utf-8' } },
+            { url: 'manifest.45565d66.js', type: 'js', weight: 200000, tier: 4 },
+            { url: 'vendor.f5e69098.js', type: 'js', weight: 200000, tier: 4 },
+            { url: 'build.c59ff474.js', type: 'js', weight: 200000, tier: 4 }
+        ];
+        // 游戏引擎地址：加载器启动时即 preload 预取，bootstrap 引导时复用
+        window.__ICODE_ENGINE_URL__ = "" + 'static/game/cocos2d-js-min.js';
+        // 加载器自身加载失败（404/网络错误）的兜底：按清单顺序注入全部资源。
+        // 用 document.write 输出同步 script/link 标签串，保持顺序与阻塞语义。
+        // 仅覆盖加载器未执行的场景；加载器已执行但内部早抛（__icodeLoader 未赋值）
+        // 的情况由加载器自身 try/catch 放行逻辑处理。
+        window.__icodeBootFallback = (function () {
+            var done = false;
+            return function () {
+                if (done || !window.__ICODE_BOOT_MANIFEST__) return;
+                done = true;
+                var list = window.__ICODE_BOOT_MANIFEST__, html = '';
+                for (var i = 0; i < list.length; i++) {
+                    var it = list[i];
+                    if (!it || !it.url) continue;
+                    if (it.type === 'css') {
+                        html += '<link rel="stylesheet" href="' + it.url + '">';
+                    } else {
+                        html += '<script src="' + it.url + '"';
+                        if (it.attrs) {
+                            for (var k in it.attrs) {
+                                if (Object.prototype.hasOwnProperty.call(it.attrs, k)) {
+                                    html += ' ' + k + '="' + it.attrs[k] + '"';
+                                }
+                            }
+                        }
+                        html += '>' + '<\/script>';
+                    }
+                }
+                document.write(html);
+            };
+        })();
+    </script>
+    <script src="./static/boot/loading-screen.js" onerror="window.__icodeBootFallback && window.__icodeBootFallback()"></script>
+</head>
+<body>
+    <div id="app"></div>
+
+    <script type="text/javascript">
+        (function () {
+            var bootstrap = function () {
+                // GameCanvas 由 Vue 组件渲染：缺失时跳过引导，
+                // 避免引擎 cc.game.run 内部访问 null.tagName 报错阻塞进度
+                if (!document.getElementById('GameCanvas')) return;
+
+                var cocos2d = document.createElement('script');
+                cocos2d.async = true;
+                cocos2d.src = window.__ICODE_ENGINE_URL__;
+
+                var engineLoaded = function () {
+                    document.body.removeChild(cocos2d);
+                    cocos2d.removeEventListener('load', engineLoaded, false);
+                    window.boot("");
+                };
+                cocos2d.addEventListener('load', engineLoaded, false);
+                document.body.appendChild(cocos2d);
+            };
+            if (window.__icodeLoader && typeof window.__icodeLoader.onResourcesDone === 'function') {
+                window.__icodeLoader.onResourcesDone(bootstrap);
+            } else {
+                bootstrap();
+            }
+        })();
+    </script>
+</body>
+</html>
