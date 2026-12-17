@@ -1,0 +1,39 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/pumpkin
+  rotate: false
+  xy: 2, 2
+  size: 1001, 1001
+  orig: 1001, 1001
+  offset: 0, 0
+  index: -1
+
+skeleton2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/pumpkin2
+  rotate: false
+  xy: 2, 2
+  size: 1001, 1001
+  orig: 1001, 1001
+  offset: 0, 0
+  index: -1
+
+skeleton3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/lights
+  rotate: false
+  xy: 2, 2
+  size: 568, 568
+  orig: 568, 568
+  offset: 0, 0
+  index: -1
